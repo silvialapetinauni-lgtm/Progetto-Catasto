@@ -1,0 +1,10 @@
+# Validation — Bergamo
+
+- blocks: 11 (10 regioni agrarie + Tav. 1)
+- cells: 770
+- pass 2 complete: True
+- cell status: agree 563, resolved 207
+
+| check | flags |
+|---|---|
+| (none) | 0 |

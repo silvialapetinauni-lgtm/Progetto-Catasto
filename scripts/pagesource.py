@@ -21,13 +21,25 @@ def _pdf(book):
     return p if p.exists() else None
 
 
+def _ocr_page(book, page):
+    """books.csv "ocr": "tesseract" for the whole book, "tesseract:44;46" for those pages only (Bergamo, Brescia,
+    Pavia: the text layer loses the "Senza terreno agrario" / "TOTALE" rows of some blocks)."""
+    ocr = book.get("ocr") or ""
+    if ocr == "tesseract":
+        return True
+    if ocr.startswith("tesseract:"):
+        return str(page) in ocr.split(":", 1)[1].split(";")
+    return False
+
+
 def words(book, work, page):
     """(page_w, page_h, [(x0, y0, x1, y1, text)]) in points. The PDF's own text layer is used unless books.csv
-    says ocr=tesseract (Aosta: the text layer misses most of the Totale column and p. 34 has none) or the page
+    says ocr=tesseract (Aosta: the text layer misses most of the Totale column and p. 34 has none), or
+    ocr=tesseract:<pages> lists the page, or the page
     has no text layer: then the 400 DPI rendering is OCR-ed with Tesseract."""
     pdf = _pdf(book)
     if pdf:
-        if book.get("ocr") != "tesseract":
+        if not _ocr_page(book, page):
             pw, ph, ws = rc.words_on_page(pdf, page)
             if ws:
                 return pw, ph, ws
