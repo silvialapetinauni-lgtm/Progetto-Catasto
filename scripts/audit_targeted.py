@@ -1,6 +1,6 @@
 """Short human-audit sheet (20-40 cells) aimed at the cells where the OCR had trouble.
 
-Cells are drawn from output/tav10_<prov>_long.csv in three strata:
+Cells are drawn from output/long/tav10_<prov>_long.csv in three strata:
   A  decided on a zoomed re-read or rebuilt from a row sum (resolutions.csv note: zoom / margin / row)
   B  the OCR read a different value than the one kept (pass 1 != final, pass 1 not '?')
   C  the OCR left the cell unreadable ('?')
@@ -9,7 +9,7 @@ plus a control stratum
 About 3/4 of the sheet comes from A > B > C (in that order of priority), 1/4 from D.
 Size: 2 cells per block, between 20 and 40.
 
-Writes output/audit_<prov>.xlsx in the layout read by `02_validate.py <Prov> --score`
+Writes output/audit/audit_<prov>.xlsx in the layout read by `02_validate.py <Prov> --score`
 (extra column K "motivo" says why each cell was chosen). Because the sample is targeted, the error
 rate it measures is an upper bound for the hard cells, not an estimate for the whole table.
 
@@ -34,7 +34,7 @@ MOTIVO = {"A": "riletta su zoom / ricostruita da somma di riga",
 
 def strata(prov):
     work = ROOT / "work" / prov.lower().replace(" ", "")
-    long = pd.read_csv(ROOT / "output" / f"tav10_{prov.lower().replace(' ', '')}_long.csv", dtype=str)
+    long = pd.read_csv(ROOT / "output" / "long" / f"tav10_{prov.lower().replace(' ', '')}_long.csv", dtype=str)
     notes = {}
     if (work / "resolutions.csv").exists():
         for r in csv.DictReader(open(work / "resolutions.csv")):
@@ -75,8 +75,9 @@ def draw(prov):
     return pick, {s: len(v) for s, v in cells.items()}
 
 
+    path.parent.mkdir(parents=True, exist_ok=True)
 def write(prov, pick, sizes):
-    path = ROOT / "output" / f"audit_{prov.lower().replace(' ', '')}.xlsx"
+    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '')}.xlsx"
     wb = Workbook()
     ws = wb.active
     ws.title = "audit"
@@ -123,7 +124,7 @@ def write(prov, pick, sizes):
 
 if __name__ == "__main__":
     prov = sys.argv[1]
-    path = ROOT / "output" / f"audit_{prov.lower().replace(' ', '')}.xlsx"
+    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '')}.xlsx"
     if path.exists() and "--force" not in sys.argv:
         sys.exit(f"{path.name} exists: use --force to replace it")
     write(prov, *draw(prov))

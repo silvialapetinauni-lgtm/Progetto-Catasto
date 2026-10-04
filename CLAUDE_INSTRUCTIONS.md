@@ -15,11 +15,11 @@ The project specifically targets:
 
 ### 1.2 Target Outcomes
 For each processed province (identified by its name and 3-digit ISTAT code):
-1. **Long Validation Datasets:** `output/tav10_<prov>_long.csv` and `output/tav1_<prov>_long.csv` containing cell-by-cell double-pass transcriptions, parsed values, and status flags.
+1. **Long Validation Datasets:** `output/long/tav10_<prov>_long.csv` and `output/long/tav1_<prov>_long.csv` containing cell-by-cell double-pass transcriptions, parsed values, and status flags.
 2. **Final Provincial Stata Datasets:** `output/dta/tav10_<prov>.dta` formatted in Stata 17 (version 118) following the **Summary Progetto Catasto §0.4 (Figure 3)** specification: 1 row per Regione Agraria, 76 variables.
-3. **Final Provincial Excel Workbooks:** `output/tav10_<prov>.xlsx` containing formatted tables with variable labels.
-4. **Validation Reports & Flags:** `output/validation_<prov>.md` and `output/flags_<prov>.csv` logging all arithmetic, plausibility, and pass-disagreement checks.
-5. **Human Audit Sheets:** `output/audit_<prov>.xlsx` (200 random cells) and `output/audit_result_<prov>.md` (error scoring with 95% Clopper-Pearson upper confidence bound).
+3. **Final Provincial Excel Workbooks:** `output/xlsx/tav10_<prov>.xlsx` containing formatted tables with variable labels.
+4. **Validation Reports & Flags:** `output/validation/validation_<prov>.md` and `output/flags/flags_<prov>.csv` logging all arithmetic, plausibility, and pass-disagreement checks.
+5. **Human Audit Sheets:** `output/audit/audit_<prov>.xlsx` (200 random cells) and `output/audit_results/audit_result_<prov>.md` (error scoring with 95% Clopper-Pearson upper confidence bound).
 6. **Merged Dataset:** `output/dta/tav10_merged.dta` combining all provincial Stata datasets into a single national file.
 
 ---
@@ -106,10 +106,10 @@ python3 scripts/02_validate.py <Provincia>
 # Example: python3 scripts/02_validate.py Vercelli
 ```
 *Outputs generated:*
-- `output/tav10_<prov>_long.csv` (long dataset for Tav. 10)
-- `output/tav1_<prov>_long.csv` (long dataset for Tav. 1)
-- `output/flags_<prov>.csv` (flagged anomalies and disagreements)
-- `output/validation_<prov>.md` (summary validation report)
+- `output/long/tav10_<prov>_long.csv` (long dataset for Tav. 10)
+- `output/long/tav1_<prov>_long.csv` (long dataset for Tav. 1)
+- `output/flags/flags_<prov>.csv` (flagged anomalies and disagreements)
+- `output/validation/validation_<prov>.md` (summary validation report)
 
 ### Step 5: Resolving Disagreements & Flagged Anomalies
 If `flags_<prov>.csv` contains pass disagreements or sum errors:
@@ -131,13 +131,13 @@ If `flags_<prov>.csv` contains pass disagreements or sum errors:
    ```bash
    python3 scripts/02_validate.py <Provincia> --audit
    ```
-   *Creates `output/audit_<prov>.xlsx`.*
+   *Creates `output/audit/audit_<prov>.xlsx`.*
 2. Human verifier checks the 200 sampled cells against PDF source pages and fills column `corretto? (si/no)` and `valore corretto (se no)`.
 3. Score the audit results:
    ```bash
    python3 scripts/02_validate.py <Provincia> --score
    ```
-   *Generates `output/audit_result_<prov>.md`.*
+   *Generates `output/audit_results/audit_result_<prov>.md`.*
 
 ### Step 7: Build Final Provincial Datasets
 Generate the Stata `.dta` dataset and Excel spreadsheet:
@@ -147,7 +147,7 @@ python3 scripts/03_build_python.py <Provincia>
 ```
 *Outputs generated:*
 - `output/dta/tav10_<prov>.dta`
-- `output/tav10_<prov>.xlsx`
+- `output/xlsx/tav10_<prov>.xlsx`
 
 ### Step 8: Append Provincial Datasets into Merged File
 Combine all provincial `.dta` files into the aggregate national file:
@@ -218,18 +218,16 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
 │   └── errata.csv           # ISTAT errata-corrige log
 ├── docs/                    # Documentation and pilot reports
 │   └── pilot_report_torino.md # Torino pilot benchmark documentation
-├── output/                  # Final validated datasets and reports
+├── output/                  # Final validated datasets and reports, one subfolder per file type
 │   ├── dta/                 # Provincial and merged Stata .dta files
-│   │   ├── tav10_torino.dta
-│   │   ├── tav10_vercelli.dta
+│   │   ├── tav10_<prov>.dta
 │   │   └── tav10_merged.dta # Aggregated national dataset
-│   ├── tav10_<prov>.xlsx    # Excel formatted final outputs
-│   ├── tav10_<prov>_long.csv# Validated long datasets
-│   ├── tav1_<prov>_long.csv # Validated long Tavola 1 datasets
-│   ├── flags_<prov>.csv     # Validation flag logs
-│   ├── validation_<prov>.md # Validation report summaries
-│   ├── audit_<prov>.xlsx    # 200-cell random human audit workbooks
-│   └── audit_result_<prov>.md # Audit accuracy scoring reports
+│   ├── xlsx/                # tav10_<prov>.xlsx: Excel formatted final outputs
+│   ├── long/                # tav10_<prov>_long.csv, tav1_<prov>_long.csv: validated long datasets
+│   ├── validation/          # validation_<prov>.md: validation report summaries
+│   ├── flags/               # flags_<prov>.csv: validation flag logs
+│   ├── audit/               # audit_<prov>.xlsx: human audit workbooks
+│   └── audit_results/       # audit_result_<prov>.md: audit scoring reports
 ├── pdf_province/            # Source PDF fascicles for provinces
 ├── scripts/                 # Core Python and Stata pipeline scripts
 │   ├── 01_render_crop.py    # PDF rendering & block/column image cropping
