@@ -32,23 +32,23 @@ Mancano anche le ultime pagine di Tav. 11, che però non rientra nel progetto.
   uguale al TOTALE stampato.
 
 ## Audit manuale
-`output/audit_aosta.xlsx` (20 celle) è stato controllato a mano sul PDF il 2026-10-02: tutte le celle sono
+`output/audit/audit_aosta.xlsx` (20 celle) è stato controllato a mano sul PDF il 2026-10-02: tutte le celle sono
 corrette, con **0 errori**. Delle 20 celle, 15 erano state rilette sullo zoom o ricostruite dalla somma di riga e 5
-sono il controllo casuale. L'esito è in `output/audit_result_aosta.md`.
+sono il controllo casuale. L'esito è in `output/audit_results/audit_result_aosta.md`.
 
 ## Cosa NON si può controllare
 - Il controllo Σ RA = Tav. 1 non è possibile. Al suo posto `02_validate.py` controlla il **residuo**
   Tav. 1 − (RA 5 + 6 + 7), cioè le RA 1–4 prese insieme. Per ogni classe il residuo deve essere ≥ 0, uguale a zero
   per le aziende solo se lo è anche per la superficie, e con superficie media dentro i limiti della classe.
-  Tutte e 35 le righe passano il controllo. Il residuo è in `output/tav10_aosta_residuo_ra_mancanti.csv`: sono
+  Tutte e 35 le righe passano il controllo. Il residuo è in `output/long/tav10_aosta_residuo_ra_mancanti.csv`: sono
   7.363 aziende e 120.944,79 ha, ma **è un totale derivato e non sostituisce i dati per singola RA**.
 - Per questo motivo le celle in disaccordo non sono state decise in automatico da `check_pass.py`, che richiede
   entrambe le somme: sono state tutte rilette sullo zoom (`work/aosta/resolutions.csv`).
 
 ## Dove compare il segnale
 - `config/books.csv`: colonne `missing_ra` = `1;2;3;4` e `note`.
-- `output/validation_aosta.md`: avviso in testa al report.
-- `output/tav10_aosta.xlsx`: foglio `AVVISO`.
+- `output/validation/validation_aosta.md`: avviso in testa al report.
+- `output/xlsx/tav10_aosta.xlsx`: foglio `AVVISO`.
 - `output/dta/tav10_aosta.dta` e `tav10_merged.dta` contengono solo `AO5`, `AO6` e `AO7`. Le RA 1–4 **non** compaiono:
   non ci sono righe vuote né valori imputati.
 

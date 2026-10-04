@@ -4,10 +4,10 @@
 *               "Summary Progetto Catasto" §0.4 (Figure 3): one row per regione agraria,
 *               az_<classe> = n. aziende, sup_<classe> = superficie (ha).
 *
-* Input : output/tav10_<prov>_long.csv   (validated by scripts/02_validate.py)
-*         output/tav1_<prov>_long.csv    (Tav. 1 provincial totals, for the final check)
+* Input : output/long/tav10_<prov>_long.csv   (validated by scripts/02_validate.py)
+*         output/long/tav1_<prov>_long.csv    (Tav. 1 provincial totals, for the final check)
 *         config/classes.csv             (class order, variable suffixes, Excel headers)
-* Output: output/tav10_<prov>.dta, output/tav10_<prov>.xlsx
+* Output: output/dta/tav10_<prov>.dta, output/xlsx/tav10_<prov>.xlsx
 *
 * Usage : cd "<...>/Progetto silvia/digit"
 *         do scripts/03_build.do Torino
@@ -38,14 +38,14 @@ forvalues i = 1/`=_N' {
 }
 
 * ---- Tav. 1 provincial totals ------------------------------------------------
-import delimited using "$DIGIT/output/tav1_`p'_long.csv", varnames(1) asdouble encoding(utf-8) clear
+import delimited using "$DIGIT/output/long/tav1_`p'_long.csv", varnames(1) asdouble encoding(utf-8) clear
 quietly summarize az if class_code == 35
 scalar tav1_az = r(sum)
 quietly summarize sup if class_code == 35
 scalar tav1_sup = r(sum)
 
 * ---- validated long file -----------------------------------------------------
-import delimited using "$DIGIT/output/tav10_`p'_long.csv", varnames(1) asdouble encoding(utf-8) clear
+import delimited using "$DIGIT/output/long/tav10_`p'_long.csv", varnames(1) asdouble encoding(utf-8) clear
 keep provincia sigla cod_prov reg_agr id zona suffix az sup
 assert !missing(az, sup)
 tostring cod_prov, format(%03.0f) replace
@@ -98,7 +98,8 @@ notes: Digitalizzato con doppia lettura indipendente + controlli (somme per regi
 compress
 capture mkdir "$DIGIT/output/dta"
 save "$DIGIT/output/dta/tav10_`p'.dta", replace
-export excel using "$DIGIT/output/tav10_`p'.xlsx", firstrow(varlabels) sheet("tav10_`p'", replace)
+capture mkdir "$DIGIT/output/xlsx"
+export excel using "$DIGIT/output/xlsx/tav10_`p'.xlsx", firstrow(varlabels) sheet("tav10_`p'", replace)
 
 describe, short
 list provincia reg_agr id az_senza_terreno sup_senza_terreno az_fino_0p10 sup_fino_0p10 ///

@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def build(prov):
     p = prov.lower().replace(" ", "")
-    long_path = ROOT / "output" / f"tav10_{p}_long.csv"
+    long_path = ROOT / "output" / "long" / f"tav10_{p}_long.csv"
     classes_path = ROOT / "config" / "classes.csv"
 
     if not long_path.exists():
@@ -50,7 +50,8 @@ def build(prov):
     dta_dir = ROOT / "output" / "dta"
     dta_dir.mkdir(parents=True, exist_ok=True)
     dta_path = dta_dir / f"tav10_{p}.dta"
-    xlsx_path = ROOT / "output" / f"tav10_{p}.xlsx"
+    xlsx_path = ROOT / "output" / "xlsx" / f"tav10_{p}.xlsx"
+    xlsx_path.parent.mkdir(parents=True, exist_ok=True)
 
     merged.to_stata(dta_path, write_index=False, version=118)
     import csv
@@ -62,7 +63,7 @@ def build(prov):
                                      f"Regioni agrarie presenti: {', '.join(str(r) for r in merged.reg_agr)}; "
                                      f"mancanti: {book['missing_ra'].replace(';', ', ')}.",
                                      f"Totale delle RA mancanti (derivato da Tav. 1): "
-                                     f"output/tav10_{p}_residuo_ra_mancanti.csv"]}
+                                     f"output/long/tav10_{p}_residuo_ra_mancanti.csv"]}
                          ).to_excel(xw, index=False, sheet_name="AVVISO")
 
     print(f"Successfully generated:\n  - {dta_path}\n  - {xlsx_path}")
