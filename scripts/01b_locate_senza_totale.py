@@ -36,13 +36,14 @@ TOTALE_RE = re.compile(r"OTAL|TOTA[LI]|^TO\W?TAJ", re.I)               # TOTALE.
 TITLE_GAP = 18          # pt above the "Senza" row: REGIONE AGRARIA title
 BLOCK_SPAN = (250, 360)  # pt from "Senza" to "TOTALE"
 SPAN_FALLBACK = 300      # typical "Senza" -> "TOTALE" distance (Alessandria: 299-300 pt)
+PITCH_DEFAULT = 99      # pt between Aziende/Superficie pairs (Como p. 46: 101, 199, 298, 396, 499)
 TAV1_SPAN = (250, 460)   # Tav. 1 alone on a page can be set with wider rows (Aosta p. 12: 418 pt)
 
 
 def anchors(words):
     left = [w for w in words if w[0] < 230]           # labels sit at x 0-190 pt depending on the scan
     senza = [w for w in left if SENZA_RE.search(w[4])]
-    agrario = [w for w in left if re.fullmatch(r"\W*agra\W?r[iìl]o\W*", w[4], re.I)]   # agra:rìo (La Spezia p. 12)
+    agrario = [w for w in left if re.fullmatch(r"\W*ag[rt]a\W?r[iìl]o\W*", w[4], re.I)]   # agra:rìo (La Spezia p. 12), agtarlo (Sondrio p. 34)
     rows = sorted({round(w[1], 1) for w in senza + agrario})
     starts = []
     for y in rows:                                   # one start per text line
@@ -88,6 +89,8 @@ def locate(img, words, page_w, page_h, tav1=False):
         heads = [w for w in words if w[1] < first and re.search(r"^\W*A\W?z[il]", w[4]) and w[1] > first - 80]
         supers = [w for w in words if w[1] < first and re.search(r"^\W*[S8!]?[-\\]*[uU]p[ceat]", w[4])
                   and w[1] > first - 80]           # 8-uperlìeìt, !-\upel'fidc, SUpt'rnein
+    if heads and not supers:                        # every "Superficie" header garbled (Sondrio p. 34: 8ujJerfieie)
+        supers = [(w[0] + 47, w[1], w[0] + 76, w[3], "Superficie?") for w in heads]
     if not heads or not supers:
         raise RuntimeError("Aziende/Superficie column headers not found")
     az_head = max(heads, key=lambda w: w[0])
@@ -100,6 +103,8 @@ def locate(img, words, page_w, page_h, tav1=False):
     # where the text layer misses the Totale columns altogether) extrapolate the 5th pair from the label column edge
     heads_x = sorted({round(w[0]) for w in heads})
     steps = [b - a for a, b in zip(heads_x, heads_x[1:]) if 85 < b - a < 115]
+    if not steps and max(w[0] for w in heads + supers) < 450:
+        steps = [PITCH_DEFAULT]                     # too few headers read, none in the Totale pair (Como p. 47)
     if steps:
         pitch = float(np.median(steps))
         # conduzione diretta "Aziende" header lost too (Genova p. 41): a whole pair still fits left of the
