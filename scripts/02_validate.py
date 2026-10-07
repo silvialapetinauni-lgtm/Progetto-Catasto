@@ -333,12 +333,18 @@ def score_audit(prov):
     if errors:
         lines += ["", "| id | classe | colonna | trascritto | corretto | note |", "|---|---|---|---|---|---|"]
         lines += [f"| {r[1]} | {r[4]} | {r[5]} | {r[6]} | {r[8]} | {r[9] or ''} |" for r in errors]
-    # correct cells with a remark from the verifier ("controllo manuale sul PDF, <data>; <annotazione>")
-    notes = [r for r in done if r not in errors and "; " in str(r[9] or "")]
+    # correct cells with a remark from the verifier: either "controllo manuale sul PDF, <data>; <annotazione>"
+    # or the bare annotation; a bare "controllo manuale sul PDF, <data>" carries no remark
+    def remark(note):
+        note = str(note or "").strip()
+        if "; " in note:
+            return note.split("; ", 1)[1].strip()
+        return "" if note.lower().startswith("controllo manuale") else note
+    notes = [r for r in done if r not in errors and remark(r[9])]
     if notes:
         lines += ["", "Celle corrette con annotazione del verificatore:", "",
                   "| id | classe | colonna | trascritto | motivo | annotazione |", "|---|---|---|---|---|---|"]
-        lines += [f"| {r[1]} | {r[4]} | {r[5]} | {r[6]} | {r[10] or ''} | {str(r[9]).split('; ', 1)[1]} |"
+        lines += [f"| {r[1]} | {r[4]} | {r[5]} | {r[6]} | {r[10] or ''} | {remark(r[9])} |"
                   for r in notes]
     res = ROOT / "output" / "audit_results" / f"audit_result_{prov.lower().replace(' ', '')}.md"
     res.parent.mkdir(parents=True, exist_ok=True)
