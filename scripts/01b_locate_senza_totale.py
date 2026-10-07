@@ -62,6 +62,14 @@ def locate(img, words, page_w, page_h, tav1=False):
         t = next((t for t in totals if BLOCK_SPAN[0] < t[1] - s < BLOCK_SPAN[1]), None)
         if t is None and tav1:
             t = next((t for t in totals if TAV1_SPAN[0] < t[1] - s < TAV1_SPAN[1]), None)
+        if t is None and tav1:                      # Tav. 1 set with wider rows and "TOTALE" lost (Bolzano, Trento
+            oltre = [w for w in words if w[0] < 230 and re.fullmatch(r"\W*oltre\W*", w[4], re.I)   # p. 13): TOTALE
+                     and TAV1_SPAN[0] < w[1] - s < TAV1_SPAN[1]]                                    # sits ~2.3 rows
+            if oltre:                                                                               # below "oltre"
+                o = min(oltre, key=lambda w: w[1])[1]
+                y = o + (o - s) / 33 * 2.3          # Cremona p. 12: Senza 160, oltre 550, TOTALE 577
+                print(f"    no 'TOTALE' anchor for Senza at y {s:.0f}: TOTALE assumed at y {y:.0f} (from 'oltre')")
+                t = (0, y, 0, y + 7, "TOTALE?")
         if t is None:                               # "TOTALE" lost by the OCR (Cuneo pp. 46, 50, 52)
             if s + SPAN_FALLBACK + 10 > page_h or any(abs(s + SPAN_FALLBACK - u[1]) < 40 for u in totals):
                 continue
