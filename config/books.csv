@@ -24,3 +24,5 @@ Verona,VR,023,23,pdf_province/verona.pdf,43,47,12,9,,tesseract:43,,
 Vicenza,VI,024,24,pdf_province/vicenza.pdf,43,45,12,9,,tesseract:43,5;6;7;8,"PDF INCOMPLETO: mancano le pagine stampate 44-45 (Tav. 10, regioni agrarie 5-8)"
 Belluno,BL,025,25,pdf_province/belluno.pdf,33,33,12,6,,tesseract:33,1;2;3;4,"PDF INCOMPLETO: mancano le pagine stampate 32-33 (Tav. 10, regioni agrarie 1-4)"
 Treviso,TV,026,26,pdf_province/treviso.pdf,41,44,12,7,,tesseract:43,,
+Venezia,VE,027,27,pdf_province/venezia.pdf,33,35,12,6,,tesseract:35,,
+Padova,PD,028,28,pdf_province/padova.pdf,41,44,12,7,,tesseract:43,,
