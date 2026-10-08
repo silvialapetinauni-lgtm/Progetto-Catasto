@@ -20,3 +20,7 @@ Cremona,CR,019,19,pdf_province/cremona.pdf,33,36,12,7,,,,
 Mantova,MN,020,20,pdf_province/mantova.pdf,41,44,12,7,,,,
 Bolzano,BZ,021,21,pdf_province/bolzano.pdf,34,40,13,13,,,,
 Trento,TN,022,22,pdf_province/trento.pdf,34,39,13,11,,,,
+Verona,VR,023,23,pdf_province/verona.pdf,43,47,12,9,,tesseract:43,,
+Vicenza,VI,024,24,pdf_province/vicenza.pdf,43,45,12,9,,tesseract:43,5;6;7;8,"PDF INCOMPLETO: mancano le pagine stampate 44-45 (Tav. 10, regioni agrarie 5-8)"
+Belluno,BL,025,25,pdf_province/belluno.pdf,33,33,12,6,,tesseract:33,1;2;3;4,"PDF INCOMPLETO: mancano le pagine stampate 32-33 (Tav. 10, regioni agrarie 1-4)"
+Treviso,TV,026,26,pdf_province/treviso.pdf,41,44,12,7,,tesseract:43,,
