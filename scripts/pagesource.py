@@ -4,6 +4,7 @@ the repo). Coordinates are always PDF points (1/72 in).
 """
 import csv
 import importlib.util
+import os
 import subprocess
 from pathlib import Path
 
@@ -48,8 +49,9 @@ def words(book, work, page):
     tsv = work / "ocr" / f"p{page:03d}.tsv"
     if not tsv.exists():
         tsv.parent.mkdir(exist_ok=True)
+        # one OpenMP thread: with the default, Tesseract 5 runs can take >10 min per page on a few-core host
         subprocess.run(["tesseract", str(png), str(tsv.with_suffix("")), "--psm", "11", "tsv"],
-                       check=True, capture_output=True)
+                       check=True, capture_output=True, env=dict(os.environ, OMP_THREAD_LIMIT="1"))
     img = Image.open(png)
     out = []
     for r in csv.DictReader(open(tsv), delimiter="\t", quoting=csv.QUOTE_NONE):
