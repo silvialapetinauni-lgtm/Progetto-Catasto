@@ -1,0 +1,71 @@
+block,class_code,var,value_raw,note
+RA01,,ra_num,1,"no REGIONE AGRARIA title: Trieste fascicolo has no Tav. 10, the province is the single RA 1 (C) Colline litoranee di Trieste (Avvertenze, p. 7)"
+RA01,,zona,C,"no REGIONE AGRARIA title: Trieste fascicolo has no Tav. 10, the province is the single RA 1 (C) Colline litoranee di Trieste (Avvertenze, p. 7)"
+RA01,1,az,3,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,2,az,265,"pass 1 '10.265' vs pass 2 '265': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,3,az,473,"pass 1 '33.473' vs pass 2 '473': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,4,az,385,"pass 1 '108.385' vs pass 2 '385': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,5,az,297,"pass 1 '110.297' vs pass 2 '297': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,6,az,200,"pass 1 '50.200' vs pass 2 '200': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,7,az,360,"pass 1 '310.360' vs pass 2 '360': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,8,az,328,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,9,az,389,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,10,az,243,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,11,az,186,"pass 1 '225.186' vs pass 2 '186': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,12,az,139,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,13,az,109,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,14,az,90,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,15,az,80,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,16,az,73,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,17,az,228,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,18,az,154,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,19,az,82,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,20,az,57,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,21,az,54,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,22,az,24,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,23,az,16,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,24,az,8,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,25,az,8,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,26,az,6,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,27,az,4,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,28,az,2,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,30,az,2,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,31,az,3,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,32,az,1,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,33,az,2,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,34,az,—,"OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+RA01,35,az,4.271,"pass 1 '8.464.271' vs pass 2 '4.271': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both (Trieste: RA 1 pass 2 read on Tav. 6A 'Totale', p. 16 of the PDF; senza terreno and the +3 in TOTALE aziende from Tav. 1, since Tav. 6 excludes aziende senza terreno)"
+TAV1,1,az,3,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,2,az,265,"pass 1 '10.265' vs pass 2 '265': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,3,az,473,"pass 1 '33.473' vs pass 2 '473': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,4,az,385,"pass 1 '108.385' vs pass 2 '385': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,5,az,297,"pass 1 '110.297' vs pass 2 '297': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,6,az,200,"pass 1 '50.200' vs pass 2 '200': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,7,az,360,"pass 1 '310.360' vs pass 2 '360': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,8,az,328,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,9,az,389,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,10,az,243,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,11,az,186,"pass 1 '225.186' vs pass 2 '186': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,12,az,139,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,13,az,109,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,14,az,90,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,15,az,80,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,16,az,73,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,17,az,228,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,18,az,154,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,19,az,82,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,20,az,57,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,21,az,54,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,22,az,24,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,23,az,16,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,24,az,8,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,25,az,8,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,26,az,6,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,27,az,4,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,28,az,2,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,30,az,2,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,31,az,3,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,32,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,33,az,2,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,34,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,35,az,4.271,"pass 1 '8.464.271' vs pass 2 '4.271': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
