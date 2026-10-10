@@ -143,11 +143,11 @@ def locate(img, words, page_w, page_h, tav1=False):
     return head_band, label, ((az_x0, mid), (mid, sup_x1)), blocks
 
 
-def make_crops(img, page_w, page_h, words, names, crops_dir):
+def make_crops(img, page_w, page_h, words, names, crops_dir, keep_first=False):
     sx, sy = img.width / page_w, img.height / page_h
     (ht, hb), (lx0, lx1), ((ax0, ax1), (_, tx1)), blocks = locate(img, words, page_w, page_h, names == ["TAV1"])
-    if names == ["TAV1"]:
-        blocks = blocks[:1]                         # Tav. 2 follows on the same page
+    if names == ["TAV1"] or keep_first:
+        blocks = blocks[:len(names)]                # Tav. 2 / Tav. 11 follows on the same page
     if len(blocks) != len(names):
         raise RuntimeError(f"found {len(blocks)} blocks, expected {len(names)}")
     cut, stack = rc.cut, rc.stack
@@ -183,9 +183,14 @@ def main(provincia):
         pw, ph, words = ps.words(book, work, page)
         img = ps.image(book, work, page)
         n = len(locate(img, words, pw, ph)[3])
+        if page == int(book["tav10_last_page"]) and n > len(present) - len(names):
+            # Tav. 11 starts below the last RA (Gorizia p. 42): its "TOTALE" row is not a Tav. 10 block
+            print(f"    page {page}: {n} blocks found, only the first {len(present) - len(names)} belong to Tav. 10")
+            n = len(present) - len(names)
         page_names = [f"RA{k:02d}" for k in present[len(names):len(names) + n]]
         print(f"page {page}: {n} block(s)")
-        index += [dict(r, pdf_page=page) for r in make_crops(img, pw, ph, words, page_names, crops_dir)]
+        index += [dict(r, pdf_page=page) for r in make_crops(img, pw, ph, words, page_names, crops_dir,
+                                                                    page == int(book["tav10_last_page"]))]
         names += page_names
     if len(names) != len(present):
         raise RuntimeError(f"found {len(names)} RA blocks, books.csv says {len(present)}")
