@@ -31,3 +31,5 @@ Gorizia,GO,031,31,pdf_province/gorizia.pdf,41,42,12,3,,,,
 Trieste,TS,032,32,pdf_province/trieste.pdf,12,12,12,1,,,,"Fascicolo senza Tav. 10 per regione agraria: la provincia è la sola RA 1 (C), Colline litoranee di Trieste (Avvertenze p. 7); RA 1 = Tav. 1 (p. 12), verificata con la Tav. 6A (p. 16)"
 Piacenza,PC,033,33,pdf_province/piacenza.pdf,43,45,12,6,,,,
 Parma,PR,034,34,pdf_province/parma.pdf,43,45,12,6,,tesseract:12,,
+Reggio Emilia,RE,035,35,pdf_province/reggioemilia.pdf,43,45,12,5,,tesseract:45,,
+Modena,MO,036,36,pdf_province/modena.pdf,43,45,12,6,,tesseract:44,,

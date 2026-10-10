@@ -38,6 +38,7 @@ BLOCK_SPAN = (250, 360)  # pt from "Senza" to "TOTALE"
 SPAN_FALLBACK = 300      # typical "Senza" -> "TOTALE" distance (Alessandria: 299-300 pt)
 PITCH_DEFAULT = 99      # pt between Aziende/Superficie pairs (Como p. 46: 101, 199, 298, 396, 499)
 TAV1_SPAN = (250, 460)   # Tav. 1 alone on a page can be set with wider rows (Aosta p. 12: 418 pt)
+FULLPAGE_SPAN = (560, 680)  # one RA alone on a page, rows twice as wide (Reggio Emilia p. 43: 629 pt)
 
 
 def anchors(words):
@@ -70,6 +71,14 @@ def locate(img, words, page_w, page_h, tav1=False):
                 y = o + (o - s) / 33 * 2.3          # Cremona p. 12: Senza 160, oltre 550, TOTALE 577
                 print(f"    no 'TOTALE' anchor for Senza at y {s:.0f}: TOTALE assumed at y {y:.0f} (from 'oltre')")
                 t = (0, y, 0, y + 7, "TOTALE?")
+        if t is None:                               # one RA set alone on the page (Reggio Emilia p. 43): its
+            oltre = [w[1] for w in words if w[0] < 230 and re.fullmatch(r"\W*oltre\W*", w[4], re.I)]
+            t = next((t for t in totals if FULLPAGE_SPAN[0] < t[1] - s < FULLPAGE_SPAN[1]  # TOTALE ~630 pt
+                      and not any(s + 6 < u < t[1] for u in starts)          # below, no other block start
+                      and any(22 < t[1] - o < 60 for o in oltre)            # between, "oltre" 1.5 wide rows above
+                      and not any(250 < o - s < 330 for o in oltre)), None)  # none where a normal block ends
+            if t is not None:
+                print(f"    Senza at y {s:.0f}: single block on the page, TOTALE at y {t[1]:.0f}")
         if t is None:                               # "TOTALE" lost by the OCR (Cuneo pp. 46, 50, 52)
             if s + SPAN_FALLBACK + 10 > page_h or any(abs(s + SPAN_FALLBACK - u[1]) < 40 for u in totals):
                 continue
