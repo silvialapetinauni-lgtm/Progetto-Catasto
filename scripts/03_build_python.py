@@ -11,7 +11,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 
 def build(prov):
-    p = prov.lower().replace(" ", "")
+    p = prov.lower().replace(" ", "").replace("ì", "i")
     long_path = ROOT / "output" / "long" / f"tav10_{p}_long.csv"
     classes_path = ROOT / "config" / "classes.csv"
 
