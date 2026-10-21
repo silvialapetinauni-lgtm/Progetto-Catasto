@@ -79,6 +79,15 @@ def locate(img, words, page_w, page_h, tav1=False):
                       and not any(250 < o - s < 330 for o in oltre)), None)  # none where a normal block ends
             if t is not None:
                 print(f"    Senza at y {s:.0f}: single block on the page, TOTALE at y {t[1]:.0f}")
+        if t is None:                               # single block on the page and "TOTALE" lost too (Lucca p. 34):
+            far = [o for o in oltre if 500 < o - s < 680 and not any(s + 6 < u < o for u in starts)
+                   and not any(250 < q - s < 330 for q in oltre)    # no "oltre" where a normal block ends
+                   and not any(u[1] > s for u in totals)]           # and no "TOTALE" at all below "Senza"
+            if far:                                 # TOTALE ~2.3 rows below "oltre", as for Tav. 1 above
+                o = min(far)
+                y = o + (o - s) / 33 * 2.3
+                print(f"    Senza at y {s:.0f}: single block on the page, TOTALE assumed at y {y:.0f} (from 'oltre')")
+                t = (0, y, 0, y + 7, "TOTALE?")
         if t is None:                               # "TOTALE" lost by the OCR (Cuneo pp. 46, 50, 52)
             if s + SPAN_FALLBACK + 10 > page_h or any(abs(s + SPAN_FALLBACK - u[1]) < 40 for u in totals):
                 continue
