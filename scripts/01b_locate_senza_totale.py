@@ -72,7 +72,8 @@ def locate(img, words, page_w, page_h, tav1=False):
                 print(f"    no 'TOTALE' anchor for Senza at y {s:.0f}: TOTALE assumed at y {y:.0f} (from 'oltre')")
                 t = (0, y, 0, y + 7, "TOTALE?")
         if t is None:                               # one RA set alone on the page (Reggio Emilia p. 43): its
-            oltre = [w[1] for w in words if w[0] < 230 and re.fullmatch(r"\W*oltre\W*", w[4], re.I)]
+            oltre = [w[1] for w in words if w[0] < 230      # "tre": the scan cuts the left margin (Siena p. 44)
+                     and re.fullmatch(r"\W*(?:ol)?tre\W*", w[4], re.I)]
             t = next((t for t in totals if FULLPAGE_SPAN[0] < t[1] - s < FULLPAGE_SPAN[1]  # TOTALE ~630 pt
                       and not any(s + 6 < u < t[1] for u in starts)          # below, no other block start
                       and any(22 < t[1] - o < 60 for o in oltre)            # between, "oltre" 1.5 wide rows above
