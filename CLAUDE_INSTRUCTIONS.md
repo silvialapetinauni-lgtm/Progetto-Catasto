@@ -53,7 +53,7 @@ pip install pandas numpy pillow openpyxl pymupdf
 - `config/books.csv`: Index mapping provincial fascicles to PDF locations, page ranges for Tav. 10 and Tav. 1, total Regioni Agrarie count (`n_ra`), and ISTAT codes.
 - `config/classes.csv`: Standard definition of all 35 farm size classes (1 to 34 size classes + class 35 TOTALE), lower/upper hectare bounds, variable suffixes, and Excel headers.
 - `config/errata.csv`: Registry of known ISTAT errata-corrige corrections published in fascicle front matter.
-- Source PDFs: Located either in `pdf_province/<prov>.pdf` or root repository (e.g. `vercelli.pdf`).
+- Source PDFs: Located in `pdf_province/<prov>.pdf` (do not keep copies in the repository root).
 
 ---
 
@@ -66,7 +66,7 @@ Ensure `config/books.csv` contains an entry for the province:
 ```csv
 provincia,sigla,cod_prov,fascicolo,pdf,tav10_first_page,tav10_last_page,tav1_page,n_ra,errata_page
 Torino,TO,001,1,torino.pdf,43,51,14,17,2
-Vercelli,VC,002,2,vercelli.pdf,31,35,10,10,2
+Vercelli,VC,002,2,pdf_province/vercelli.pdf,31,35,10,10,2
 Cuneo,CN,004,4,pdf_province/cuneo.pdf,44,52,13,17,2
 Asti,AT,005,5,pdf_province/asti.pdf,41,43,12,5,2
 ```
