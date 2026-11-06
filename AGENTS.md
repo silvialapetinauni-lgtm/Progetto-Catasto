@@ -45,9 +45,7 @@ For each processed province (identified by its name and 3-digit ISTAT code):
 # NOTE: the activate* / python* files in the repository root come from the original
 # Torino pilot's virtualenv on another computer (macOS, /Users/gianluca/...). They do
 # not work on other machines and are kept only as historical reference (see §6.4).
-# Install the dependencies instead:
-
-# Or install required dependencies via pip:
+# Install the required dependencies via pip instead:
 pip install pandas numpy pillow openpyxl pymupdf
 ```
 
