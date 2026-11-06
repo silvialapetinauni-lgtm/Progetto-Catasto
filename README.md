@@ -4,6 +4,12 @@
 > (Tav. 10, regioni agrarie 1–4). Sono digitalizzate solo le RA 5–7 e la Tav. 1. Dettagli in
 > [`docs/aosta_pdf_incompleto.md`](docs/aosta_pdf_incompleto.md).
 
+> ⚠️ **File del pilota di Torino nella radice — da non usare, da non cancellare.** `activate*`, `activate_this.py`,
+> `deactivate.bat`, `pydoc.bat`, `f2py`, `numpy-config`, `python`, `python3`, `python3.13` sono il virtualenv del
+> computer su cui è stata fatta la prima digitalizzazione (Torino), fuori da questo GitHub: contengono percorsi macOS
+> (`/Users/gianluca/...`) e non funzionano su altre macchine. Restano come riferimento della linea guida originale.
+> Per lo stesso motivo `torino.pdf` non è nel repo. Dettagli in `AGENTS.md` §6.4.
+
 Progetto per la digitalizzazione, la validazione e la strutturazione dei dati relativi al 1° Censimento Generale dell'Agricoltura ISTAT del 15 aprile 1961 (Volume II, fascicoli provinciali).
 
 ---

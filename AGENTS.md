@@ -42,10 +42,10 @@ For each processed province (identified by its name and 3-digit ISTAT code):
 ### 2.2 Environment Setup Commands
 
 ```bash
-# Activate virtual environment (if present in workspace root)
-source activate
-
-# Or install required dependencies via pip:
+# NOTE: the activate* / python* files in the repository root come from the original
+# Torino pilot's virtualenv on another computer (macOS, /Users/gianluca/...). They do
+# not work on other machines and are kept only as historical reference (see §6.4).
+# Install the required dependencies via pip instead:
 pip install pandas numpy pillow openpyxl pymupdf
 ```
 
@@ -53,7 +53,7 @@ pip install pandas numpy pillow openpyxl pymupdf
 - `config/books.csv`: Index mapping provincial fascicles to PDF locations, page ranges for Tav. 10 and Tav. 1, total Regioni Agrarie count (`n_ra`), and ISTAT codes.
 - `config/classes.csv`: Standard definition of all 35 farm size classes (1 to 34 size classes + class 35 TOTALE), lower/upper hectare bounds, variable suffixes, and Excel headers.
 - `config/errata.csv`: Registry of known ISTAT errata-corrige corrections published in fascicle front matter.
-- Source PDFs: Located either in `pdf_province/<prov>.pdf` or root repository (e.g. `vercelli.pdf`).
+- Source PDFs: Located in `pdf_province/<prov>.pdf` (do not keep copies in the repository root).
 
 ---
 
@@ -66,7 +66,7 @@ Ensure `config/books.csv` contains an entry for the province:
 ```csv
 provincia,sigla,cod_prov,fascicolo,pdf,tav10_first_page,tav10_last_page,tav1_page,n_ra,errata_page
 Torino,TO,001,1,torino.pdf,43,51,14,17,2
-Vercelli,VC,002,2,vercelli.pdf,31,35,10,10,2
+Vercelli,VC,002,2,pdf_province/vercelli.pdf,31,35,10,10,2
 Cuneo,CN,004,4,pdf_province/cuneo.pdf,44,52,13,17,2
 Asti,AT,005,5,pdf_province/asti.pdf,41,43,12,5,2
 ```
@@ -269,6 +269,11 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
    - Validation double-sum checks (block sum + Tavola 1 sum) reliably detect single-digit transcription errors.
 3. **`cod_prov` Zero-Paddings:**
    - Stata and Excel exports must preserve `cod_prov` as a 3-character string with leading zeros (e.g. `'001'` for Torino, `'002'` for Vercelli, `'004'` for Cuneo, `'005'` for Asti).
+4. **Legacy virtualenv files from the Torino pilot (kept on purpose — do not use, do not delete):**
+   - The Torino pilot digitization was done on another computer, outside this GitHub repository, and then copied here as the reference workflow for all other provinces.
+   - The files `activate`, `activate.bat`, `activate.csh`, `activate.fish`, `activate.nu`, `activate.ps1`, `activate.xsh`, `activate_this.py`, `deactivate.bat`, `pydoc.bat`, `f2py`, `numpy-config`, `python`, `python3`, `python3.13` in the repository root are leftovers of that machine's Python virtualenv. They hard-code macOS paths (`/Users/gianluca/...`) and do not work elsewhere.
+   - For the same reason `torino.pdf` (referenced in `config/books.csv`) is not in the repository: Torino scripts fall back to the pages already rendered in `work/torino/pages/`.
+   - Keep these files until the owner decides otherwise; set up the environment with `pip install` (§2.2) instead.
 
 ---
 
