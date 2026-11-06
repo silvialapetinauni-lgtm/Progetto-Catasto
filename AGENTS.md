@@ -42,8 +42,10 @@ For each processed province (identified by its name and 3-digit ISTAT code):
 ### 2.2 Environment Setup Commands
 
 ```bash
-# Activate virtual environment (if present in workspace root)
-source activate
+# NOTE: the activate* / python* files in the repository root come from the original
+# Torino pilot's virtualenv on another computer (macOS, /Users/gianluca/...). They do
+# not work on other machines and are kept only as historical reference (see §6.4).
+# Install the dependencies instead:
 
 # Or install required dependencies via pip:
 pip install pandas numpy pillow openpyxl pymupdf
@@ -269,6 +271,11 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
    - Validation double-sum checks (block sum + Tavola 1 sum) reliably detect single-digit transcription errors.
 3. **`cod_prov` Zero-Paddings:**
    - Stata and Excel exports must preserve `cod_prov` as a 3-character string with leading zeros (e.g. `'001'` for Torino, `'002'` for Vercelli, `'004'` for Cuneo, `'005'` for Asti).
+4. **Legacy virtualenv files from the Torino pilot (kept on purpose — do not use, do not delete):**
+   - The Torino pilot digitization was done on another computer, outside this GitHub repository, and then copied here as the reference workflow for all other provinces.
+   - The files `activate`, `activate.bat`, `activate.csh`, `activate.fish`, `activate.nu`, `activate.ps1`, `activate.xsh`, `activate_this.py`, `deactivate.bat`, `pydoc.bat`, `f2py`, `numpy-config`, `python`, `python3`, `python3.13` in the repository root are leftovers of that machine's Python virtualenv. They hard-code macOS paths (`/Users/gianluca/...`) and do not work elsewhere.
+   - For the same reason `torino.pdf` (referenced in `config/books.csv`) is not in the repository: Torino scripts fall back to the pages already rendered in `work/torino/pages/`.
+   - Keep these files until the owner decides otherwise; set up the environment with `pip install` (§2.2) instead.
 
 ---
 
