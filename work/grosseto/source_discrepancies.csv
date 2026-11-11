@@ -1,0 +1,5 @@
+check,block,class_code,var,note
+sum RA ≠ Tav. 1,TAV1,19,az,"Printed inconsistency (conduzione diretta): RA sum 1.102 vs Tav. 1 1.103; every RA row and both Tav. 1 rows checked on the zoom, the 4 conduzione columns sum to the printed Totale. One 12,00 ha farm is in class 20 in a Tav. 10 block and in class 19 in Tav. 1; the print does not say which RA."
+sum RA ≠ Tav. 1,TAV1,19,sup,"Same farm: conduzione diretta RA sum 12.444,58 vs Tav. 1 12.456,58 (difference 12,00 ha)."
+sum RA ≠ Tav. 1,TAV1,20,az,"Same farm: conduzione diretta RA sum 933 vs Tav. 1 932."
+sum RA ≠ Tav. 1,TAV1,20,sup,"Same farm: conduzione diretta RA sum 12.904,61 vs Tav. 1 12.892,61 (difference 12,00 ha)."

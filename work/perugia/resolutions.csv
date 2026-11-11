@@ -1,0 +1,270 @@
+block,class_code,var,value_raw,note
+RA02,,ra_num,2,"title: pass 1 OCR '?', pass 2 '2'; RA number matches block order"
+RA02,,zona,M,"title: pass 1 OCR '?', pass 2 'M'; RA number matches block order"
+RA06,,ra_num,6,"title: pass 1 OCR '?', pass 2 '6'; RA number matches block order"
+RA06,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA09,,ra_num,9,"title: pass 1 OCR '?', pass 2 '9'; RA number matches block order"
+RA09,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA11,,ra_num,11,"title: pass 1 OCR '?', pass 2 '11'; RA number matches block order"
+RA11,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA12,,ra_num,12,"title: pass 1 OCR '2', pass 2 '12'; RA number matches block order"
+RA01,2,sup,"0,64",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,10,sup,"456,24",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,15,sup,"416,41",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,18,sup,"3.037,07",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,19,sup,"3.555,45",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,22,sup,"7.953,82",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,23,sup,"5.232,11",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,24,sup,"8.139,30",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,25,sup,"4.646,69",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,26,sup,"5.837,17",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,27,sup,"2.395,02",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,28,sup,"1.710,63",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,30,sup,"875,31",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,31,sup,"2.898,34",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,32,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,32,sup,"695,36",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,35,sup,"73.704,03",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,2,sup,"2,86",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,3,sup,"22,53",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,4,sup,"37,37",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,5,sup,"53,44",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,6,sup,"80,80",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,7,sup,"223,91",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,8,sup,"445,82",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,11,sup,"981,56",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,12,sup,"1.103,09",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,13,sup,"850,23",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,14,sup,"1.068,54",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,15,sup,"848,02",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,16,sup,"1.198,27",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,17,sup,"4.708,41",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,20,sup,"3.526,88",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,23,sup,"1.880,89",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,24,sup,"2.115,80",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,26,sup,"1.644,47",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,27,sup,"1.480,98",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,28,sup,"1.091,70",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,29,sup,"1.099,59",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,33,az,5,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,33,sup,"6.704,27","pass 1 '6.104,27' vs pass 2 '6.704,27': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,35,az,6.898,"pass 1 '6.888' vs pass 2 '6.898': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,35,sup,"57.546,46",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,33,sup,"7.571,68",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,1,az,1,"pass 1 '—' vs pass 2 '1': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,2,sup,"1,08",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,15,sup,"275,27",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,22,sup,"2.599,25",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,29,sup,"683,80",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,30,sup,"243,43",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,33,sup,"2.956,46",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,2,sup,"1,41",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,3,sup,"6,51",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,4,sup,"14,99",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,5,sup,"16,39",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,6,sup,"35,08",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,7,sup,"62,71",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,8,sup,"185,82",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,9,sup,"352,43",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,10,az,207,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,10,sup,"381,86",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,11,sup,"383,56",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,12,sup,"354,93",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,13,sup,"484,64",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,14,az,111,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,14,sup,"425,54",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,15,sup,"515,56",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,16,sup,"665,37",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,17,sup,"3.991,64",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,18,sup,"7.062,51",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,19,sup,"7.423,13",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,20,sup,"7.063,87",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,21,az,542,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,21,sup,"9.433,00",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,22,sup,"5.080,99",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,23,sup,"3.458,89",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,24,sup,"4.866,88",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,25,sup,"3.782,12",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,26,sup,"3.409,98",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,27,sup,"3.392,73",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,28,sup,"2.872,43",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,29,sup,"1.342,66",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,30,sup,"1.276,45",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,31,sup,"2.705,17",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,32,sup,"2.239,87",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,33,sup,"2.554,13",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,35,az,5.658,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,35,sup,"75.843,25",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,1,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,1,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,2,sup,"20,93",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,3,sup,"51,00",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,4,sup,"59,27",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,5,sup,"75,95",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,6,sup,"110,54",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,7,sup,"188,31",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,8,sup,"304,34",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,10,sup,"490,92",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,11,sup,"454,62",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,12,sup,"574,02",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,13,sup,"434,50",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,14,sup,"546,90",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,15,sup,"442,19",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,17,sup,"3.256,63",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,18,sup,"4.697,24",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,19,sup,"4.383,88",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,20,sup,"4.694,90",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,21,sup,"6.669,04",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,22,sup,"3.629,43",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,23,sup,"1.938,20",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,24,sup,"2.352,55",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,25,sup,"1.520,74",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,26,sup,"2.079,87",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,27,sup,"687,44",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,28,sup,"1.784,37",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,29,sup,"337,10",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,31,sup,"1.725,61",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,32,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,32,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,33,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,33,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,34,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,34,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,35,az,5.992,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,35,sup,"45.572,66",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA07,9,az,467,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA07,26,az,22,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA07,35,sup,"63.793,43",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA08,20,sup,"2.873,39",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA08,34,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA08,35,sup,"31.573,35",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA09,2,sup,"0,10","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,3,sup,"1,25","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,4,sup,"2,55","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,5,sup,"4,97","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,6,sup,"16,25","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,7,sup,"20,04","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,8,sup,"66,57","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,9,sup,"149,82","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,10,sup,"97,02","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,11,sup,"160,40","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,12,sup,"158,97","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,13,sup,"124,75","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,14,sup,"185,61","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,15,sup,"161,69","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,16,sup,"144,26","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,17,sup,"1.133,40","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,18,sup,"1.381,47","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,19,sup,"1.596,46","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,20,sup,"1.678,79","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,21,sup,"2.881,62","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,22,sup,"1.220,34","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,23,sup,"913,06","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,24,sup,"1.137,07","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,25,sup,"690,61","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,26,sup,"1.158,91","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,27,sup,"773,38","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,28,sup,"1.916,10","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,29,sup,"659,00","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,30,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA09,30,sup,"239,70","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,31,sup,"951,67","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA09,35,sup,"19.625,83","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,2,sup,"4,86","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,3,sup,"15,82","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,4,sup,"29,26","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,5,sup,"32,64","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,6,sup,"53,31","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,7,sup,"110,32","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,8,sup,"235,64","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,9,sup,"439,84","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,10,sup,"608,26","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,11,sup,"474,86","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,12,sup,"644,78","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,13,sup,"439,41","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,14,sup,"672,74","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,15,sup,"473,50","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,16,sup,"720,26","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,17,sup,"3.789,71","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,18,sup,"4.245,05","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,19,sup,"4.699,69","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,20,sup,"5.318,68","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,21,sup,"8.456,10","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,22,sup,"5.080,35","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,23,sup,"2.334,01","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,24,sup,"1.587,06","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,25,sup,"322,35","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,26,sup,"1.323,00","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,27,az,8,"pass 1 '11' vs pass 2 '8': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA10,27,sup,"699,95","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,28,sup,"1.168,32","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,29,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA10,29,sup,"188,60","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,30,sup,"488,00","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,31,sup,"639,19","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,32,sup,"690,94","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA10,35,sup,"45.986,50","right margin cut in the scan (p. 46: the last digits of the Totale superficie are missing on the page); superficie = sum of the 4 conduzione columns (diretta + salariati + colonia + altra forma), matches the visible digits; aziende of the 4 columns sum to the printed Totale; closes block sum and Tav. 1"
+RA11,1,az,2,"pass 1 '21' vs pass 2 '2': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA11,2,az,41,"pass 1 '411' vs pass 2 '41': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA11,2,sup,"3,79",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,4,az,89,"pass 1 '39' vs pass 2 '89': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA11,6,az,94,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,8,sup,"227,65","pass 1 '221,65' vs pass 2 '227,65': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA11,10,sup,"589,58",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,11,az,181,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,11,sup,"420,87",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,20,sup,"2.732,14",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,21,sup,"3.247,00",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,22,sup,"1.863,28",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,25,az,9,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,27,az,7,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,28,az,3,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,28,sup,"328,89",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,31,az,4,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,31,sup,"1.293,57","pass 1 '293,57' vs pass 2 '1.293,57': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA11,32,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,35,az,4.076,"pass 1 '4.016' vs pass 2 '4.076': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA12,1,az,1,"pass 1 '—' vs pass 2 '1': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA12,3,az,181,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA12,3,sup,"29,79",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA12,5,sup,"45,07",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA12,10,az,277,"pass 1 '1.277' vs pass 2 '277': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA12,14,az,135,"pass 1 '1.135' vs pass 2 '135': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA12,16,az,118,"pass 1 '11.118' vs pass 2 '118': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA12,23,sup,"1.887,35",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA12,24,az,47,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,1,az,19,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,2,az,1.057,"pass 1 '1.341.057' vs pass 2 '1.057': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,3,az,1.244,"pass 1 '8.631.244' vs pass 2 '1.244': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,4,az,1.083,"pass 1 '13.701.083' vs pass 2 '1.083': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,5,az,1.076,"pass 1 '20.521.076' vs pass 2 '1.076': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,6,az,1.290,"pass 1 '38.661.290' vs pass 2 '1.290': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,7,az,1.973,"pass 1 '73.551.973' vs pass 2 '1.973': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,8,az,2.966,"pass 1 '81.662.966' vs pass 2 '2.966': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,9,az,3.714,"pass 1 '84.703.714' vs pass 2 '3.714': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,10,az,3.054,"pass 1 '82.483.054' vs pass 2 '3.054': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,11,az,2.220,"pass 1 '42.082.220' vs pass 2 '2.220': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,12,az,2.273,"pass 1 '36.452.273' vs pass 2 '2.273': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,13,az,1.534,"pass 1 '16.411.534' vs pass 2 '1.534': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,14,az,1.705,"pass 1 '26.411.705' vs pass 2 '1.705': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,15,az,1.200,"pass 1 '4.471.200' vs pass 2 '1.200': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,16,az,1.511,"pass 1 '28.521.511' vs pass 2 '1.511': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,17,az,5.453,"pass 1 '45.245.453' vs pass 2 '5.453': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,18,az,5.085,"pass 1 '27.395.085' vs pass 2 '5.085': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,19,az,3.949,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,20,az,3.447,"pass 1 '26.903.447' vs pass 2 '3.447': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,21,az,4.083,"pass 1 '34.504.083' vs pass 2 '4.083': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,22,az,1.807,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,23,az,935,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,24,az,875,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,25,az,433,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,26,az,401,"pass 1 '6.560.401' vs pass 2 '401': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,27,az,175,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,27,sup,"15.087,43",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,28,az,126,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,29,az,60,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,30,az,36,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,31,az,89,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,32,az,40,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,33,az,20,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,34,az,2,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
