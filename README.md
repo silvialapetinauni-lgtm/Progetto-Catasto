@@ -4,6 +4,10 @@
 > (Tav. 10, regioni agrarie 1–4). Sono digitalizzate solo le RA 5–7 e la Tav. 1. Dettagli in
 > [`docs/aosta_pdf_incompleto.md`](docs/aosta_pdf_incompleto.md).
 
+> ⚠️ **Frosinone — PDF INCOMPLETO.** In `pdf_province/frosinone.pdf` mancano le pagine stampate 44–45
+> (Tav. 10, regioni agrarie 9–10). Sono digitalizzate le RA 1–8 e la Tav. 1. Dettagli in
+> [`docs/frosinone_pdf_incompleto.md`](docs/frosinone_pdf_incompleto.md).
+
 > ⚠️ **File del pilota di Torino nella radice — da non usare, da non cancellare.** `activate*`, `activate_this.py`,
 > `deactivate.bat`, `pydoc.bat`, `f2py`, `numpy-config`, `python`, `python3`, `python3.13` sono il virtualenv del
 > computer su cui è stata fatta la prima digitalizzazione (Torino), fuori da questo GitHub: contengono percorsi macOS
