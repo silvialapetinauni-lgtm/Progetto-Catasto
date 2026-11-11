@@ -203,6 +203,18 @@ def validate(prov):
     df[df.block == "TAV1"].to_csv(outdir / "long" / f"tav1_{prov.lower().replace(' ', '').replace('ì', 'i')}_long.csv", index=False)
 
     fl = pd.DataFrame(flags, columns=["check", "block", "class_code", "var", "pdf_page", "class_label", "detail"])
+    # inconsistencies printed in the volume itself (Grosseto: one 12-ha farm in class 20 in Tav. 10, class 19 in
+    # Tav. 1): listed in work/<prov>/source_discrepancies.csv after checking every cell involved on the zoom, they
+    # are reported apart and are not open flags; the data keep the values printed in Tav. 10
+    documented = fl.iloc[0:0]
+    if (work / "source_discrepancies.csv").exists():
+        known = {(r["check"], r["block"], int(r["class_code"]), r["var"]): r["note"]
+                 for r in csv.DictReader(open(work / "source_discrepancies.csv"))}
+        key = fl.apply(lambda r: (r.check, r.block, int(r.class_code) if pd.notna(r.class_code) else None, r["var"]),
+                       axis=1) if len(fl) else pd.Series([], dtype=object)
+        is_known = key.map(lambda k: k in known).astype(bool) if len(fl) else pd.Series([], dtype=bool)
+        documented = fl[is_known].assign(note=key[is_known].map(known))
+        fl = fl[~is_known]
     fl.to_csv(outdir / "flags" / f"flags_{prov.lower().replace(' ', '').replace('ì', 'i')}.csv", index=False)
     if residual is not None:
         residual.insert(0, "regioni_agrarie", "RA " + missing.replace(";", "+") + " (derived: Tav. 1 minus RAs present)")
@@ -223,6 +235,12 @@ def validate(prov):
              "- cell status: " + ", ".join(f"{k} {v}" for k, v in status.items()), "",
              "| check | flags |", "|---|---|"]
     lines += [f"| {k} | {v} |" for k, v in fl.check.value_counts().items()] or ["| (none) | 0 |"]
+    if len(documented):
+        lines += ["", f"## Incoerenze della stampa documentate ({len(documented)}, non sono flag aperti)", "",
+                  "Elencate in `work/" + work.name + "/source_discrepancies.csv`; i dati restano quelli stampati "
+                  "nella Tav. 10.", "", "| check | block | class | var | detail | note |", "|---|---|---|---|---|---|"]
+        lines += [f"| {r.check} | {r.block} | {r.class_code} | {r.var} | {r.detail} | {r.note} |"
+                  for r in documented.itertuples()]
     (outdir / "validation" / f"validation_{prov.lower().replace(' ', '').replace('ì', 'i')}.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
     if len(fl):
