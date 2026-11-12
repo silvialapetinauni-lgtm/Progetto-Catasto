@@ -1,0 +1,54 @@
+block,class_code,var,value_raw,note
+RA01,,ra_num,1,"title: pass 1 OCR '?', pass 2 '1'; RA number matches block order"
+RA01,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA02,,ra_num,2,"title: pass 1 OCR '?', pass 2 '2'; RA number matches block order"
+RA02,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA03,,ra_num,3,"title: pass 1 OCR '?', pass 2 '3'; RA number matches block order"
+RA03,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA04,,ra_num,4,"title: pass 1 OCR '?', pass 2 '4'; RA number matches block order"
+RA04,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA07,,ra_num,7,"title: pass 1 OCR '?', pass 2 '7'; RA number matches block order"
+RA07,,zona,P,"title: pass 1 OCR '?', pass 2 'P'; RA number matches block order"
+RA01,29,sup,"1.732,11",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,30,sup,"2.171,84",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,31,az,9,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,33,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,2,az,102,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,3,sup,"47,94",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,15,sup,"454,60",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,22,sup,"1.179,24",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,26,sup,"2.971,12",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,32,az,3,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,22,sup,"1.727,75",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,1,az,5,"pass 1 '—' vs pass 2 '5': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,32,az,5,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,33,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,3,az,545,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,8,sup,"943,02",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,10,sup,"1.847,67","pass 1 '11.147,67' vs pass 2 '1.847,67': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,11,sup,"1.405,10",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,31,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,32,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,35,sup,"56.779,27",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,11,az,1.486,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,12,sup,"3.849,68",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,13,sup,"2.758,46",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,14,sup,"2.746,72",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,30,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,30,sup,"219,91",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,31,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,31,sup,"297,40",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,32,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,32,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,33,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,33,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,35,az,22.555,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,35,sup,"71.236,79",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA07,30,az,5,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA07,31,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA07,31,sup,"260,86",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA08,23,az,5,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA08,28,az,5,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA09,1,az,1,"pass 1 '—' vs pass 2 '1': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA09,30,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA09,31,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum

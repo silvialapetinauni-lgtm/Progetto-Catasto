@@ -68,3 +68,5 @@ Pescara,PE,068,68,pdf_province/pescara.pdf,41,41,12,6,,tesseract:41,1;2;3;4,"PDF
 Chieti,CH,069,69,pdf_province/chieti.pdf,41,44,12,8,,,,
 Campobasso,CB,070,70,pdf_province/campobasso.pdf,41,46,12,11,,,,
 Foggia,FG,071,71,pdf_province/foggia.pdf,44,49,13,11,,tesseract:47;49,,
+Bari,BA,072,72,pdf_province/bari.pdf,41,45,12,9,,,,
+Taranto,TA,073,73,pdf_province/taranto.pdf,41,41,12,5,,,1;2;3;4,"PDF INCOMPLETO: mancano le pagine stampate 40-41 (Tav. 10, regioni agrarie 1-4)"
