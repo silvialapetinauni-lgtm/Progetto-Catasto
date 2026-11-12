@@ -59,3 +59,6 @@ Latina,LT,059,59,pdf_province/latina.pdf,43,46,12,7,,,,
 Frosinone,FR,060,60,pdf_province/frosinone.pdf,41,44,12,10,,tesseract:42,9;10,"PDF INCOMPLETO: mancano le pagine stampate 44-45 (Tav. 10, regioni agrarie 9-10)"
 Caserta,CE,061,61,pdf_province/caserta.pdf,43,46,12,8,,,,
 Benevento,BN,062,62,pdf_province/benevento.pdf,57,59,12,5,,tesseract:57,,
+Napoli,NA,063,63,pdf_province/napoli.pdf,41,44,12,7,,,,
+Avellino,AV,064,64,pdf_province/avellino.pdf,41,45,12,10,,tesseract:41;43;44;45,,
+Salerno,SA,065,65,pdf_province/salerno.pdf,44,52,13,17,,,,
