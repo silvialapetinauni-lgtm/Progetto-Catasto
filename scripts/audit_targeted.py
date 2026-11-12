@@ -33,8 +33,8 @@ MOTIVO = {"A": "riletta su zoom / ricostruita da somma di riga",
 
 
 def strata(prov):
-    work = ROOT / "work" / prov.lower().replace(" ", "").replace("ì", "i")
-    long = pd.read_csv(ROOT / "output" / "long" / f"tav10_{prov.lower().replace(' ', '').replace('ì', 'i')}_long.csv", dtype=str)
+    work = ROOT / "work" / prov.lower().replace(" ", "").replace("ì", "i").replace("'", "")
+    long = pd.read_csv(ROOT / "output" / "long" / f"tav10_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}_long.csv", dtype=str)
     notes = {}
     if (work / "resolutions.csv").exists():
         for r in csv.DictReader(open(work / "resolutions.csv")):
@@ -77,7 +77,7 @@ def draw(prov):
 
     path.parent.mkdir(parents=True, exist_ok=True)
 def write(prov, pick, sizes):
-    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '').replace('ì', 'i')}.xlsx"
+    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}.xlsx"
     wb = Workbook()
     ws = wb.active
     ws.title = "audit"
@@ -124,7 +124,7 @@ def write(prov, pick, sizes):
 
 if __name__ == "__main__":
     prov = sys.argv[1]
-    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '').replace('ì', 'i')}.xlsx"
+    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}.xlsx"
     if path.exists() and "--force" not in sys.argv:
         sys.exit(f"{path.name} exists: use --force to replace it")
     write(prov, *draw(prov))

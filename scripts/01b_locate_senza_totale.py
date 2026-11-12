@@ -188,7 +188,7 @@ def make_crops(img, page_w, page_h, words, names, crops_dir, keep_first=False):
 
 def main(provincia):
     book = next(b for b in csv.DictReader(open(ROOT / "config" / "books.csv")) if b["provincia"] == provincia)
-    work = ROOT / "work" / provincia.lower().replace(" ", "").replace("ì", "i")
+    work = ROOT / "work" / provincia.lower().replace(" ", "").replace("ì", "i").replace("'", "")
     pages_dir, crops_dir = work / "pages", work / "crops"
     pages_dir.mkdir(parents=True, exist_ok=True)
     crops_dir.mkdir(parents=True, exist_ok=True)
