@@ -1,0 +1,62 @@
+block,class_code,var,value_raw,note
+RA05,1,az,—,"pass 1 '?' vs pass 2 '—': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,10,sup,"1.023,85","pass 1 '23,85' vs pass 2 '1.023,85': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,12,sup,"1.119,61","pass 1 '119,61' vs pass 2 '1.119,61': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,17,sup,"3.162,14","pass 1 '162,14' vs pass 2 '3.162,14': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,18,sup,"2.291,06","pass 1 '291,06' vs pass 2 '2.291,06': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,19,sup,"1.335,66","pass 1 '335,66' vs pass 2 '1.335,66': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,20,sup,"1.234,26","pass 1 '234,26' vs pass 2 '1.234,26': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,33,sup,—,"pass 1 '?' vs pass 2 '—': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,34,az,—,"pass 1 '?' vs pass 2 '—': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,1,az,—,"pass 1 '?' vs pass 2 '—': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,7,sup,"245,17","pass 1 '?' vs pass 2 '245,17': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,28,az,—,"pass 1 '?' vs pass 2 '—': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,31,az,—,"pass 1 '?' vs pass 2 '—': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,32,az,—,"pass 1 '?' vs pass 2 '—': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,33,az,—,"pass 1 '?' vs pass 2 '—': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,33,sup,—,"pass 1 '?' vs pass 2 '—': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,34,az,—,"pass 1 '?' vs pass 2 '—': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,2,az,313,"pass 1 '?' vs pass 2 '313': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,6,az,764,"pass 1 '2.483.764' vs pass 2 '764': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,7,az,1.277,"pass 1 '?' vs pass 2 '1.277': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,11,az,1.546,"pass 1 '93.951.546' vs pass 2 '1.546': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,15,az,706,"pass 1 '4.262.706' vs pass 2 '706': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,21,az,410,"pass 1 '?' vs pass 2 '410': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,21,sup,"7.082,52","pass 1 '?' vs pass 2 '7.082,52': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,29,az,3,"pass 1 '?' vs pass 2 '3': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,32,az,6,"pass 1 '?' vs pass 2 '6': pass-2 value = sum of the 4 conduzione columns on the same row (text layer), block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,,ra_num,5,"title: pass 1 OCR '?', pass 2 '5'; RA number matches block order"
+RA05,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA05,23,az,8,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,24,az,4,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,25,az,1,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,26,az,2,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,27,az,2,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,28,az,1,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,29,az,2,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,30,az,1,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,31,az,1,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA05,32,az,1,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,22,az,33,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,24,az,6,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,25,az,2,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,26,az,1,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,27,az,1,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+RA06,29,az,1,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,1,az,1,"pass 1 '—' taken from the neighbouring column; printed value '1' read on the strip, Tav. 1 block sum closes"
+TAV1,3,az,608,pass 1 '502.608' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,4,az,641,pass 1 '974.641' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,5,az,712,pass 1 '1.718.712' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,9,sup,"3.207,06","OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,12,az,1.730,pass 1 '99.251.730' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,13,az,1.058,pass 1 '46.441.058' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,14,az,1.194,pass 1 '33.771.194' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,16,az,918,pass 1 '3.000.918' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,16,sup,"4.476,75","OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,17,az,2.337,pass 1 '86.852.337' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,18,az,1.281,pass 1 '87.121.281' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,19,az,618,pass 1 '5.847.618' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,20,az,459,pass 1 '4.202.459' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes
+TAV1,24,az,40,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,34,az,1,"OCR unreadable; pass-2 visual reading of the strip, block sum closes (Tav. 1 sum not available: RA 1-4 missing)"
+TAV1,35,az,23.505,pass 1 '235.051' merges digits of the cut-off column to the left; its trailing digits are the pass-2 value; Tav. 1 block sum closes

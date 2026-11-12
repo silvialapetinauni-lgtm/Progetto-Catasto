@@ -67,7 +67,7 @@ def read_pass(folder):
 
 # ---------------------------------------------------------------- main validation
 def validate(prov):
-    work, outdir = ROOT / "work" / prov.lower().replace(" ", "").replace("ì", "i"), ROOT / "output"
+    work, outdir = ROOT / "work" / prov.lower().replace(" ", "").replace("ì", "i").replace("'", ""), ROOT / "output"
     for sub in ("long", "flags", "validation"):
         (outdir / sub).mkdir(parents=True, exist_ok=True)
     outdir.mkdir(exist_ok=True)
@@ -199,8 +199,8 @@ def validate(prov):
     long.insert(7, "class_label", long.class_code.map(classes["label"]))
     long.insert(8, "suffix", long.class_code.map(classes["suffix"]))
     long["pdf_page"] = long.block.map(pages)
-    long.to_csv(outdir / "long" / f"tav10_{prov.lower().replace(' ', '').replace('ì', 'i')}_long.csv", index=False)
-    df[df.block == "TAV1"].to_csv(outdir / "long" / f"tav1_{prov.lower().replace(' ', '').replace('ì', 'i')}_long.csv", index=False)
+    long.to_csv(outdir / "long" / f"tav10_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}_long.csv", index=False)
+    df[df.block == "TAV1"].to_csv(outdir / "long" / f"tav1_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}_long.csv", index=False)
 
     fl = pd.DataFrame(flags, columns=["check", "block", "class_code", "var", "pdf_page", "class_label", "detail"])
     # inconsistencies printed in the volume itself (Grosseto: one 12-ha farm in class 20 in Tav. 10, class 19 in
@@ -215,10 +215,10 @@ def validate(prov):
         is_known = key.map(lambda k: k in known).astype(bool) if len(fl) else pd.Series([], dtype=bool)
         documented = fl[is_known].assign(note=key[is_known].map(known))
         fl = fl[~is_known]
-    fl.to_csv(outdir / "flags" / f"flags_{prov.lower().replace(' ', '').replace('ì', 'i')}.csv", index=False)
+    fl.to_csv(outdir / "flags" / f"flags_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}.csv", index=False)
     if residual is not None:
         residual.insert(0, "regioni_agrarie", "RA " + missing.replace(";", "+") + " (derived: Tav. 1 minus RAs present)")
-        residual.to_csv(outdir / "long" / f"tav10_{prov.lower().replace(' ', '').replace('ì', 'i')}_residuo_ra_mancanti.csv", index=False)
+        residual.to_csv(outdir / "long" / f"tav10_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}_residuo_ra_mancanti.csv", index=False)
 
     n_cells = len(df) * 2
     status = pd.concat([df[f"{v}_status"] for v in VARS]).value_counts()
@@ -227,7 +227,7 @@ def validate(prov):
         warn = [f"> **ATTENZIONE — {book.get('note', '')}.**", f"> Regioni agrarie mancanti: "
                 f"{missing.replace(';', ', ')}. Il controllo Σ RA = Tav. 1 non è possibile: è sostituito dal controllo "
                 f"sul residuo Tav. 1 − RA presenti (≥ 0, media nella classe), scritto in "
-                f"`output/long/tav10_{prov.lower().replace(' ', '').replace('ì', 'i')}_residuo_ra_mancanti.csv`.", ""]
+                f"`output/long/tav10_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}_residuo_ra_mancanti.csv`.", ""]
     lines = [f"# Validation — {prov}", "", *warn,
              f"- blocks: {len(blocks)} ({sum(b.startswith('RA') for b in blocks)} regioni agrarie + Tav. 1)",
              f"- cells: {n_cells}",
@@ -241,7 +241,7 @@ def validate(prov):
                   "nella Tav. 10.", "", "| check | block | class | var | detail | note |", "|---|---|---|---|---|---|"]
         lines += [f"| {r.check} | {r.block} | {r.class_code} | {r.var} | {r.detail} | {r.note} |"
                   for r in documented.itertuples()]
-    (outdir / "validation" / f"validation_{prov.lower().replace(' ', '').replace('ì', 'i')}.md").write_text("\n".join(lines) + "\n")
+    (outdir / "validation" / f"validation_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
     if len(fl):
         print("\nflags:")
@@ -255,7 +255,7 @@ def draw_audit(prov, long):
     from openpyxl.styles import Alignment, Font, PatternFill
     from openpyxl.worksheet.datavalidation import DataValidation
 
-    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '').replace('ì', 'i')}.xlsx"
+    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}.xlsx"
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists():
         print(f"\n{path.name} already exists: not overwritten")
@@ -327,7 +327,7 @@ def score_audit(prov):
     """Score a filled audit sheet. A targeted sheet (scripts/audit_targeted.py, column K "motivo") is
     reported by stratum: it over-samples the cells the OCR got wrong, so no whole-table error bound is given."""
     from openpyxl import load_workbook
-    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '').replace('ì', 'i')}.xlsx"
+    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}.xlsx"
     ws = load_workbook(path).active
     rows = [r for r in ws.iter_rows(min_row=2, values_only=True) if r[0] is not None]
     done = [r for r in rows if str(r[7] or "").strip().lower() in ("si", "sì", "no")]
@@ -364,7 +364,7 @@ def score_audit(prov):
                   "| id | classe | colonna | trascritto | motivo | annotazione |", "|---|---|---|---|---|---|"]
         lines += [f"| {r[1]} | {r[4]} | {r[5]} | {r[6]} | {r[10] or ''} | {remark(r[9])} |"
                   for r in notes]
-    res = ROOT / "output" / "audit_results" / f"audit_result_{prov.lower().replace(' ', '').replace('ì', 'i')}.md"
+    res = ROOT / "output" / "audit_results" / f"audit_result_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}.md"
     res.parent.mkdir(parents=True, exist_ok=True)
     res.write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
