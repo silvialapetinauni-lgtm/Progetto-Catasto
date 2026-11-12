@@ -1,0 +1,144 @@
+block,class_code,var,value_raw,note
+RA03,,ra_num,3,"title: pass 1 OCR '?', pass 2 '3'; RA number matches block order"
+RA03,,zona,M,"title: pass 1 OCR '?', pass 2 'M'; RA number matches block order"
+RA04,,ra_num,4,"title: pass 1 OCR '?', pass 2 '4'; RA number matches block order"
+RA04,,zona,M,"title: pass 1 OCR '?', pass 2 'M'; RA number matches block order"
+RA11,,ra_num,11,"title: pass 1 OCR '?', pass 2 '11'; RA number matches block order"
+RA11,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA01,1,az,2,"pass 1 '—' vs pass 2 '2': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA01,2,az,11,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,22,az,54,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,27,sup,"341,82",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,31,sup,"4.955,50",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,35,az,6.165,"pass 1 '8.165' vs pass 2 '6.165': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA01,35,sup,"42.649,62",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,6,sup,"28,34",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,10,sup,"926,80",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,33,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,35,sup,"34.630,08","pass 1 '34.830,08' vs pass 2 '34.630,08': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA03,4,sup,"9,03",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,6,az,45,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,10,sup,"754,02",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,11,sup,"784,07",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,18,sup,"1.377,05",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,26,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,33,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,3,sup,"9,02",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,12,sup,"1.775,03",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,25,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,30,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,30,sup,"246,00",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,2,sup,"1,00","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,3,sup,"9,32","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,4,sup,"26,80","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,5,sup,"26,80","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,6,sup,"73,62","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,7,sup,"216,42","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,8,sup,"422,56","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,9,sup,"862,66","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,10,sup,"1.324,17","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,11,sup,"1.497,00","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,12,sup,"2.140,56","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,13,sup,"1.677,53","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,14,sup,"2.470,41","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,15,sup,"1.796,71","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,16,sup,"2.534,73","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,17,sup,"9.232,17","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,18,sup,"6.300,86","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,19,sup,"3.187,55","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,20,sup,"2.270,35","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,21,sup,"2.784,17","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,23,sup,"679,73","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,25,sup,"350,57","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,26,sup,"348,03","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,27,sup,"179,00","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,28,sup,"539,76","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,29,sup,"537,52","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,30,sup,"442,07","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,31,az,4,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,32,sup,"1.281,67","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,35,sup,"46.201,97","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,2,sup,"1,64","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,3,sup,"8,82","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,4,sup,"13,87","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,5,sup,"31,76","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,6,az,73,"pass 1 '13' vs pass 2 '73': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA06,6,sup,"34,78","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,8,sup,"195,59","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,9,sup,"376,22","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,10,sup,"597,87","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,11,sup,"565,10","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,12,sup,"772,09","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,13,sup,"645,97","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,15,sup,"588,75","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,16,sup,"813,88","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,17,sup,"2.792,93","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,18,sup,"1.347,03","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,19,sup,"719,60","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,20,sup,"449,65","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,22,sup,"224,69","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,23,sup,"417,15","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,24,sup,"317,14","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,25,sup,"98,00","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,26,sup,"265,70","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,27,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,27,sup,"90,73","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,28,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,28,sup,"111,43","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,31,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,31,sup,"446,65","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,32,sup,"2.442,24","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,33,sup,"5.856,03","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,35,az,3.352,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,35,sup,"22.493,24","scan cuts the right margin (p. 43): Totale superficie rebuilt as the sum of the 4 conduzione columns, read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA07,9,sup,"622,60",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA07,16,sup,"1.792,07",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA08,14,sup,"677,00",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA08,27,az,9,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA08,30,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA08,32,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA08,35,az,4.758,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA09,12,sup,"821,70","pass 1 '1.121,70' vs pass 2 '821,70': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA09,35,az,4.168,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA09,35,sup,"24.530,70","pass 1 '24.630,78' vs pass 2 '24.530,70': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA10,17,sup,"4.950,17","pass 1 '4.956,17' vs pass 2 '4.950,17': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA10,21,sup,"2.471,29",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA10,35,sup,"30.657,14",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,18,sup,"6.727,02",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,27,az,17,"pass 1 '11' vs pass 2 '17': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA11,32,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA11,35,az,6.664,"pass 1 '6.864' vs pass 2 '6.664': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA11,35,sup,"50.264,99",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,1,az,21,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,2,az,175,"pass 1 '55.175' vs pass 2 '175': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,3,az,617,"pass 1 '793.617' vs pass 2 '617': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,4,az,914,"pass 1 '1.895.914' vs pass 2 '914': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,5,az,889,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,6,az,1.437,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,7,az,2.538,"pass 1 '130.932.538' vs pass 2 '2.538': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,8,az,3.492,"pass 1 '200.053.492' vs pass 2 '3.492': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,9,az,5.467,"pass 1 '438.095.467' vs pass 2 '5.467': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,10,az,5.501,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,11,az,4.520,"pass 1 '399.184.520' vs pass 2 '4.520': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,12,az,4.846,"pass 1 '504.846' vs pass 2 '4.846': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,13,az,3.482,"pass 1 '352.543.482' vs pass 2 '3.482': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,14,az,3.890,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,15,az,2.634,"pass 1 '265.062.634' vs pass 2 '2.634': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,16,az,2.971,"pass 1 '430.022.971' vs pass 2 '2.971': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,18,az,4.681,"pass 1 '714.754.681' vs pass 2 '4.681': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,19,az,2.133,"pass 1 '448.802.133' vs pass 2 '2.133': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,20,az,1.289,"pass 1 '397.591.289' vs pass 2 '1.289': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,21,az,1.365,"pass 1 '448.851.365' vs pass 2 '1.365': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,22,az,514,"pass 1 '38.032.514' vs pass 2 '514': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,23,az,311,"pass 1 '5.733.311' vs pass 2 '311': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,24,az,288,"pass 1 '17.626.288' vs pass 2 '288': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,25,az,114,"pass 1 '18.226.114' vs pass 2 '114': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,26,az,136,"pass 1 '40.327.136' vs pass 2 '136': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,27,az,59,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,27,sup,"5.125,78","pass 1 '51.211,78' vs pass 2 '5.125,78': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,28,az,41,"pass 1 '2.526.941' vs pass 2 '41': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,29,az,29,"pass 1 '2.000.029' vs pass 2 '29': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,30,az,12,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,31,az,57,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,32,az,37,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,33,az,13,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
