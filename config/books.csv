@@ -65,3 +65,6 @@ Salerno,SA,065,65,pdf_province/salerno.pdf,44,52,13,17,,,,
 L'Aquila,AQ,066,66,pdf_province/l'aquila.pdf,34,40,13,14,,tesseract:37;39;40;13,,
 Teramo,TE,067,67,pdf_province/teramo.pdf,41,43,12,6,,tesseract:12,,
 Pescara,PE,068,68,pdf_province/pescara.pdf,41,41,12,6,,tesseract:41,1;2;3;4,"PDF INCOMPLETO: mancano le pagine stampate 40-41 (Tav. 10, regioni agrarie 1-4)"
+Chieti,CH,069,69,pdf_province/chieti.pdf,41,44,12,8,,,,
+Campobasso,CB,070,70,pdf_province/campobasso.pdf,41,46,12,11,,,,
+Foggia,FG,071,71,pdf_province/foggia.pdf,44,49,13,11,,tesseract:47;49,,
