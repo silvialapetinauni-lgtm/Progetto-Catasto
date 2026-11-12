@@ -1,0 +1,36 @@
+regioni_agrarie,class_code,class_label,az,sup
+RA 9+10 (derived: Tav. 1 minus RAs present),1,Senza terreno agrario,2,0.0
+RA 9+10 (derived: Tav. 1 minus RAs present),2,"fino a 0,10",101,8.48
+RA 9+10 (derived: Tav. 1 minus RAs present),3,"0,11 - 0,20",374,61.2
+RA 9+10 (derived: Tav. 1 minus RAs present),4,"0,21 - 0,30",510,136.57
+RA 9+10 (derived: Tav. 1 minus RAs present),5,"0,31 - 0,40",390,143.89
+RA 9+10 (derived: Tav. 1 minus RAs present),6,"0,41 - 0,50",488,223.82
+RA 9+10 (derived: Tav. 1 minus RAs present),7,"0,51 - 0,75",1115,696.62
+RA 9+10 (derived: Tav. 1 minus RAs present),8,"0,76 - 1,00",1456,1305.62
+RA 9+10 (derived: Tav. 1 minus RAs present),9,"1,01 - 1,50",1811,2328.07
+RA 9+10 (derived: Tav. 1 minus RAs present),10,"1,51 - 2,00",1837,3289.32
+RA 9+10 (derived: Tav. 1 minus RAs present),11,"2,01 - 2,50",1053,2419.21
+RA 9+10 (derived: Tav. 1 minus RAs present),12,"2,51 - 3,00",1162,3248.6
+RA 9+10 (derived: Tav. 1 minus RAs present),13,"3,01 - 3,50",657,2155.51
+RA 9+10 (derived: Tav. 1 minus RAs present),14,"3,51 - 4,00",719,2745.21
+RA 9+10 (derived: Tav. 1 minus RAs present),15,"4,01 - 4,50",449,1932.08
+RA 9+10 (derived: Tav. 1 minus RAs present),16,"4,51 - 5,00",470,2269.38
+RA 9+10 (derived: Tav. 1 minus RAs present),17,"5,01 - 7,50",1166,7137.39
+RA 9+10 (derived: Tav. 1 minus RAs present),18,"7,51 - 10,00",576,4984.24
+RA 9+10 (derived: Tav. 1 minus RAs present),19,"10,01 - 12,50",211,2371.92
+RA 9+10 (derived: Tav. 1 minus RAs present),20,"12,51 - 15,00",111,1507.23
+RA 9+10 (derived: Tav. 1 minus RAs present),21,"15,01 - 20,00",100,1710.1
+RA 9+10 (derived: Tav. 1 minus RAs present),22,"20,01 - 25,00",33,753.52
+RA 9+10 (derived: Tav. 1 minus RAs present),23,"25,01 - 30,00",24,672.77
+RA 9+10 (derived: Tav. 1 minus RAs present),24,"30,01 - 40,00",14,478.36
+RA 9+10 (derived: Tav. 1 minus RAs present),25,"40,01 - 50,00",8,359.88
+RA 9+10 (derived: Tav. 1 minus RAs present),26,"50,01 - 75,00",15,873.16
+RA 9+10 (derived: Tav. 1 minus RAs present),27,"75,01 - 100,00",4,332.97
+RA 9+10 (derived: Tav. 1 minus RAs present),28,"100,01 - 150,00",7,850.44
+RA 9+10 (derived: Tav. 1 minus RAs present),29,"150,01 - 200,00",6,1028.74
+RA 9+10 (derived: Tav. 1 minus RAs present),30,"200,01 - 250,00",3,679.39
+RA 9+10 (derived: Tav. 1 minus RAs present),31,"250,01 - 500,00",1,264.8
+RA 9+10 (derived: Tav. 1 minus RAs present),32,"500,01 - 1.000,00",5,3309.83
+RA 9+10 (derived: Tav. 1 minus RAs present),33,"1.000,01 - 2.500,00",4,4326.68
+RA 9+10 (derived: Tav. 1 minus RAs present),34,oltre 2.500,1,5741.38
+RA 9+10 (derived: Tav. 1 minus RAs present),35,TOTALE,11883,60346.38
