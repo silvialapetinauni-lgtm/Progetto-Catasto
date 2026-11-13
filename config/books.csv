@@ -75,3 +75,6 @@ Lecce,LE,075,75,pdf_province/lecce.pdf,33,36,12,7,,,,
 Potenza,PZ,076,76,pdf_province/potenza.pdf,42,48,13,13,,,,
 Matera,MT,077,77,pdf_province/matera.pdf,43,44,12,8,,,5;6;7;8,"PDF INCOMPLETO: mancano le pagine stampate 44-45 (Tav. 10, regioni agrarie 5-8)"
 Cosenza,CS,078,78,pdf_province/cosenza.pdf,44,53,13,19,,,,
+Catanzaro,CZ,079,79,pdf_province/catanzaro.pdf,44,53,13,19,,tesseract:44;47;48;49,,
+Reggio di Calabria,RC,080,80,pdf_province/reggio di calabria.pdf,43,48,12,11,,tesseract:47;48,,
+Trapani,TP,081,81,work/trapani/trapani_pagine.pdf,43,45,14,6,,,,"PDF a doppia pagina: pdf_province/trapani.pdf diviso in pagine singole da scripts/split_spreads.py (work/trapani/trapani_pagine.pdf)"

@@ -122,6 +122,10 @@ I seguenti script sorgente Python si trovano nella cartella `scripts/` e sono pr
 - `scripts/pagesource.py`: se il PDF non è nel repo (Torino) usa le pagine già renderizzate in `work/<prov>/pages/` con OCR Tesseract (`apt-get install tesseract-ocr`).
 - Procedura completa e risultati dell'audit di ottobre 2026: `docs/audit_2026-10.md`.
 
+## Libri scansionati a doppia pagina (es. Trapani)
+
+- `pdf_province/trapani.pdf` ha 23 pagine orizzontali, ognuna con due pagine stampate affiancate. **`python3 scripts/split_spreads.py pdf_province/trapani.pdf work/trapani/trapani_pagine.pdf`** divide ogni pagina in due (pagina p → pagine 2p−1 e 2p) mantenendo lo strato di testo; in `config/books.csv` la colonna `pdf` punta alla copia divisa e i numeri di pagina si riferiscono a quella.
+
 ## Libri incompleti o senza livello di testo (es. Aosta)
 
 - `config/books.csv`, colonna `missing_ra` (es. `1;2;3;4`): RA le cui pagine mancano dal PDF. I blocchi

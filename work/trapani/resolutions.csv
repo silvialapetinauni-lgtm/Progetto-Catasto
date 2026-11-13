@@ -1,0 +1,247 @@
+block,class_code,var,value_raw,note
+RA02,,ra_num,2,"title: pass 1 OCR '?', pass 2 '2'; RA number matches block order"
+RA02,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA03,,ra_num,3,"title: pass 1 OCR '?', pass 2 '3'; RA number matches block order"
+RA03,,zona,C,"title: pass 1 OCR '?', pass 2 'C'; RA number matches block order"
+RA04,,ra_num,4,"title: pass 1 OCR '?', pass 2 '4'; RA number matches block order"
+RA04,,zona,P,"title: pass 1 OCR '?', pass 2 'P'; RA number matches block order"
+RA05,,ra_num,5,"title: pass 1 OCR '?', pass 2 '5'; RA number matches block order"
+RA05,,zona,P,"title: pass 1 OCR '?', pass 2 'P'; RA number matches block order"
+RA06,,zona,C,"title: pass 1 OCR 'P', pass 2 'C'; RA number matches block order"
+RA01,5,sup,"291,55",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,11,sup,"2.124,59",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,16,sup,"1.996,67","pass 1 '1.996,61' vs pass 2 '1.996,67': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA01,22,sup,"2.255,15",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,25,sup,"2.278,68",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,26,sup,"2.638,11",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,27,sup,"1.741,76","pass 1 '1.141,76' vs pass 2 '1.741,76': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA01,29,az,2,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,31,sup,"821,10","pass 1 '1.121,10' vs pass 2 '821,10': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA01,35,sup,"58.994,63",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,4,sup,"232,69",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,9,sup,"1.819,92",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,15,az,337,"pass 1 '267' vs pass 2 '337': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,15,sup,"1.438,99","pass 1 '1.273,01' vs pass 2 '1.438,99': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,16,az,267,"pass 1 '804' vs pass 2 '267': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,16,sup,"1.273,01","pass 1 '4.907,49' vs pass 2 '1.273,01': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,17,az,804,"pass 1 '429' vs pass 2 '804': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,17,sup,"4.907,49","pass 1 '3.718,86' vs pass 2 '4.907,49': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,18,az,429,"pass 1 '233' vs pass 2 '429': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,18,sup,"3.718,86","pass 1 '2.609,41' vs pass 2 '3.718,86': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,19,az,233,"pass 1 '154' vs pass 2 '233': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,19,sup,"2.609,41","pass 1 '2.115,01' vs pass 2 '2.609,41': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,20,az,154,"pass 1 '176' vs pass 2 '154': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,20,sup,"2.115,01","pass 1 '3.028,31' vs pass 2 '2.115,01': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,21,az,176,"pass 1 '93' vs pass 2 '176': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,21,sup,"3.028,31","pass 1 '2.104,65' vs pass 2 '3.028,31': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,22,az,93,"pass 1 '68' vs pass 2 '93': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,22,sup,"2.104,65","pass 1 '1.887,69' vs pass 2 '2.104,65': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,23,az,68,"pass 1 '46' vs pass 2 '68': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,23,sup,"1.887,69","pass 1 '1.612,83' vs pass 2 '1.887,69': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,24,az,46,"pass 1 '36' vs pass 2 '46': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,24,sup,"1.612,83",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,25,az,36,"pass 1 '47' vs pass 2 '36': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,25,sup,"1.626,89","pass 1 '2.855,46' vs pass 2 '1.626,89': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,26,az,47,"pass 1 '18' vs pass 2 '47': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,26,sup,"2.855,46","pass 1 '1.551,20' vs pass 2 '2.855,46': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,27,sup,"1.551,20","pass 1 '2.261,78' vs pass 2 '1.551,20': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,28,az,18,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,28,sup,"2.261,78","pass 1 '1.046,46' vs pass 2 '2.261,78': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,29,az,6,"pass 1 '2' vs pass 2 '6': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,29,sup,"1.046,46","pass 1 '437,41' vs pass 2 '1.046,46': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,30,sup,"437,41",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,31,az,4,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,31,sup,"1.181,22",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,32,az,2,"pass 1 '—' vs pass 2 '2': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,32,sup,"1.471,86","pass 1 '—' vs pass 2 '1.471,86': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,33,az,1,"pass 1 '—' vs pass 2 '1': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,33,sup,"1.913,79","pass 1 '—' vs pass 2 '1.913,79': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,34,az,—,"pass 1 '14.252' vs pass 2 '—': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,34,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,35,az,14.252,"pass 1 '—' vs pass 2 '14.252': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,35,sup,"52.941,34","pass 1 '—' vs pass 2 '52.941,34': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA03,1,az,9,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,11,sup,"554,28",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,12,az,278,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,13,az,98,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,15,sup,"236,32",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,16,sup,"378,57",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,17,sup,"654,36",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,19,az,6,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,19,sup,"65,68",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,21,az,4,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,21,sup,"69,83",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,22,az,1,"pass 1 '—' vs pass 2 '1': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA03,22,sup,"22,37","pass 1 '—' vs pass 2 '22,37': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA03,26,az,3,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,27,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,27,sup,"96,00",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,32,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,35,az,3.189,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,35,sup,"6.893,34",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,2,az,1.138,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,5,az,757,"pass 1 '157' vs pass 2 '757': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,9,sup,"2.268,54",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,14,az,633,"pass 1 '457' vs pass 2 '633': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,14,sup,"2.385,99","pass 1 '1.946,46' vs pass 2 '2.385,99': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,15,az,457,"pass 1 '395' vs pass 2 '457': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,15,sup,"1.946,46","pass 1 '1.881,00' vs pass 2 '1.946,46': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,16,az,395,"pass 1 '1.194' vs pass 2 '395': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,16,sup,"1.881,00","pass 1 '7.326,12' vs pass 2 '1.881,00': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,17,az,1.194,"pass 1 '569' vs pass 2 '1.194': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,17,sup,"7.326,12","pass 1 '4.904,63' vs pass 2 '7.326,12': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,18,az,569,"pass 1 '296' vs pass 2 '569': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,18,sup,"4.904,63",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,19,az,296,"pass 1 '179' vs pass 2 '296': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,19,sup,"3.291,99","pass 1 '2.438,67' vs pass 2 '3.291,99': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,20,az,179,"pass 1 '161' vs pass 2 '179': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,20,sup,"2.438,67","pass 1 '2.784,49' vs pass 2 '2.438,67': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,21,az,161,"pass 1 '90' vs pass 2 '161': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,21,sup,"2.784,49","pass 1 '2.006,18' vs pass 2 '2.784,49': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,22,az,90,"pass 1 '85' vs pass 2 '90': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,22,sup,"2.006,18","pass 1 '2.320,64' vs pass 2 '2.006,18': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,23,az,85,"pass 1 '69' vs pass 2 '85': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,23,sup,"2.320,64","pass 1 '2.410,08' vs pass 2 '2.320,64': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,24,az,69,"pass 1 '37' vs pass 2 '69': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,24,sup,"2.410,08","pass 1 '1.626,28' vs pass 2 '2.410,08': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,25,az,37,"pass 1 '47' vs pass 2 '37': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,25,sup,"1.626,28","pass 1 '2.860,69' vs pass 2 '1.626,28': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,26,az,47,"pass 1 '24' vs pass 2 '47': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,26,sup,"2.860,69",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,27,az,24,"pass 1 '14' vs pass 2 '24': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,27,sup,"2.084,47","pass 1 '1.676,76' vs pass 2 '2.084,47': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,28,az,14,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,28,sup,"1.676,76","pass 1 '856,55' vs pass 2 '1.676,76': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,29,az,5,"pass 1 '8' vs pass 2 '5': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,29,sup,"856,55",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,30,az,5,"pass 1 '—' vs pass 2 '5': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,30,sup,"1.077,98","pass 1 '—' vs pass 2 '1.077,98': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,31,az,8,"pass 1 '—' vs pass 2 '8': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,31,sup,"2.715,21","pass 1 '—' vs pass 2 '2.715,21': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,34,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,34,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA04,35,az,17.896,"pass 1 '—' vs pass 2 '17.896': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA04,35,sup,"60.926,21","pass 1 '—' vs pass 2 '60.926,21': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,1,az,151,"pass 1 '—' vs pass 2 '151': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,2,az,271,"pass 1 '—' vs pass 2 '271': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,2,sup,"18,96","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,3,az,663,"pass 1 '151' vs pass 2 '663': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,3,sup,"109,67","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,4,az,684,"pass 1 '271' vs pass 2 '684': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,4,sup,"171,80","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,5,az,709,"pass 1 '663' vs pass 2 '709': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,5,sup,"253,54","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,6,az,714,"pass 1 '684' vs pass 2 '714': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,6,sup,"317,62","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,7,az,1.267,"pass 1 '709' vs pass 2 '1.267': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,7,sup,"788,59","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,8,az,1.126,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,8,sup,"980,17","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,9,az,1.591,"pass 1 '1.267' vs pass 2 '1.591': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,9,sup,"1.965,38","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,10,az,1.046,"pass 1 '1.126' vs pass 2 '1.046': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,11,az,747,"pass 1 '1.591' vs pass 2 '747': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,11,sup,"1.672,66","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,12,az,584,"pass 1 '1.046' vs pass 2 '584': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,12,sup,"1.602,04","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,13,az,559,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,13,sup,"1.827,69","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,14,az,415,"pass 1 '559.584' vs pass 2 '415': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,14,sup,"1.569,17","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,15,az,287,"pass 1 '415' vs pass 2 '287': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,15,sup,"1.219,55","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,16,az,229,"pass 1 '287' vs pass 2 '229': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,16,sup,"1.088,74","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,17,az,657,"pass 1 '229' vs pass 2 '657': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,17,sup,"4.011,52","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,18,az,343,"pass 1 '651' vs pass 2 '343': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,18,sup,"2.956,26","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,19,az,151,"pass 1 '343' vs pass 2 '151': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,19,sup,"1.695,87","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,20,az,110,"pass 1 '151' vs pass 2 '110': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,20,sup,"1.527,60","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,21,az,122,"pass 1 '110' vs pass 2 '122': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,21,sup,"2.136,00","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,22,az,63,"pass 1 '122' vs pass 2 '63': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,22,sup,"1.403,80","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,23,az,43,"pass 1 '63' vs pass 2 '43': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,23,sup,"1.188,75","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,24,az,55,"pass 1 '43' vs pass 2 '55': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,24,sup,"1.897,00","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,25,az,46,"pass 1 '55' vs pass 2 '46': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,25,sup,"2.060,82","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,26,az,43,"pass 1 '46' vs pass 2 '43': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,26,sup,"2.666,21","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,27,az,15,"pass 1 '43' vs pass 2 '15': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,27,sup,"1.338,23","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,28,az,21,"pass 1 '15' vs pass 2 '21': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,28,sup,"2.495,17","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,29,az,9,"pass 1 '21' vs pass 2 '9': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,29,sup,"1.544,09","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA05,30,az,—,"pass 1 '9' vs pass 2 '—': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA05,30,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,31,az,5,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,35,sup,"44.078,65","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,2,az,6,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,3,sup,"6,20","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,6,sup,"4,54","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,8,sup,"14,87","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,11,sup,"46,42","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,12,sup,"49,46","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,14,sup,"32,94","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,15,sup,"25,37","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,16,sup,"18,94","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,19,sup,"125,82","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,20,sup,"97,85","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,21,sup,"254,92","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,22,sup,"110,00","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,23,az,3,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,23,sup,"83,40","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,24,sup,"302,81","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,25,az,6,"pass 1 '10' vs pass 2 '6': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA06,25,sup,"272,81","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,26,sup,"400,46","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,27,sup,"160,99","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,28,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,28,sup,"137,51","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,29,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA06,29,sup,"190,31","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+RA06,31,sup,"418,45","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+TAV1,28,az,67,"pass 1 '61' vs pass 2 '67': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,35,az,65.011,"pass 1 '65.811' vs pass 2 '65.011': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA03,10,sup,"884,00",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA05,10,sup,"1.838,17","Totale superficie faded in the scan: rebuilt as the sum of the 4 conduzione columns read on the full row, matching the visible digits; confirmed by block sum and Tav. 1 sum"
+TAV1,2,sup,"174,19","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,3,sup,"626,77","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,4,sup,"963,94","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,5,sup,"1.078,62","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,6,sup,"1.461,07","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,7,sup,"3.667,44","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,8,sup,"4.740,38","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,9,sup,"8.585,49","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,10,sup,"9.541,92","Totale cut by the scan (only '9.541,' visible, p. 7 of the spread PDF); conduzione diretta printed '7.237,0?' with a broken last digit: 7.237,03 + 828,08 + 1.476,81 = 9.541,92, equal to the sum of the 6 RA and closing the Tav. 1 class sum on the printed TOTALE 227.086,68 (7.237,07 would not)"
+TAV1,11,sup,"8.186,04","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,12,sup,"8.798,12","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,13,sup,"8.290,00","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,14,sup,"8.267,91","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,15,sup,"6.801,32","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,16,sup,"6.636,93","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,17,sup,"24.216,17","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,18,sup,"16.949,99","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,19,sup,"11.115,69","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,20,sup,"9.248,16","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,21,sup,"11.650,40","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,22,sup,"7.902,15","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,23,sup,"7.412,57","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,24,sup,"9.197,45","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,25,sup,"7.865,48","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,26,sup,"11.593,15","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,27,sup,"6.972,65","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,28,sup,"8.110,95","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,29,sup,"4.010,12","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,30,sup,"2.162,51","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,31,sup,"6.869,56","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,32,sup,"2.075,75","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,33,sup,"1.913,79","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
+TAV1,34,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,35,sup,"227.086,68","Totale superficie cut after the comma by the scan (p. 7 of the spread PDF): rebuilt as the sum of the 4 conduzione columns, matching the visible integer part; confirmed by block sum and sum of the RA"
