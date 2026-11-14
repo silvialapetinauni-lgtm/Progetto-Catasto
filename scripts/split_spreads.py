@@ -2,6 +2,7 @@
 pages, keeping the text layer. PDF page p becomes pages 2p-1 (left half) and 2p (right half) of the output.
 
 Trapani: pdf_province/trapani.pdf has 23 landscape pages; the split copy work/trapani/trapani_pagine.pdf has 46.
+Messina: pdf_province/messina.pdf has 26 landscape pages; the split copy work/messina/messina_pagine.pdf has 52.
 
 Usage:  python3 scripts/split_spreads.py pdf_province/trapani.pdf work/trapani/trapani_pagine.pdf
 """

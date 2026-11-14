@@ -78,3 +78,6 @@ Cosenza,CS,078,78,pdf_province/cosenza.pdf,44,53,13,19,,,,
 Catanzaro,CZ,079,79,pdf_province/catanzaro.pdf,44,53,13,19,,tesseract:44;47;48;49,,
 Reggio di Calabria,RC,080,80,pdf_province/reggio di calabria.pdf,43,48,12,11,,tesseract:47;48,,
 Trapani,TP,081,81,work/trapani/trapani_pagine.pdf,43,45,14,6,,,,"PDF a doppia pagina: pdf_province/trapani.pdf diviso in pagine singole da scripts/split_spreads.py (work/trapani/trapani_pagine.pdf)"
+Palermo,PA,082,82,pdf_province/palermo.pdf,35,41,13,14,,,,
+Messina,ME,083,83,work/messina/messina_pagine.pdf,45,50,16,11,,tesseract:45;46;47;48;49;50,,"PDF a doppia pagina: pdf_province/messina.pdf diviso in pagine singole da scripts/split_spreads.py (work/messina/messina_pagine.pdf)"
+Agrigento,AG,084,84,pdf_province/agrigento.pdf,37,40,14,8,,,,
