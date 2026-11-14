@@ -84,3 +84,5 @@ Agrigento,AG,084,84,pdf_province/agrigento.pdf,37,40,14,8,,,,
 Caltanissetta,CL,085,85,work/caltanissetta/caltanissetta_pagine.pdf,43,45,36,5,,tesseract:43;44;45;36,,"PDF a doppia pagina: pdf_province/caltanissetta.pdf diviso in pagine singole da scripts/split_spreads.py (work/caltanissetta/caltanissetta_pagine.pdf)"
 Enna,EN,086,86,work/enna/enna_pagine.pdf,43,44,14,4,,tesseract:43@6;44;14@6,,"PDF a doppia pagina: pdf_province/enna.pdf diviso in pagine singole da scripts/split_spreads.py (work/enna/enna_pagine.pdf)"
 Catania,CT,087,87,pdf_province/catania.pdf,35,38,13,8,,,,
+Ragusa,RG,088,88,work/ragusa/ragusa_pagine.pdf,43,44,14,4,,tesseract:43;44;14,,"PDF a doppia pagina: pdf_province/ragusa.pdf diviso in pagine singole da scripts/split_spreads.py (work/ragusa/ragusa_pagine.pdf)"
+Siracusa,SR,089,89,work/siracusa/siracusa_pagine.pdf,43,45,14,5,,tesseract:43;44;45,,"PDF a doppia pagina: pdf_province/siracusa.pdf diviso in pagine singole da scripts/split_spreads.py --rotate 22 (la p. 22 con la Tav. 10, pp. 40-41, è scansionata ruotata di 90°) (work/siracusa/siracusa_pagine.pdf)"
