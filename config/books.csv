@@ -86,3 +86,6 @@ Enna,EN,086,86,work/enna/enna_pagine.pdf,43,44,14,4,,tesseract:43@6;44;14@6,,"PD
 Catania,CT,087,87,pdf_province/catania.pdf,35,38,13,8,,,,
 Ragusa,RG,088,88,work/ragusa/ragusa_pagine.pdf,43,44,14,4,,tesseract:43;44;14,,"PDF a doppia pagina: pdf_province/ragusa.pdf diviso in pagine singole da scripts/split_spreads.py (work/ragusa/ragusa_pagine.pdf)"
 Siracusa,SR,089,89,work/siracusa/siracusa_pagine.pdf,43,45,14,5,,tesseract:43;44;45,,"PDF a doppia pagina: pdf_province/siracusa.pdf diviso in pagine singole da scripts/split_spreads.py --rotate 22 (la p. 22 con la Tav. 10, pp. 40-41, è scansionata ruotata di 90°) (work/siracusa/siracusa_pagine.pdf)"
+Sassari,SS,090,90,pdf_province/sassari.pdf,44,50,13,13,,,,
+Nuoro,NU,091,91,pdf_province/nuoro.pdf,43,49,14,14,,tesseract:44@6,,
+Cagliari,CA,092,92,pdf_province/cagliari.pdf,36,44,16,17,,,,
