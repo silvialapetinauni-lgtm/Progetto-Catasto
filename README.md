@@ -124,7 +124,7 @@ I seguenti script sorgente Python si trovano nella cartella `scripts/` e sono pr
 
 ## Libri scansionati a doppia pagina (es. Trapani)
 
-- `pdf_province/trapani.pdf` ha 23 pagine orizzontali, ognuna con due pagine stampate affiancate. **`python3 scripts/split_spreads.py pdf_province/trapani.pdf work/trapani/trapani_pagine.pdf`** divide ogni pagina in due (pagina p → pagine 2p−1 e 2p) mantenendo lo strato di testo; in `config/books.csv` la colonna `pdf` punta alla copia divisa e i numeri di pagina si riferiscono a quella.
+- `pdf_province/trapani.pdf` ha 23 pagine orizzontali, ognuna con due pagine stampate affiancate. **`python3 scripts/split_spreads.py pdf_province/trapani.pdf work/trapani/trapani_pagine.pdf`** divide ogni pagina in due (pagina p → pagine 2p−1 e 2p) mantenendo lo strato di testo; in `config/books.csv` la colonna `pdf` punta alla copia divisa e i numeri di pagina si riferiscono a quella. Lo stesso per Messina (`pdf_province/messina.pdf`, 26 pagine → `work/messina/messina_pagine.pdf`, 52 pagine).
 
 ## Libri incompleti o senza livello di testo (es. Aosta)
 
