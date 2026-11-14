@@ -124,7 +124,7 @@ I seguenti script sorgente Python si trovano nella cartella `scripts/` e sono pr
 
 ## Libri scansionati a doppia pagina (es. Trapani)
 
-- `pdf_province/trapani.pdf` ha 23 pagine orizzontali, ognuna con due pagine stampate affiancate. **`python3 scripts/split_spreads.py pdf_province/trapani.pdf work/trapani/trapani_pagine.pdf`** divide ogni pagina in due (pagina p → pagine 2p−1 e 2p) mantenendo lo strato di testo; in `config/books.csv` la colonna `pdf` punta alla copia divisa e i numeri di pagina si riferiscono a quella. Lo stesso per Messina (`pdf_province/messina.pdf`, 26 pagine → `work/messina/messina_pagine.pdf`, 52 pagine).
+- `pdf_province/trapani.pdf` ha 23 pagine orizzontali, ognuna con due pagine stampate affiancate. **`python3 scripts/split_spreads.py pdf_province/trapani.pdf work/trapani/trapani_pagine.pdf`** divide ogni pagina in due (pagina p → pagine 2p−1 e 2p) mantenendo lo strato di testo; in `config/books.csv` la colonna `pdf` punta alla copia divisa e i numeri di pagina si riferiscono a quella. Lo stesso per Messina (`pdf_province/messina.pdf`, 26 pagine → `work/messina/messina_pagine.pdf`, 52 pagine), Caltanissetta ed Enna (23 → 46 pagine).
 
 ## Libri incompleti o senza livello di testo (es. Aosta)
 
@@ -135,3 +135,5 @@ I seguenti script sorgente Python si trovano nella cartella `scripts/` e sono pr
   `03_build_python.py` aggiunge all'xlsx un foglio `AVVISO`. La colonna `note` contiene il testo dell'avviso.
 - `config/books.csv`, colonna `ocr` = `tesseract`: OCR con Tesseract sulle pagine a 400 DPI invece del livello di
   testo del PDF. Lo stesso succede in automatico per le pagine che non hanno un livello di testo.
+  Con `<pagina>@<psm>` (es. `tesseract:43@6;44` per Enna) quella pagina usa la segmentazione Tesseract indicata invece
+  di quella di default (psm 11), quando con psm 11 le intestazioni delle colonne vanno perse.

@@ -29,8 +29,19 @@ def _ocr_page(book, page):
     if ocr == "tesseract":
         return True
     if ocr.startswith("tesseract:"):
-        return str(page) in ocr.split(":", 1)[1].split(";")
+        return str(page) in [e.split("@")[0] for e in ocr.split(":", 1)[1].split(";")]
     return False
+
+
+def _psm(book, page):
+    """Tesseract page segmentation mode: 11 (sparse text) unless books.csv gives "<page>@<psm>" (Enna p. 43:
+    with psm 11 the "Aziende" column headers are lost, psm 6 reads them)."""
+    ocr = book.get("ocr") or ""
+    if ocr.startswith("tesseract:"):
+        for e in ocr.split(":", 1)[1].split(";"):
+            if "@" in e and e.split("@")[0] == str(page):
+                return e.split("@")[1]
+    return "11"
 
 
 def words(book, work, page):
@@ -46,11 +57,12 @@ def words(book, work, page):
                 return pw, ph, ws
         rc.render(pdf, page, work / "pages")
     png = work / "pages" / f"p{page:03d}.png"
-    tsv = work / "ocr" / f"p{page:03d}.tsv"
+    psm = _psm(book, page)
+    tsv = work / "ocr" / (f"p{page:03d}.tsv" if psm == "11" else f"p{page:03d}_psm{psm}.tsv")
     if not tsv.exists():
         tsv.parent.mkdir(exist_ok=True)
         # one OpenMP thread: with the default, Tesseract 5 runs can take >10 min per page on a few-core host
-        subprocess.run(["tesseract", str(png), str(tsv.with_suffix("")), "--psm", "11", "tsv"],
+        subprocess.run(["tesseract", str(png), str(tsv.with_suffix("")), "--psm", psm, "tsv"],
                        check=True, capture_output=True, env=dict(os.environ, OMP_THREAD_LIMIT="1"))
     img = Image.open(png)
     out = []
