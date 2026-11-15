@@ -19,7 +19,7 @@ For each processed province (identified by its name and 3-digit ISTAT code):
 2. **Final Provincial Stata Datasets:** `output/dta/tav10_<prov>.dta` formatted in Stata 17 (version 118) following the **Summary Progetto Catasto §0.4 (Figure 3)** specification: 1 row per Regione Agraria, 76 variables.
 3. **Final Provincial Excel Workbooks:** `output/xlsx/tav10_<prov>.xlsx` containing formatted tables with variable labels.
 4. **Validation Reports & Flags:** `output/validation/validation_<prov>.md` and `output/flags/flags_<prov>.csv` logging all arithmetic, plausibility, and pass-disagreement checks.
-5. **Human Audit Sheets:** `output/audit/audit_<prov>.xlsx` (200 random cells) and `output/audit_results/audit_result_<prov>.md` (error scoring with 95% Clopper-Pearson upper confidence bound).
+5. **Human Audit Sheets:** `output/audit/audit_<prov>.xlsx` (targeted sample of 20–40 cells from `scripts/audit_targeted.py`) and `output/audit_results/audit_result_<prov>.md` (results by selection reason, from `02_validate.py --score`).
 6. **Merged Dataset:** `output/dta/tav10_merged.dta` combining all provincial Stata datasets into a single national file.
 
 ---
@@ -50,7 +50,7 @@ pip install pandas numpy pillow openpyxl pymupdf
 ```
 
 ### 2.3 Required Files & Configuration
-- `config/books.csv`: Index mapping provincial fascicles to PDF locations, page ranges for Tav. 10 and Tav. 1, total Regioni Agrarie count (`n_ra`), and ISTAT codes.
+- `config/books.csv`: Index mapping provincial fascicles to PDF locations, page ranges for Tav. 10 and Tav. 1, total Regioni Agrarie count (`n_ra`), and ISTAT codes. Optional columns: `ocr` (`tesseract` for the whole book, or `tesseract:<page>[@<psm>];...` for single pages), `missing_ra` (RAs whose pages are missing from the PDF, e.g. `1;2;3;4`) and `note` (warning text, e.g. for incomplete PDFs). Page numbers are PDF page indices (of the split copy for double-page scans).
 - `config/classes.csv`: Standard definition of all 35 farm size classes (1 to 34 size classes + class 35 TOTALE), lower/upper hectare bounds, variable suffixes, and Excel headers.
 - `config/errata.csv`: Registry of known ISTAT errata-corrige corrections published in fascicle front matter.
 - Source PDFs: Located in `pdf_province/<prov>.pdf` (do not keep copies in the repository root).
@@ -64,18 +64,20 @@ To process a new or existing province end-to-end, execute the following commands
 ### Step 1: Configure Book Metadata (`config/books.csv`)
 Ensure `config/books.csv` contains an entry for the province:
 ```csv
-provincia,sigla,cod_prov,fascicolo,pdf,tav10_first_page,tav10_last_page,tav1_page,n_ra,errata_page
-Torino,TO,001,1,torino.pdf,43,51,14,17,2
-Vercelli,VC,002,2,pdf_province/vercelli.pdf,31,35,10,10,2
-Cuneo,CN,004,4,pdf_province/cuneo.pdf,44,52,13,17,2
-Asti,AT,005,5,pdf_province/asti.pdf,41,43,12,5,2
+provincia,sigla,cod_prov,fascicolo,pdf,tav10_first_page,tav10_last_page,tav1_page,n_ra,errata_page,ocr,missing_ra,note
+Vercelli,VC,002,2,pdf_province/vercelli.pdf,31,35,10,10,2,,,
+Bergamo,BG,016,16,pdf_province/bergamo.pdf,43,47,12,10,,tesseract:44;46;47,,
+Enna,EN,086,86,work/enna/enna_pagine.pdf,43,44,14,4,,tesseract:43@6;44;14@6,,"PDF a doppia pagina: ..."
 ```
+For a PDF scanned as two-page spreads (two printed pages on one landscape PDF page), first split it with
+`python3 scripts/split_spreads.py pdf_province/<prov>.pdf work/<prov>/<prov>_pagine.pdf [--rotate <pages>]` and point
+`pdf` at the split copy.
 
 ### Step 2: PDF Page Rendering & Image Cropping
-Run `01_render_crop.py` to render pages at 400 DPI, detect block bounding boxes, create full-block and strip crops, and generate template CSV files:
+Run `01b_locate_senza_totale.py` to render pages at 400 DPI, locate each block between the "Senza terreno agrario" and "TOTALE" rows, create full-block and strip crops, and generate template CSV files (`01_render_crop.py`, used for the Torino pilot, is kept as a helper module):
 ```bash
-python3 scripts/01_render_crop.py <Provincia>
-# Example: python3 scripts/01_render_crop.py Vercelli
+python3 scripts/01b_locate_senza_totale.py <Provincia>
+# Example: python3 scripts/01b_locate_senza_totale.py Vercelli
 ```
 *Outputs generated:*
 - High-res page renders in `work/<provincia>/pages/p*.png`
@@ -85,8 +87,9 @@ python3 scripts/01_render_crop.py <Provincia>
 
 ### Step 3: Double Independent Transcription
 Transcribe data twice independently into CSV format:
-- **Pass 1 (`work/<provincia>/pass1/<BLOCK>.csv`):** Transcribed from `<BLOCK>_full.png` or automated extraction scripts (e.g., `scripts/transcribe_<prov>.py`).
-- **Pass 2 (`work/<provincia>/pass2/<BLOCK>.csv`):** Transcribed independently from `<BLOCK>_strip.png`.
+- **Pass 1 (`work/<provincia>/pass1/<BLOCK>.csv`):** `python3 scripts/01c_pass1_ocr.py <Provincia>`, from the PDF text layer or Tesseract OCR only; unreadable cells become `?`.
+- **Pass 2 (`work/<provincia>/pass2/<BLOCK>.csv`):** independent visual reading of `<BLOCK>_strip.png`, written with `python3 scripts/fill_pass2.py <Provincia> <BLOCK> <ra_num> <zona> < reading.txt` (35 lines "az sup").
+- Then `python3 scripts/check_pass.py <Provincia> --write`: a cell where the passes differ is decided only if the Pass 2 value closes both the block sum and the Tav. 1 sum (reason logged in `resolutions.csv`); everything else is listed for a zoomed re-read (Step 5).
 
 *CSV Template Structure:*
 ```csv
@@ -115,10 +118,10 @@ python3 scripts/02_validate.py <Provincia>
 If `flags_<prov>.csv` contains pass disagreements or sum errors:
 1. Generate high-definition zoomed crops for cell re-reading:
    ```bash
-   python3 scripts/zoom.py <Provincia> <BLOCK> <class_code>
-   # Example: python3 scripts/zoom.py Torino RA02 20
+   python3 scripts/zoom_senza.py <Provincia> <BLOCK> <class_code> [<class_code> ...]
+   # Example: python3 scripts/zoom_senza.py Alessandria RA08 12 13
    ```
-2. Inspect the image generated at `work/<provincia>/zoom/<BLOCK>_c<class_code>.png`.
+2. Inspect the images generated in `work/<provincia>/zoom/` (`<BLOCK>_c<class_code>.png` and `_row.png`, the whole row with the four conduction columns: where the scan cuts the Totale column, the Totale is their sum).
 3. Log the confirmed value in `work/<provincia>/resolutions.csv`:
    ```csv
    block,class_code,var,value_raw,note
@@ -126,13 +129,13 @@ If `flags_<prov>.csv` contains pass disagreements or sum errors:
    ```
 4. Re-run validation: `python3 scripts/02_validate.py <Provincia>`.
 
-### Step 6: Human Quality Audit (Random 200-Cell Sample)
+### Step 6: Human Quality Audit (Targeted Sample)
 1. Generate the audit sheet:
    ```bash
-   python3 scripts/02_validate.py <Provincia> --audit
+   python3 scripts/audit_targeted.py <Provincia>
    ```
-   *Creates `output/audit/audit_<prov>.xlsx`.*
-2. Human verifier checks the 200 sampled cells against PDF source pages and fills column `corretto? (si/no)` and `valore corretto (se no)`.
+   *Creates `output/audit/audit_<prov>.xlsx`: 2 cells per block (20–40 in all), about 3/4 where the OCR had problems and 1/4 random controls; column "motivo" gives the reason. (`02_validate.py --audit`, the old random 200-cell sheet, is no longer used.)*
+2. Human verifier checks the sampled cells against PDF source pages and fills column `corretto? (si/no)` and `valore corretto (se no)`.
 3. Score the audit results:
    ```bash
    python3 scripts/02_validate.py <Provincia> --score
@@ -217,7 +220,9 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
 │   ├── classes.csv          # 35 farm size class definitions & variable suffixes
 │   └── errata.csv           # ISTAT errata-corrige log
 ├── docs/                    # Documentation and pilot reports
-│   └── pilot_report_torino.md # Torino pilot benchmark documentation
+│   ├── audit_2026-10.md     # Procedure, results and notes per province, manual audit
+│   ├── pilot_report_torino.md # Torino pilot benchmark documentation
+│   └── <prov>_pdf_incompleto.md # Provinces whose PDF lacks Tav. 10 pages
 ├── output/                  # Final validated datasets and reports, one subfolder per file type
 │   ├── dta/                 # Provincial and merged Stata .dta files
 │   │   ├── tav10_<prov>.dta
@@ -230,18 +235,25 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
 │   └── audit_results/       # audit_result_<prov>.md: audit scoring reports
 ├── pdf_province/            # Source PDF fascicles for provinces
 ├── scripts/                 # Core Python and Stata pipeline scripts
-│   ├── 01_render_crop.py    # PDF rendering & block/column image cropping
-│   ├── 02_validate.py       # Pass comparison, arithmetic checks, long CSV build
+│   ├── 01_render_crop.py    # PDF rendering & cropping (Torino pilot; helper module for the others)
+│   ├── 01b_locate_senza_totale.py # Block location between "Senza terreno agrario" and "TOTALE"
+│   ├── 01c_pass1_ocr.py     # Pass 1 from the PDF text layer / Tesseract
+│   ├── pagesource.py        # Page words and images (text layer or Tesseract, per books.csv "ocr")
+│   ├── split_spreads.py     # Split double-page scans into single pages (--rotate for turned spreads)
+│   ├── fill_pass2.py        # Write a Pass 2 template from a visual reading
+│   ├── check_pass.py        # Pass 2 sums; decides disagreements closed by both sums
+│   ├── zoom.py, zoom_senza.py # Zoomed single-row crops for flagged cells
+│   ├── 02_validate.py       # Pass comparison, arithmetic checks, long CSV build, audit scoring
+│   ├── audit_targeted.py    # Targeted manual audit sheet
 │   ├── 03_build_python.py   # Native Python builder for .dta and .xlsx
 │   ├── 03_build.do          # Stata builder for .dta and .xlsx
 │   ├── 04_append_dta.py     # Aggregator script merging all output/dta/*.dta
-│   ├── fill_template.py     # Helper script to fill CSV templates from stdin
-│   ├── zoom.py              # Zoomed single-row crop generator for flagged cells
-│   └── transcribe_<prov>.py # Province-specific extraction helper scripts
+│   └── fill_template.py     # Helper script to fill CSV templates from stdin
 └── work/                    # Intermediate workspace per province
     └── <provincia>/         # Folder for province (e.g., torino, vercelli, asti)
         ├── blocks.csv       # Block coordinates and PDF page mapping
         ├── resolutions.csv  # Manual resolutions for flagged cell discrepancies
+        ├── <prov>_pagine.pdf # Split copy of a double-page scan (only where needed)
         ├── pass1/           # First pass CSV transcriptions
         ├── pass2/           # Second pass independent CSV transcriptions
         ├── crops/           # Image crops (_full.png, _strip.png)
@@ -280,7 +292,7 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
 ## 7. Directives for AI Agents
 
 When instructed to process a province or repository task:
-1. **Autonomous Pipeline Execution:** Run steps sequentially (`01_render_crop.py` $\rightarrow$ double transcription $\rightarrow$ `02_validate.py` $\rightarrow$ `03_build_python.py` $\rightarrow$ `04_append_dta.py`).
+1. **Autonomous Pipeline Execution:** Run steps sequentially (`01b_locate_senza_totale.py` $\rightarrow$ `01c_pass1_ocr.py` + visual Pass 2 $\rightarrow$ `check_pass.py --write` $\rightarrow$ `02_validate.py` $\rightarrow$ `03_build_python.py` $\rightarrow$ `04_append_dta.py` $\rightarrow$ `audit_targeted.py`), and record each province in `config/books.csv` and `docs/audit_2026-10.md`.
 2. **Verification First:** Always inspect outputs after modifications using read-only commands (`read_file`, `list_files`).
 3. **No Environment Alteration without Diagnosis:** Do not install/uninstall packages unless diagnosing a missing dependency.
 4. **Validation Integrity:** Ensure zero unhandled flags in `flags_<prov>.csv` before building final `.dta` and `.xlsx` artifacts.

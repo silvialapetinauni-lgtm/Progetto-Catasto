@@ -1,6 +1,6 @@
 # ⚠️ Valle d'Aosta (Aosta, fascicolo 7): PDF INCOMPLETO
 
-**File:** `pdf_province/valled'aosta.pdf` (35 pagine)
+**File:** `pdf_province/aosta.pdf` (35 pagine)
 
 **Pagine mancanti:** il PDF passa dalla pagina stampata 31 (pagina 32 del PDF, fine di Tav. 9) direttamente
 alla pagina stampata 34 (pagina 33 del PDF). Mancano quindi **le pagine stampate 32 e 33**, cioè la Tav. 10

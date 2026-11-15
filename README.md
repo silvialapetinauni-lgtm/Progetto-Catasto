@@ -1,6 +1,6 @@
 # Progetto Catasto — Digitalizzazione Censimento Agricoltura 1961 (Tav. 10 & Tav. 1)
 
-> ⚠️ **Valle d'Aosta — PDF INCOMPLETO.** In `pdf_province/valled'aosta.pdf` mancano le pagine stampate 32–33
+> ⚠️ **Valle d'Aosta — PDF INCOMPLETO.** In `pdf_province/aosta.pdf` mancano le pagine stampate 32–33
 > (Tav. 10, regioni agrarie 1–4). Sono digitalizzate solo le RA 5–7 e la Tav. 1. Dettagli in
 > [`docs/aosta_pdf_incompleto.md`](docs/aosta_pdf_incompleto.md).
 
@@ -19,6 +19,14 @@
 > ⚠️ **Matera — PDF INCOMPLETO.** In `pdf_province/matera.pdf` mancano le pagine stampate 44–45
 > (Tav. 10, regioni agrarie 5–8). Sono digitalizzate solo le RA 1–4 e la Tav. 1. Dettagli in
 > [`docs/matera_pdf_incompleto.md`](docs/matera_pdf_incompleto.md).
+
+> ⚠️ **Vicenza — PDF INCOMPLETO.** In `pdf_province/vicenza.pdf` mancano le pagine stampate 44–45
+> (Tav. 10, regioni agrarie 5–8). Sono digitalizzate le RA 1–4, la RA 9 e la Tav. 1. Dettagli in
+> [`docs/vicenza_pdf_incompleto.md`](docs/vicenza_pdf_incompleto.md).
+
+> ⚠️ **Belluno — PDF INCOMPLETO.** In `pdf_province/belluno.pdf` mancano le pagine stampate 32–33
+> (Tav. 10, regioni agrarie 1–4). Sono digitalizzate solo le RA 5–6 e la Tav. 1. Dettagli in
+> [`docs/belluno_pdf_incompleto.md`](docs/belluno_pdf_incompleto.md).
 
 > ⚠️ **File del pilota di Torino nella radice — da non usare, da non cancellare.** `activate*`, `activate_this.py`,
 > `deactivate.bat`, `pydoc.bat`, `f2py`, `numpy-config`, `python`, `python3`, `python3.13` sono il virtualenv del
@@ -39,7 +47,9 @@ Progetto per la digitalizzazione, la validazione e la strutturazione dei dati re
 │   ├── classes.csv          # Mappatura delle 35 classi di superficie e totale
 │   └── errata.csv           # Registro delle correzioni errata-corrige ISTAT
 ├── docs/                    # Documentazione di dettaglio e report
-│   └── pilot_report_torino.md # Report pilota per la provincia di Torino
+│   ├── audit_2026-10.md     # Procedura, risultati e note per provincia, audit manuale
+│   ├── pilot_report_torino.md # Report pilota per la provincia di Torino
+│   └── <prov>_pdf_incompleto.md # Province con pagine della Tav. 10 mancanti nel PDF
 ├── output/                  # Datasets finali validati e report, una sottocartella per tipo di file
 │   ├── dta/                 # tav10_<prov>.dta e tav10_merged.dta (Stata)
 │   ├── xlsx/                # tav10_<prov>.xlsx (tavole digitalizzate in Excel)
@@ -48,12 +58,22 @@ Progetto per la digitalizzazione, la validazione e la strutturazione dei dati re
 │   ├── flags/               # flags_<prov>.csv (anomalie segnalate dalla validazione)
 │   ├── audit/               # audit_<prov>.xlsx (fogli di audit manuale mirato, 20–40 celle)
 │   └── audit_results/       # audit_result_<prov>.md (esito dell'audit compilato)
+├── pdf_province/            # PDF dei fascicoli provinciali (<prov>.pdf)
 ├── scripts/                 # Script di elaborazione e validazione
-│   ├── 01_render_crop.py    # Rendering PDF e ritaglio blocchi/colonne
+│   ├── 01_render_crop.py    # Rendering PDF e ritaglio blocchi/colonne (pilota; usato anche come modulo)
+│   ├── 01b_locate_senza_totale.py # Localizzazione blocchi tra "Senza terreno agrario" e "TOTALE"
+│   ├── 01c_pass1_ocr.py     # Pass 1 dal testo OCR del PDF
+│   ├── pagesource.py        # Testo e immagini delle pagine (strato di testo o Tesseract)
+│   ├── split_spreads.py     # Divisione dei PDF scansionati a doppia pagina
+│   ├── fill_pass2.py        # Scrittura del Pass 2 dalla lettura visiva
+│   ├── check_pass.py        # Controllo somme del Pass 2 e risoluzione delle celle discordanti
+│   ├── zoom.py, zoom_senza.py # Crop ingranditi di una riga per il ricontrollo
 │   ├── 02_validate.py       # Validazione, controllo aritmetico e generazione dati
+│   ├── audit_targeted.py    # Foglio di audit manuale mirato
+│   ├── 03_build_python.py   # Costruzione di .dta e .xlsx (senza Stata)
 │   ├── 03_build.do          # Stata script per la costruzione del dataset finale
-│   ├── fill_template.py     # Script helper per la compilazione dei template CSV
-│   └── zoom.py              # Generazione crop ingranditi per ricontrollo celletta
+│   ├── 04_append_dta.py     # Unione dei .dta provinciali in tav10_merged.dta
+│   └── fill_template.py     # Helper per compilare un template CSV da stdin
 └── work/                    # Workspace per file temporanei e trascrizioni per provincia
     └── torino/
         ├── blocks.csv       # Indice blocchi e coordinate pagine
