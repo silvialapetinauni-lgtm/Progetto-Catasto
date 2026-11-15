@@ -39,6 +39,11 @@ p. 34 stampata inizia la Tav. 11.
 - `output/dta/tav10_belluno.dta` e `tav10_merged.dta` contengono solo `BL5` e `BL6`. Le RA 1–4 **non** compaiono:
   non ci sono righe vuote né valori imputati.
 
+## Audit manuale
+`output/audit/audit_belluno.xlsx` (20 celle) è stato controllato a mano sul PDF il 2026-11-15: tutte le celle sono
+corrette, con **0 errori**. Delle 20 celle, 15 erano state rilette sullo zoom o ricostruite dalla somma di riga e 5
+sono il controllo casuale. L'esito è in `output/audit_results/audit_result_belluno.md`.
+
 ## Per completare
 Serve una copia del fascicolo con le pagine stampate 32–33. Quando c'è:
 1. sostituire il PDF;

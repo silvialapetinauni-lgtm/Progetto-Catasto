@@ -44,6 +44,11 @@ direttamente alla pagina stampata 46 (pagina 45 del PDF, "Segue Tav. 10", RA 9 e
 - `output/dta/tav10_vicenza.dta` e `tav10_merged.dta` contengono solo `VI1`–`VI4` e `VI9`. Le RA 5–8 **non**
   compaiono: non ci sono righe vuote né valori imputati.
 
+## Audit manuale
+`output/audit/audit_vicenza.xlsx` (20 celle) è stato controllato a mano sul PDF il 2026-11-15: tutte le celle sono
+corrette, con **0 errori**. Delle 20 celle, 15 erano state rilette sullo zoom o ricostruite dalla somma di riga e 5
+sono il controllo casuale. L'esito è in `output/audit_results/audit_result_vicenza.md`.
+
 ## Per completare
 Serve una copia del fascicolo con le pagine stampate 44–45. Quando c'è:
 1. sostituire il PDF;
