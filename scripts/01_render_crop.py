@@ -21,7 +21,7 @@ from PIL import Image, ImageDraw
 
 DPI = 400
 ROOT = Path(__file__).resolve().parents[1]          # digit/
-PROJECT = ROOT.parent                                # Progetto silvia/
+PROJECT = ROOT.parent                                # pilot layout: PDF one level above the repository
 WORD_RE = re.compile(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">(.*?)</word>')
 PAGE_RE = re.compile(r'<page width="([\d.]+)" height="([\d.]+)">')
 
@@ -44,6 +44,8 @@ def words_on_page(pdf, page):
 
 
 def render(pdf, page, outdir):
+    """400 DPI render of one PDF page, cached in outdir (work/<prov>/pages/, not kept in git)."""
+    outdir.mkdir(parents=True, exist_ok=True)
     png = outdir / f"p{page:03d}.png"
     if not png.exists():
         if shutil.which("pdftoppm"):
@@ -219,21 +221,12 @@ def make_crops(img, page_w, page_h, words, names, crops_dir):
 
 
 def write_templates(names, work):
+    """Empty blocks in work/<prov>/pass1.csv and pass2.csv (format in passfile.py); filled blocks are kept."""
+    import passfile
     classes = list(csv.DictReader(open(ROOT / "config" / "classes.csv")))
     for p in ("pass1", "pass2"):
-        (work / p).mkdir(exist_ok=True)
         for name in names:
-            f = work / p / f"{name}.csv"
-            if f.exists():
-                continue
-            with open(f, "w", newline="") as fh:
-                w = csv.writer(fh)
-                w.writerow(["class_code", "label", "az_totale", "sup_totale"])
-                # metadata rows: filled from the block header ("REGIONE AGRARIA n (Z)")
-                w.writerow(["ra_num", "numero regione agraria", "", ""])
-                w.writerow(["zona", "M / C / P", "", ""])
-                for c in classes:
-                    w.writerow([c["class_code"], c["label"], "", ""])
+            passfile.write_block(work / f"{p}.csv", name, passfile.block_rows(classes), overwrite=False)
 
 
 def main(provincia):

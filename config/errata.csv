@@ -1,2 +1,7 @@
 provincia,pdf_page_errata,printed_page,tav,ra,row,column,printed,corrected,in_scope_totale_columns
 Torino,2,49,10,16,TOTALE,conduzione diretta superficie,".708,27","29.708,27",no
+Vercelli,2,11,1,,"0,11 - 0,20 (riga 3)",conduzione diretta aziende,2.8 2,2.842,no
+Campobasso,1,11,1,,TOTALE (ultima riga),colonia parziaria aziende (col. 6),.140,2.140,no
+Sondrio,1,33,10,,riga 48 della pagina (RA 3 o RA 4),conduzione diretta aziende (col. 2),4,340,no
+Verona,1,46,10,9,Senza terreno agrario (riga 1),conduzione diretta aziende (col. 2),90,10,no
+Catanzaro,1,45,10,,"seconda sezione, riga 35",con salariati superficie (col. 5),"327,62","13.327,62",no

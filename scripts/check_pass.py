@@ -31,7 +31,7 @@ def main(prov, write):
     complete = not book.get("missing_ra")
     if not complete:
         print(f"PDF incomplete (RA {book['missing_ra']} missing): Tav. 1 sum not checked, nothing decided here")
-    p1, p2 = v.read_pass(work / "pass1"), v.read_pass(work / "pass2")
+    p1, p2 = v.read_pass(work / "pass1.csv"), v.read_pass(work / "pass2.csv")
     res_path = work / "resolutions.csv"
     res = list(csv.DictReader(open(res_path))) if res_path.exists() else []
     done = {(r["block"], r["class_code"], r["var"]) for r in res}

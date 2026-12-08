@@ -1,29 +1,30 @@
 """Compare the two transcription passes of a province, run the arithmetic checks, write the long dataset.
 
 Usage:
-  .venv/bin/python scripts/02_validate.py Torino           compare passes, run checks, write outputs
-  .venv/bin/python scripts/02_validate.py Torino --audit   also draw the random audit sheet (never overwrites)
-  .venv/bin/python scripts/02_validate.py Torino --score   score the audit sheet filled in by a person
+  python3 scripts/02_validate.py Torino           compare passes, run checks, write outputs
+  python3 scripts/02_validate.py Torino --score   score the audit sheet filled in by a person
+                                                  (output/audit/audit_<prov>.xlsx, from scripts/audit_targeted.py)
 
-Inputs  work/<prov>/pass1/*.csv, pass2/*.csv   transcriptions (values as printed)
+Inputs  work/<prov>/pass1.csv, pass2.csv        transcriptions (values as printed; format in scripts/passfile.py)
         work/<prov>/resolutions.csv            optional: cell values decided after re-reading a zoomed crop
+        work/<prov>/source_discrepancies.csv   optional: inconsistencies of the printed volume itself
         work/<prov>/blocks.csv                 block -> PDF page
 Outputs output/long/tav10_<prov>_long.csv, output/flags/flags_<prov>.csv, output/validation/validation_<prov>.md
 """
 import csv
 import math
-import random
 import re
 import sys
 from pathlib import Path
 
 import pandas as pd
 
+from passfile import read_pass  # noqa: F401  (also used by check_pass.py as v.read_pass)
+
 ROOT = Path(__file__).resolve().parents[1]
 DASHES = {"—", "–", "-", "−"}
 TOL = 0.005                      # superficie is printed with 2 decimals
 VARS = ("az", "sup")
-N_AUDIT = 200
 
 
 # ---------------------------------------------------------------- parsing
@@ -50,21 +51,6 @@ def parse(raw, var):
     return float(s.replace(".", "").replace(",", ".")), None
 
 
-def read_pass(folder):
-    """{block: {"ra_num":..,"zona":.., "cells": {(class_code, var): raw}}}; empty templates are skipped."""
-    out = {}
-    for f in sorted(folder.glob("*.csv")):
-        rows = list(csv.reader(open(f)))
-        meta = {r[0]: r[2].strip() for r in rows[1:3]}
-        cells = {}
-        for r in rows[3:]:
-            cells[(int(r[0]), "az")], cells[(int(r[0]), "sup")] = r[2], r[3]
-        if all(v.strip() == "" for v in cells.values()):
-            continue
-        out[f.stem] = {"ra_num": meta.get("ra_num", ""), "zona": meta.get("zona", ""), "cells": cells}
-    return out
-
-
 # ---------------------------------------------------------------- main validation
 def validate(prov):
     work, outdir = ROOT / "work" / prov.lower().replace(" ", "").replace("ì", "i").replace("'", ""), ROOT / "output"
@@ -74,7 +60,7 @@ def validate(prov):
     book = next(b for b in csv.DictReader(open(ROOT / "config" / "books.csv")) if b["provincia"] == prov)
     classes = pd.read_csv(ROOT / "config" / "classes.csv").set_index("class_code")
     pages = {r["block"]: r["pdf_page"] for r in csv.DictReader(open(work / "blocks.csv"))}
-    p1, p2 = read_pass(work / "pass1"), read_pass(work / "pass2")
+    p1, p2 = read_pass(work / "pass1.csv"), read_pass(work / "pass2.csv")
     resolutions = {}
     if (work / "resolutions.csv").exists():
         for r in csv.DictReader(open(work / "resolutions.csv")):
@@ -249,68 +235,7 @@ def validate(prov):
     return long
 
 
-# ---------------------------------------------------------------- audit sheet
-def draw_audit(prov, long):
-    from openpyxl import Workbook
-    from openpyxl.styles import Alignment, Font, PatternFill
-    from openpyxl.worksheet.datavalidation import DataValidation
-
-    path = ROOT / "output" / "audit" / f"audit_{prov.lower().replace(' ', '').replace('ì', 'i').replace("'", "")}.xlsx"
-    path.parent.mkdir(parents=True, exist_ok=True)
-    if path.exists():
-        print(f"\n{path.name} already exists: not overwritten")
-        return
-    rng = random.Random(1961)
-    cells = [(r.id, r.block, r.pdf_page, r.class_label, var, getattr(r, f"{var}_raw"))
-             for r in long.itertuples() for var in VARS]
-    by_block = {}
-    for c in cells:
-        by_block.setdefault(c[1], []).append(c)
-    per_block = N_AUDIT // len(by_block) + 1
-    sample = [c for b in sorted(by_block) for c in rng.sample(by_block[b], per_block)]
-    sample = sorted(rng.sample(sample, N_AUDIT), key=lambda c: (c[1], cells.index(c)))
-
-    wb = Workbook()
-    ws = wb.active
-    ws.title = "audit"
-    head = ["n", "id", "blocco", "pagina PDF", "classe (ettari)", "colonna TOTALE", "valore trascritto",
-            "corretto? (si/no)", "valore corretto (se no)", "note"]
-    ws.append(head)
-    for i, (id_, b, page, label, var, raw) in enumerate(sample, 1):
-        ws.append([i, id_, b, int(page), label, "Aziende" if var == "az" else "Superficie", raw, "", "", ""])
-    for c in ws[1]:
-        c.font, c.fill = Font(bold=True), PatternFill("solid", fgColor="DDEBF7")
-    for col, w in zip("ABCDEFGHIJ", (5, 7, 8, 11, 20, 15, 18, 17, 22, 30)):
-        ws.column_dimensions[col].width = w
-    for row in ws.iter_rows(min_row=2, min_col=8, max_col=9):
-        for c in row:
-            c.fill = PatternFill("solid", fgColor="FFF2CC")
-    dv = DataValidation(type="list", formula1='"si,no"', allow_blank=True)
-    ws.add_data_validation(dv)
-    dv.add(f"H2:H{N_AUDIT + 1}")
-    ws.freeze_panes = "A2"
-
-    info = wb.create_sheet("istruzioni")
-    for line in [
-        f"Audit della digitalizzazione — Tav. 10, provincia di {prov} ({N_AUDIT} celle estratte a caso)",
-        "",
-        "1. Aprire il PDF della provincia alla 'pagina PDF' indicata (numero di pagina del file, non quello stampato).",
-        f"2. Trovare il blocco 'REGIONE AGRARIA n' (colonna 'id': {sample[0][0][:2]}1 = regione agraria 1) e la riga della 'classe'.",
-        "3. Guardare solo le colonne TOTALE (Aziende o Superficie, come indicato).",
-        "4. Confrontare con 'valore trascritto': scrivere si se identico, no se diverso.",
-        "5. Se no, scrivere nella colonna successiva il valore come stampato (es. 1.451,79 oppure —).",
-        "",
-        "Il trattino — significa zero/nessuna azienda.",
-    ]:
-        info.append([line])
-    info.column_dimensions["A"].width = 110
-    info["A1"].font = Font(bold=True)
-    for r in info.iter_rows():
-        r[0].alignment = Alignment(wrap_text=False)
-    wb.save(path)
-    print(f"\naudit sheet written: {path}")
-
-
+# ---------------------------------------------------------------- audit scoring
 def upper_95(k, n):
     """One-sided 95% Clopper-Pearson upper bound for a binomial proportion."""
     if k >= n:
@@ -376,6 +301,4 @@ if __name__ == "__main__":
     if "--score" in args:
         score_audit(prov)
     else:
-        long = validate(prov)
-        if "--audit" in args:
-            draw_audit(prov, long)
+        validate(prov)
