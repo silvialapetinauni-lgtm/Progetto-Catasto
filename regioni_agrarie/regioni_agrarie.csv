@@ -1,0 +1,771 @@
+provincia,sigla,cod_prov,n_ra,reg_agr,id,nome,nel_dataset
+Torino,TO,001,17,1,TO1,Val Locana e Soana,si
+Torino,TO,001,17,2,TO2,Montagna del Canavese,si
+Torino,TO,001,17,3,TO3,Valli di Lanzo,si
+Torino,TO,001,17,4,TO4,Montagna della media e bassa Val di Susa,si
+Torino,TO,001,17,5,TO5,Alta Val di Susa,si
+Torino,TO,001,17,6,TO6,Val Chisone,si
+Torino,TO,001,17,7,TO7,Val Pellice,si
+Torino,TO,001,17,8,TO8,Morenica di Ivrea,si
+Torino,TO,001,17,9,TO9,Colline di Lanzo,si
+Torino,TO,001,17,10,TO10,Morenica di Rivoli,si
+Torino,TO,001,17,11,TO11,Colline di Pinerolo,si
+Torino,TO,001,17,12,TO12,Colline del Po,si
+Torino,TO,001,17,13,TO13,Pianura canavesana orientale,si
+Torino,TO,001,17,14,TO14,Pianura canavesana occidentale,si
+Torino,TO,001,17,15,TO15,Pianura di Torino,si
+Torino,TO,001,17,16,TO16,Basso Pellice,si
+Torino,TO,001,17,17,TO17,Pianura di Carmagnola,si
+Vercelli,VC,002,10,1,VC1,Alta Valsesia,si
+Vercelli,VC,002,10,2,VC2,Montagna della media Valsesia,si
+Vercelli,VC,002,10,3,VC3,Valle del Cervo,si
+Vercelli,VC,002,10,4,VC4,Alto Elvo,si
+Vercelli,VC,002,10,5,VC5,Colline di Biella,si
+Vercelli,VC,002,10,6,VC6,Morenica della Serra,si
+Vercelli,VC,002,10,7,VC7,Pianura tra l'Elvo e il Cervo,si
+Vercelli,VC,002,10,8,VC8,Pianura delle Baraggie,si
+Vercelli,VC,002,10,9,VC9,Pianura del Canale Cavour,si
+Vercelli,VC,002,10,10,VC10,Pianura di Vercelli,si
+Novara,NO,003,13,1,NO1,Valli Antigorio e Formazza,si
+Novara,NO,003,13,2,NO2,Valli Antrona e Anzasca,si
+Novara,NO,003,13,3,NO3,Val d'Ossola,si
+Novara,NO,003,13,4,NO4,Val Vigezzo,si
+Novara,NO,003,13,5,NO5,Valle Cannobina,si
+Novara,NO,003,13,6,NO6,Valle Strona e Lago d'Orta,si
+Novara,NO,003,13,7,NO7,Montagna del Verbano occidentale,si
+Novara,NO,003,13,8,NO8,Colline del Verbano occidentale,si
+Novara,NO,003,13,9,NO9,Colline nord-occidentali tra Sesia e Agogna,si
+Novara,NO,003,13,10,NO10,Colline sud-orientali tra Sesia e Agogna,si
+Novara,NO,003,13,11,NO11,Colline tra Terdoppio e Ticino,si
+Novara,NO,003,13,12,NO12,Pianura novarese settentrionale,si
+Novara,NO,003,13,13,NO13,Pianura di Novara,si
+Cuneo,CN,004,17,1,CN1,Alta Valle del Po e Val Varaita,si
+Cuneo,CN,004,17,2,CN2,Alte Valli Maira e Grana,si
+Cuneo,CN,004,17,3,CN3,Montagna delle medie Valli Maira e Grana,si
+Cuneo,CN,004,17,4,CN4,Alta Valle di Stura di Demonte,si
+Cuneo,CN,004,17,5,CN5,Alta Valle del Gesso,si
+Cuneo,CN,004,17,6,CN6,Montagna delle medie Valli Stura di Demonte e Gesso,si
+Cuneo,CN,004,17,7,CN7,Alto Tanaro,si
+Cuneo,CN,004,17,8,CN8,Alta Valle dell'Ellero,si
+Cuneo,CN,004,17,9,CN9,Colline saluzzesi,si
+Cuneo,CN,004,17,10,CN10,Colline del Monferrato cuneese,si
+Cuneo,CN,004,17,11,CN11,Colline della bassa Langa di Alba,si
+Cuneo,CN,004,17,12,CN12,Colline dell'alta Langa di Alba,si
+Cuneo,CN,004,17,13,CN13,Colline della Langa monregalese,si
+Cuneo,CN,004,17,14,CN14,Colline di Mondovì,si
+Cuneo,CN,004,17,15,CN15,Pianura di Saluzzo,si
+Cuneo,CN,004,17,16,CN16,Pianura tra Stura e Tanaro,si
+Cuneo,CN,004,17,17,CN17,Pianura di Cuneo,si
+Asti,AT,005,5,1,AT1,Colline dell'alto Monferrato astigiano,si
+Asti,AT,005,5,2,AT2,Medio Monferrato astigiano,si
+Asti,AT,005,5,3,AT3,Colline del Belbo e del Tiglione,si
+Asti,AT,005,5,4,AT4,Colline del basso Bormida di Millesimo e di Spigno,si
+Asti,AT,005,5,5,AT5,Pianura del Tanaro astigiano,si
+Alessandria,AL,006,12,1,AL1,Alte Valli del Curone e del Borbera,si
+Alessandria,AL,006,12,2,AL2,Alto Lemme,si
+Alessandria,AL,006,12,3,AL3,Colline dell'alto Monferrato alessandrino,si
+Alessandria,AL,006,12,4,AL4,Medio Monferrato alessandrino,si
+Alessandria,AL,006,12,5,AL5,Medie Valli del Curone e del Grue,si
+Alessandria,AL,006,12,6,AL6,Medio Bormida,si
+Alessandria,AL,006,12,7,AL7,Medie Valli dello Scrivia e dell'Orba,si
+Alessandria,AL,006,12,8,AL8,Colline dell'alto Bormida,si
+Alessandria,AL,006,12,9,AL9,Pianura di Casale Monferrato,si
+Alessandria,AL,006,12,10,AL10,Pianura padana alessandrina,si
+Alessandria,AL,006,12,11,AL11,Pianura del Tanaro alessandrino e del Bormida,si
+Alessandria,AL,006,12,12,AL12,Pianura di Alessandria,si
+Aosta,AO,007,7,1,AO1,Alta Valle d'Aosta,no
+Aosta,AO,007,7,2,AO2,Valle del Gran San Bernardo e Valpelline,no
+Aosta,AO,007,7,3,AO3,Montagna della media Valle d'Aosta,no
+Aosta,AO,007,7,4,AO4,Valtournanche,no
+Aosta,AO,007,7,5,AO5,Valle d'Ayas,si
+Aosta,AO,007,7,6,AO6,Valli di Gressoney e di Champorcher,si
+Aosta,AO,007,7,7,AO7,"Valle di Rhème, Valsavaranche e Val di Cogne",si
+Imperia,IM,008,5,1,IM1,Alte Valli dell'Arroscia,si
+Imperia,IM,008,5,2,IM2,Alte Valli dell'Argentina e del Nervia,si
+Imperia,IM,008,5,3,IM3,Colline dell'alto Impero,si
+Imperia,IM,008,5,4,IM4,Colline litoranee di San Remo,si
+Imperia,IM,008,5,5,IM5,Colline litoranee di Imperia,si
+Savona,SV,009,6,1,SV1,Alto Bormida di Spigno e alto Erro,si
+Savona,SV,009,6,2,SV2,Alto Bormida di Millesimo,si
+Savona,SV,009,6,3,SV3,Montagna litoranea di Varazze,si
+Savona,SV,009,6,4,SV4,Media Valle dell'Arroscia e del Neva,si
+Savona,SV,009,6,5,SV5,Colline litoranee di Savona,si
+Savona,SV,009,6,6,SV6,Colline litoranee di Albenga,si
+Genova,GE,010,8,1,GE1,Alto Stura,si
+Genova,GE,010,8,2,GE2,Alto Scrivia,si
+Genova,GE,010,8,3,GE3,Montagna dell'Antola,si
+Genova,GE,010,8,4,GE4,Alto Trebbia,si
+Genova,GE,010,8,5,GE5,Alto Entella e alto Stura,si
+Genova,GE,010,8,6,GE6,Montagna litoranea di Genova,si
+Genova,GE,010,8,7,GE7,Colline dell'alto Lavagna,si
+Genova,GE,010,8,8,GE8,Colline litoranee di Chiavari,si
+La Spezia,SP,011,4,1,SP1,Alto Vara,si
+La Spezia,SP,011,4,2,SP2,Medio Vara,si
+La Spezia,SP,011,4,3,SP3,Colline litoranee di Levanto,si
+La Spezia,SP,011,4,4,SP4,Colline litoranee di La Spezia,si
+Varese,VA,012,6,1,VA1,Montagna dell'alto Verbano orientale,si
+Varese,VA,012,6,2,VA2,Montagna tra Verbano e Ceresio,si
+Varese,VA,012,6,3,VA3,Colline del Verbano orientale,si
+Varese,VA,012,6,4,VA4,Colline di Varese,si
+Varese,VA,012,6,5,VA5,Colline dello Strona,si
+Varese,VA,012,6,6,VA6,Pianura Varesina,si
+Como,CO,013,13,1,CO1,Montagna dell'alto Lario,si
+Como,CO,013,13,2,CO2,Val Cavargna,si
+Como,CO,013,13,3,CO3,Montagna del Varrone e del basso Pioverna,si
+Como,CO,013,13,4,CO4,Montagna della Val d'Intelvi e del Ceresio,si
+Como,CO,013,13,5,CO5,Montagna del Lario occidentale,si
+Como,CO,013,13,6,CO6,Montagna del Lario orientale,si
+Como,CO,013,13,7,CO7,Valsassina,si
+Como,CO,013,13,8,CO8,Alto Lambro,si
+Como,CO,013,13,9,CO9,Colline di Como,si
+Como,CO,013,13,10,CO10,Brianza comasca occidentale,si
+Como,CO,013,13,11,CO11,Brianza comasca nord-orientale,si
+Como,CO,013,13,12,CO12,Brianza comasca sud-orientale,si
+Como,CO,013,13,13,CO13,Pianura comasca,si
+Sondrio,SO,014,6,1,SO1,Alta Valtellina e Val di Livigno,si
+Sondrio,SO,014,6,2,SO2,Valli di San Giacomo e del Mera,si
+Sondrio,SO,014,6,3,SO3,Val Malenco e Val Masino,si
+Sondrio,SO,014,6,4,SO4,Valtellina di Tirano,si
+Sondrio,SO,014,6,5,SO5,Valtellina di Sondrio,si
+Sondrio,SO,014,6,6,SO6,Versante orobico settentrionale,si
+Milano,MI,015,11,1,MI1,Brianza milanese,si
+Milano,MI,015,11,2,MI2,Pianura di Legnano,si
+Milano,MI,015,11,3,MI3,Pianura di Seveso,si
+Milano,MI,015,11,4,MI4,Pianura di Monza,si
+Milano,MI,015,11,5,MI5,Pianura del Canale Villoresi,si
+Milano,MI,015,11,6,MI6,Pianura di Milano,si
+Milano,MI,015,11,7,MI7,Pianura tra Lambro e Adda,si
+Milano,MI,015,11,8,MI8,Pianura tra Ticino e Lambro,si
+Milano,MI,015,11,9,MI9,Pianura di Lodi,si
+Milano,MI,015,11,10,MI10,Pianura di Codogno,si
+Milano,MI,015,11,11,MI11,Pianura lodigiana del Lungopò,si
+Bergamo,BG,016,10,1,BG1,Val Brembana settentrionale,si
+Bergamo,BG,016,10,2,BG2,Val Seriana settentrionale,si
+Bergamo,BG,016,10,3,BG3,Val Brembana meridionale,si
+Bergamo,BG,016,10,4,BG4,Val Seriana meridionale,si
+Bergamo,BG,016,10,5,BG5,Val Cavallina e montagna del Lago d'Iseo occidentale,si
+Bergamo,BG,016,10,6,BG6,Colline di Bergamo,si
+Bergamo,BG,016,10,7,BG7,Colline del medio Cherio,si
+Bergamo,BG,016,10,8,BG8,Pianura dell'Isola,si
+Bergamo,BG,016,10,9,BG9,Pianura bergamasca occidentale,si
+Bergamo,BG,016,10,10,BG10,Pianura bergamasca orientale,si
+Brescia,BS,017,14,1,BS1,Alta Val Camonica,si
+Brescia,BS,017,14,2,BS2,Montagna della media Val Camonica,si
+Brescia,BS,017,14,3,BS3,Montagna del Lago d'Iseo orientale,si
+Brescia,BS,017,14,4,BS4,Alta Val Trompia,si
+Brescia,BS,017,14,5,BS5,Alta Val Sabbia,si
+Brescia,BS,017,14,6,BS6,Montagna del Benaco occidentale,si
+Brescia,BS,017,14,7,BS7,Montagna della media Val Trompia,si
+Brescia,BS,017,14,8,BS8,Montagna della media Val Sabbia,si
+Brescia,BS,017,14,9,BS9,Morenica del Lago d'Iseo,si
+Brescia,BS,017,14,10,BS10,Colline di Brescia,si
+Brescia,BS,017,14,11,BS11,Morenica nord-occidentale del Benaco,si
+Brescia,BS,017,14,12,BS12,Pianura bresciana occidentale,si
+Brescia,BS,017,14,13,BS13,Pianura bresciana centrale,si
+Brescia,BS,017,14,14,BS14,Pianura bresciana orientale,si
+Pavia,PV,018,11,1,PV1,Alto Staffora,si
+Pavia,PV,018,11,2,PV2,Colline settentrionali dell'Oltrepò pavese,si
+Pavia,PV,018,11,3,PV3,Colline meridionali dell'Oltrepò pavese,si
+Pavia,PV,018,11,4,PV4,Lomellina occidentale,si
+Pavia,PV,018,11,5,PV5,Lomellina orientale,si
+Pavia,PV,018,11,6,PV6,Pianura di Pavia,si
+Pavia,PV,018,11,7,PV7,Pianura pavese settentrionale,si
+Pavia,PV,018,11,8,PV8,Pianura pavese del Po,si
+Pavia,PV,018,11,9,PV9,Lomellina padana,si
+Pavia,PV,018,11,10,PV10,Pianura dell'Oltrepò pavese,si
+Pavia,PV,018,11,11,PV11,Basso Pavese,si
+Cremona,CR,019,7,1,CR1,Pianura cremasca,si
+Cremona,CR,019,7,2,CR2,Pianura di Crema,si
+Cremona,CR,019,7,3,CR3,Pianura soresinese dell'Adda,si
+Cremona,CR,019,7,4,CR4,Pianura di Soresina,si
+Cremona,CR,019,7,5,CR5,Pianura di Cremona,si
+Cremona,CR,019,7,6,CR6,Pianura tra Oglio e Po,si
+Cremona,CR,019,7,7,CR7,Pianura di Piadena,si
+Mantova,MN,020,7,1,MN1,Morenica meridionale del Benaco,si
+Mantova,MN,020,7,2,MN2,Pianura tra Mincio e Oglio,si
+Mantova,MN,020,7,3,MN3,Pianura tra Mincio e Po,si
+Mantova,MN,020,7,4,MN4,Pianura tra Oglio e Po,si
+Mantova,MN,020,7,5,MN5,Pianura di Mantova,si
+Mantova,MN,020,7,6,MN6,Pianura occidentale dell'oltre-Po mantovano,si
+Mantova,MN,020,7,7,MN7,Pianura orientale dell'oltre-Po mantovano,si
+Bolzano,BZ,021,13,1,BZ1,Alta Valle Isarco,si
+Bolzano,BZ,021,13,2,BZ2,"Valli di Tures, Aurina e di Fundres",si
+Bolzano,BZ,021,13,3,BZ3,Val Passiria,si
+Bolzano,BZ,021,13,4,BZ4,Valle Isarco di Bressanone,si
+Bolzano,BZ,021,13,5,BZ5,Alta Pusteria,si
+Bolzano,BZ,021,13,6,BZ6,Alta Val Venosta,si
+Bolzano,BZ,021,13,7,BZ7,Val Venosta di Silandro,si
+Bolzano,BZ,021,13,8,BZ8,Montagna di Renon e Monti Sarentini,si
+Bolzano,BZ,021,13,9,BZ9,Val Badia,si
+Bolzano,BZ,021,13,10,BZ10,Val d'Adige di Merano,si
+Bolzano,BZ,021,13,11,BZ11,Val Gardena,si
+Bolzano,BZ,021,13,12,BZ12,Val d'Adige di Bolzano e di Salorno,si
+Bolzano,BZ,021,13,13,BZ13,Val d'Ega,si
+Trento,TN,022,11,1,TN1,Val di Sole,si
+Trento,TN,022,11,2,TN2,Val di Noce,si
+Trento,TN,022,11,3,TN3,Valli di Fiemme e di Fassa,si
+Trento,TN,022,11,4,TN4,Val Cismon,si
+Trento,TN,022,11,5,TN5,Alto Sarca,si
+Trento,TN,022,11,6,TN6,Val d'Adige di Trento,si
+Trento,TN,022,11,7,TN7,Valli di Cembra e di Pinè,si
+Trento,TN,022,11,8,TN8,Val Sugana,si
+Trento,TN,022,11,9,TN9,Valli Giudicarie Interiori,si
+Trento,TN,022,11,10,TN10,Montagna del Benaco settentrionale,si
+Trento,TN,022,11,11,TN11,Val Lagarina,si
+Verona,VR,023,9,1,VR1,Montagna del Benaco orientale,si
+Verona,VR,023,9,2,VR2,Monti Lessini,si
+Verona,VR,023,9,3,VR3,Morenica nord-orientale del Benaco,si
+Verona,VR,023,9,4,VR4,Colline di Valpolicella,si
+Verona,VR,023,9,5,VR5,Colline del Progno e dell'Alpone,si
+Verona,VR,023,9,6,VR6,Pianura di Verona,si
+Verona,VR,023,9,7,VR7,Pianura veronese dell'Alpone e del Guà,si
+Verona,VR,023,9,8,VR8,Pianura veronese del Tartaro,si
+Verona,VR,023,9,9,VR9,Pianura di Legnago,si
+Vicenza,VI,024,9,1,VI1,Altopiano di Asiago,si
+Vicenza,VI,024,9,2,VI2,Alto Astico occidentale e alto Agno,si
+Vicenza,VI,024,9,3,VI3,Alto Astico orientale e Brenta,si
+Vicenza,VI,024,9,4,VI4,Colline del medio Astico,si
+Vicenza,VI,024,9,5,VI5,Colline dell'Agno,no
+Vicenza,VI,024,9,6,VI6,Colli Berici,no
+Vicenza,VI,024,9,7,VI7,Pianura di Vicenza,no
+Vicenza,VI,024,9,8,VI8,Pianura del basso Astico,no
+Vicenza,VI,024,9,9,VI9,Pianura di Lonigo,si
+Belluno,BL,025,6,1,BL1,Cadore nord-occidentale,no
+Belluno,BL,025,6,2,BL2,Cadore nord-orientale,no
+Belluno,BL,025,6,3,BL3,Alto e medio Cordevole,no
+Belluno,BL,025,6,4,BL4,Cadore meridionale,no
+Belluno,BL,025,6,5,BL5,Montagna tra Piave e Cismon,si
+Belluno,BL,025,6,6,BL6,Valle del Piave di Belluno,si
+Treviso,TV,026,7,1,TV1,Colline del Soligo,si
+Treviso,TV,026,7,2,TV2,Colline del Montello e del Grappa,si
+Treviso,TV,026,7,3,TV3,Pianura trevigiana nord-orientale,si
+Treviso,TV,026,7,4,TV4,Pianura trevigiana occidentale,si
+Treviso,TV,026,7,5,TV5,Pianura di Nervesa della Battaglia,si
+Treviso,TV,026,7,6,TV6,Pianura tra Piave e Livenza,si
+Treviso,TV,026,7,7,TV7,Pianura di Treviso,si
+Venezia,VE,027,6,1,VE1,Pianura tra Livenza e Tagliamento,si
+Venezia,VE,027,6,2,VE2,Basso Piave,si
+Venezia,VE,027,6,3,VE3,Lagunare di Caorle,si
+Venezia,VE,027,6,4,VE4,Pianura del Brenta e Dese,si
+Venezia,VE,027,6,5,VE5,Lagunare di Venezia,si
+Venezia,VE,027,6,6,VE6,Basso Adige,si
+Padova,PD,028,7,1,PD1,Colli Euganei,si
+Padova,PD,028,7,2,PD2,Pianura padovana nord-occidentale,si
+Padova,PD,028,7,3,PD3,Pianura padovana nord-orientale,si
+Padova,PD,028,7,4,PD4,Pianura di Padova,si
+Padova,PD,028,7,5,PD5,Pianura tra Frassine e Adige,si
+Padova,PD,028,7,6,PD6,Pianura padovana meridionale,si
+Padova,PD,028,7,7,PD7,Pianura del basso Brenta,si
+Rovigo,RO,029,3,1,RO1,Polesine occidentale,si
+Rovigo,RO,029,3,2,RO2,Polesine di Rovigo,si
+Rovigo,RO,029,3,3,RO3,Polesine orientale,si
+Udine,UD,030,15,1,UD1,Carnia occidentale,si
+Udine,UD,030,15,2,UD2,Carnia orientale,si
+Udine,UD,030,15,3,UD3,Montagna del Canal del Ferro,si
+Udine,UD,030,15,4,UD4,Val Canale,si
+Udine,UD,030,15,5,UD5,Alte valli del Cellina e del Meduna,si
+Udine,UD,030,15,6,UD6,Montagna dell'alta Slavia,si
+Udine,UD,030,15,7,UD7,Medio Cellina e medio Meduna,si
+Udine,UD,030,15,8,UD8,Colline di San Daniele,si
+Udine,UD,030,15,9,UD9,Colline tra Tagliamento e Iudrio,si
+Udine,UD,030,15,10,UD10,Pianura tra Cellina e Livenza,si
+Udine,UD,030,15,11,UD11,Pianura tra Tagliamento e Cellina,si
+Udine,UD,030,15,12,UD12,Pianura friulana centrale,si
+Udine,UD,030,15,13,UD13,Pianura di Udine,si
+Udine,UD,030,15,14,UD14,Pianura friulana meridionale,si
+Udine,UD,030,15,15,UD15,Bassa friulana,si
+Gorizia,GO,031,3,1,GO1,Colline di Gorizia,si
+Gorizia,GO,031,3,2,GO2,Pianura di Cormons,si
+Gorizia,GO,031,3,3,GO3,Pianura del basso Isonzo,si
+Trieste,TS,032,1,1,TS1,Colline litoranee di Trieste,si
+Piacenza,PC,033,6,1,PC1,Montagna del medio Trebbia,si
+Piacenza,PC,033,6,2,PC2,Alto Nure,si
+Piacenza,PC,033,6,3,PC3,Colline del Trebbia e del Tidone,si
+Piacenza,PC,033,6,4,PC4,Colline del Nure e dell'Arda,si
+Piacenza,PC,033,6,5,PC5,Pianura di Piacenza,si
+Piacenza,PC,033,6,6,PC6,Basso Arda,si
+Parma,PR,034,6,1,PR1,Alto Taro,si
+Parma,PR,034,6,2,PR2,Alto Parma,si
+Parma,PR,034,6,3,PR3,Colline di Salsomaggiore,si
+Parma,PR,034,6,4,PR4,Medio Parma,si
+Parma,PR,034,6,5,PR5,Pianura di Busseto,si
+Parma,PR,034,6,6,PR6,Pianura di Parma,si
+Reggio Emilia,RE,035,5,1,RE1,Montagna tra alto Enza e alto Dolo,si
+Reggio Emilia,RE,035,5,2,RE2,Montagna tra medio Enza e Dolo,si
+Reggio Emilia,RE,035,5,3,RE3,Colline tra Enza e Secchia,si
+Reggio Emilia,RE,035,5,4,RE4,Bassa reggiana,si
+Reggio Emilia,RE,035,5,5,RE5,Pianura di Reggio nell'Emilia,si
+Modena,MO,036,6,1,MO1,Valli del Dragone e del Rossenna,si
+Modena,MO,036,6,2,MO2,Alto Panaro,si
+Modena,MO,036,6,3,MO3,Colline modenesi,si
+Modena,MO,036,6,4,MO4,Bassa modenese,si
+Modena,MO,036,6,5,MO5,Pianura di Carpi,si
+Modena,MO,036,6,6,MO6,Pianura di Modena,si
+Bologna,BO,037,8,1,BO1,Montagna del medio Reno,si
+Bologna,BO,037,8,2,BO2,Alto Reno,si
+Bologna,BO,037,8,3,BO3,Colline di Bologna,si
+Bologna,BO,037,8,4,BO4,Colline del Reno,si
+Bologna,BO,037,8,5,BO5,Colline del Sillaro e del Santerno,si
+Bologna,BO,037,8,6,BO6,Pianura a sinistra del Reno,si
+Bologna,BO,037,8,7,BO7,Pianura a destra del Reno,si
+Bologna,BO,037,8,8,BO8,Pianura dell'Idice e del Santerno,si
+Ferrara,FE,038,3,1,FE1,Pianura di Ferrara,si
+Ferrara,FE,038,3,2,FE2,Bonifica ferrarese occidentale,si
+Ferrara,FE,038,3,3,FE3,Bonifica ferrarese orientale,si
+Ravenna,RA,039,4,1,RA1,Colline del Senio e del Lamone,si
+Ravenna,RA,039,4,2,RA2,Pianura del Senio e del Santerno,si
+Ravenna,RA,039,4,3,RA3,Pianura di Ravenna,si
+Ravenna,RA,039,4,4,RA4,Pianura del Lamone,si
+Forlì,FO,040,6,1,FO1,Montagna del Savio e del Montone,si
+Forlì,FO,040,6,2,FO2,Colline del Montone e del Bidente,si
+Forlì,FO,040,6,3,FO3,Colline del Savio,si
+Forlì,FO,040,6,4,FO4,Colline litoranee del Conca,si
+Forlì,FO,040,6,5,FO5,Pianura di Forlì,si
+Forlì,FO,040,6,6,FO6,Pianura di Rimini,si
+Pesaro e Urbino,PS,041,8,1,PS1,Montagna del Montefeltro,si
+Pesaro e Urbino,PS,041,8,2,PS2,Alto Metauro,si
+Pesaro e Urbino,PS,041,8,3,PS3,Montagna del Burano,si
+Pesaro e Urbino,PS,041,8,4,PS4,Colline del Montefeltro,si
+Pesaro e Urbino,PS,041,8,5,PS5,Colline di Urbino,si
+Pesaro e Urbino,PS,041,8,6,PS6,Colline del Metauro e del Cesano,si
+Pesaro e Urbino,PS,041,8,7,PS7,Colline litoranee di Pesaro,si
+Pesaro e Urbino,PS,041,8,8,PS8,Colline litoranee di Fano,si
+Ancona,AN,042,6,1,AN1,Montagna del Misa,si
+Ancona,AN,042,6,2,AN2,Montagna dell'Esino e del Sentino,si
+Ancona,AN,042,6,3,AN3,Colline tra Cesano e Musone,si
+Ancona,AN,042,6,4,AN4,Colline litoranee di Senigallia,si
+Ancona,AN,042,6,5,AN5,Colline litoranee di Falconara,si
+Ancona,AN,042,6,6,AN6,Colline litoranee di Ancona,si
+Macerata,MC,043,6,1,MC1,Alto Potenza e alto Chieti,si
+Macerata,MC,043,6,2,MC2,Montagna dell'alto Nera e del Fiastrone,si
+Macerata,MC,043,6,3,MC3,Colline di Camerino,si
+Macerata,MC,043,6,4,MC4,Colline del medio Potenza,si
+Macerata,MC,043,6,5,MC5,Colline del basso Potenza e del Fiastra,si
+Macerata,MC,043,6,6,MC6,Colline litoranee di Macerata,si
+Ascoli Piceno,AP,044,5,1,AP1,Monti Sibillini,si
+Ascoli Piceno,AP,044,5,2,AP2,Medio Tenna,si
+Ascoli Piceno,AP,044,5,3,AP3,Colline di Ascoli Piceno,si
+Ascoli Piceno,AP,044,5,4,AP4,Colline litoranee di Fermo,si
+Ascoli Piceno,AP,044,5,5,AP5,Colline litoranee di San Benedetto del Tronto,si
+Massa Carrara,MS,045,4,1,MS1,Montagna della Lunigiana settentrionale,si
+Massa Carrara,MS,045,4,2,MS2,Montagna della Lunigiana sud-orientale,si
+Massa Carrara,MS,045,4,3,MS3,Montagna litoranea di Massa,si
+Massa Carrara,MS,045,4,4,MS4,Colline della Lunigiana sud-occidentale,si
+Lucca,LU,046,7,1,LU1,Garfagnana occidentale,si
+Lucca,LU,046,7,2,LU2,Garfagnana centrale,si
+Lucca,LU,046,7,3,LU3,Garfagnana orientale,si
+Lucca,LU,046,7,4,LU4,Montagna della Val di Lima lucchese,si
+Lucca,LU,046,7,5,LU5,Montagna litoranea della Versilia,si
+Lucca,LU,046,7,6,LU6,Pianura della Versilia,si
+Lucca,LU,046,7,7,LU7,Pianura di Lucca,si
+Pistoia,PT,047,3,1,PT1,Montagna di Pistoia,si
+Pistoia,PT,047,3,2,PT2,Colline della Val di Nievole,si
+Pistoia,PT,047,3,3,PT3,Colline dell'Ombrone pistoiese,si
+Firenze,FI,048,10,1,FI1,Alto Santerno e alto Lamone,si
+Firenze,FI,048,10,2,FI2,Alto Bisenzio,si
+Firenze,FI,048,10,3,FI3,Montagna di Vallombrosa,si
+Firenze,FI,048,10,4,FI4,Colline del Mugello,si
+Firenze,FI,048,10,5,FI5,Colline di Prato e del medio Valdarno,si
+Firenze,FI,048,10,6,FI6,Colline di Firenze,si
+Firenze,FI,048,10,7,FI7,Colline della Val d'Elsa inferiore,si
+Firenze,FI,048,10,8,FI8,Colline del Greve e del Pesa,si
+Firenze,FI,048,10,9,FI9,Colline di Incisa in Val d'Arno,si
+Firenze,FI,048,10,10,FI10,Pianura di Fucecchio,si
+Livorno,LI,049,3,1,LI1,Colline litoranee di Livorno,si
+Livorno,LI,049,3,2,LI2,Colline litoranee di Piombino,si
+Livorno,LI,049,3,3,LI3,Arcipelago toscano,si
+Pisa,PI,050,6,1,PI1,Colline del Valdarno inferiore,si
+Pisa,PI,050,6,2,PI2,Colline tra Era e Fine,si
+Pisa,PI,050,6,3,PI3,Colline dell'alto Cecina,si
+Pisa,PI,050,6,4,PI4,Colline litoranee del Monte Pisano,si
+Pisa,PI,050,6,5,PI5,Colline litoranee del medio Cecina,si
+Pisa,PI,050,6,6,PI6,Pianura di Pisa,si
+Arezzo,AR,051,6,1,AR1,Casentino,si
+Arezzo,AR,051,6,2,AR2,Alto Tevere,si
+Arezzo,AR,051,6,3,AR3,Colline del Valdarno superiore,si
+Arezzo,AR,051,6,4,AR4,Colline dell'Alta Valle Tiberina,si
+Arezzo,AR,051,6,5,AR5,Colline della Media Val di Chiana,si
+Arezzo,AR,051,6,6,AR6,Colline di Arezzo,si
+Siena,SI,052,7,1,SI1,Versante orientale dell'Amiata,si
+Siena,SI,052,7,2,SI2,Colline dell'alta Val d'Elsa,si
+Siena,SI,052,7,3,SI3,Colline del Chianti,si
+Siena,SI,052,7,4,SI4,Colline di Siena,si
+Siena,SI,052,7,5,SI5,Colline di Val d'Arbia,si
+Siena,SI,052,7,6,SI6,Colline dell'alta Val di Chiana,si
+Siena,SI,052,7,7,SI7,Colline di Val d'Orcia,si
+Grosseto,GR,053,7,1,GR1,Versante occidentale dell'Amiata,si
+Grosseto,GR,053,7,2,GR2,Colline dell'Ombrone,si
+Grosseto,GR,053,7,3,GR3,Colline del Fiora,si
+Grosseto,GR,053,7,4,GR4,Colline litoranee di Follonica,si
+Grosseto,GR,053,7,5,GR5,Colline litoranee dell'Albegna,si
+Grosseto,GR,053,7,6,GR6,Isola del Giglio,si
+Grosseto,GR,053,7,7,GR7,Pianura di Grosseto,si
+Perugia,PG,054,12,1,PG1,Alto Chiascio,si
+Perugia,PG,054,12,2,PG2,Val Topina,si
+Perugia,PG,054,12,3,PG3,Alta Valnerina,si
+Perugia,PG,054,12,4,PG4,Montagna del Corno,si
+Perugia,PG,054,12,5,PG5,Colline di Città di Castello,si
+Perugia,PG,054,12,6,PG6,Colline del Trasimeno,si
+Perugia,PG,054,12,7,PG7,Colline di Perugia,si
+Perugia,PG,054,12,8,PG8,Colline di Assisi,si
+Perugia,PG,054,12,9,PG9,Colline del Nestore,si
+Perugia,PG,054,12,10,PG10,Colline di Todi,si
+Perugia,PG,054,12,11,PG11,Colline del Maroggia e del Clitunno,si
+Perugia,PG,054,12,12,PG12,Colline di Montefalco,si
+Terni,TR,055,6,1,TR1,Montagna della Valnerina inferiore,si
+Terni,TR,055,6,2,TR2,Colline del Paglia,si
+Terni,TR,055,6,3,TR3,Colline di San Venanzo,si
+Terni,TR,055,6,4,TR4,Colline del Tevere di Baschi,si
+Terni,TR,055,6,5,TR5,Colline di Terni,si
+Terni,TR,055,6,6,TR6,Colline del basso Nera,si
+Viterbo,VT,056,6,1,VT1,Colline del Lago di Bolsena,si
+Viterbo,VT,056,6,2,VT2,Colline del Fiora e del Marta,si
+Viterbo,VT,056,6,3,VT3,Colline di Viterbo,si
+Viterbo,VT,056,6,4,VT4,Colline del Cimino,si
+Viterbo,VT,056,6,5,VT5,Colline di Orte e di Civitacastellana,si
+Viterbo,VT,056,6,6,VT6,Pianura del Fiora e del Marta,si
+Rieti,RI,057,6,1,RI1,"Alto Tronto, Velino e Corno",si
+Rieti,RI,057,6,2,RI2,Montagna di Rieti,si
+Rieti,RI,057,6,3,RI3,Montagna del Turano,si
+Rieti,RI,057,6,4,RI4,Montagna del Salto,si
+Rieti,RI,057,6,5,RI5,Colline della Sabina nord-occidentale,si
+Rieti,RI,057,6,6,RI6,Colline del Farfa,si
+Roma,RM,058,16,1,RM1,Alto Aniene,si
+Roma,RM,058,16,2,RM2,Montagna nord-occidentale dei Lepini,si
+Roma,RM,058,16,3,RM3,Colline dei Sabatini,si
+Roma,RM,058,16,4,RM4,Colline del basso Tevere,si
+Roma,RM,058,16,5,RM5,Colline della Sabina meridionale,si
+Roma,RM,058,16,6,RM6,Colline dei Tiburtini,si
+Roma,RM,058,16,7,RM7,Colline di Palestrina,si
+Roma,RM,058,16,8,RM8,Colline dell'alto Sacco,si
+Roma,RM,058,16,9,RM9,Colline litoranee della Tolfa,si
+Roma,RM,058,16,10,RM10,Colline litoranee dei Colli Albani,si
+Roma,RM,058,16,11,RM11,Pianura dell'Arrone,si
+Roma,RM,058,16,12,RM12,Città di Roma,si
+Roma,RM,058,16,13,RM13,Pianura dell'Aniene,si
+Roma,RM,058,16,14,RM14,Porto e Maccarese,si
+Roma,RM,058,16,15,RM15,Lido di Roma,si
+Roma,RM,058,16,16,RM16,Pianura di Anzio e Nettuno,si
+Latina,LT,059,7,1,LT1,Montagna sud-occidentale dei Lepini,si
+Latina,LT,059,7,2,LT2,Colline dei Lepini,si
+Latina,LT,059,7,3,LT3,Colline meridionali degli Ausoni,si
+Latina,LT,059,7,4,LT4,Colline litoranee di Gaeta,si
+Latina,LT,059,7,5,LT5,Isole Ponziane,si
+Latina,LT,059,7,6,LT6,Pianura di Latina,si
+Latina,LT,059,7,7,LT7,Pianura di Terracina e Fondi,si
+Frosinone,FR,060,10,1,FR1,Monti Ernici,si
+Frosinone,FR,060,10,2,FR2,Montagna tra il Liri e il Melfa,si
+Frosinone,FR,060,10,3,FR3,Montagna orientale dei Lepini,si
+Frosinone,FR,060,10,4,FR4,Monte Cairo,si
+Frosinone,FR,060,10,5,FR5,Montagna delle Mainarde e Monte Maio,si
+Frosinone,FR,060,10,6,FR6,Colline di Frosinone,si
+Frosinone,FR,060,10,7,FR7,Colline del Liri,si
+Frosinone,FR,060,10,8,FR8,Colline settentrionali degli Ausoni,si
+Frosinone,FR,060,10,9,FR9,Colline del Rapido e del Liri inferiore,si
+Frosinone,FR,060,10,10,FR10,Colline degli Aurunci,si
+Caserta,CE,061,8,1,CE1,Matese sud-occidentale,si
+Caserta,CE,061,8,2,CE2,Colline di Roccamonfina,si
+Caserta,CE,061,8,3,CE3,Colline di Monte Maggiore,si
+Caserta,CE,061,8,4,CE4,Medio Volturno,si
+Caserta,CE,061,8,5,CE5,Colline di Caserta,si
+Caserta,CE,061,8,6,CE6,Colline litoranee di Sessa Aurunca,si
+Caserta,CE,061,8,7,CE7,Pianura del Volturno inferiore,si
+Caserta,CE,061,8,8,CE8,Piano campano settentrionale,si
+Benevento,BN,062,5,1,BN1,Matese sud-orientale,si
+Benevento,BN,062,5,2,BN2,Alto Tammaro e alto Fortore,si
+Benevento,BN,062,5,3,BN3,Monti del Taburno e del Camposauro,si
+Benevento,BN,062,5,4,BN4,Colline del Calore irpino inferiore,si
+Benevento,BN,062,5,5,BN5,Colline di Benevento,si
+Napoli,NA,063,7,1,NA1,Colline di Roccarainola e Visciano,si
+Napoli,NA,063,7,2,NA2,Colline litoranee di Napoli,si
+Napoli,NA,063,7,3,NA3,Colline litoranee della Penisola Sorrentina,si
+Napoli,NA,063,7,4,NA4,"Isole di Capri, Ischia e Procida",si
+Napoli,NA,063,7,5,NA5,Piano campano sud-occidentale,si
+Napoli,NA,063,7,6,NA6,Piano campano sud-orientale,si
+Napoli,NA,063,7,7,NA7,Pianura di Nola e Pompei,si
+Avellino,AV,064,10,1,AV1,Alto Cervaro,si
+Avellino,AV,064,10,2,AV2,Monte Partenio e Pizzo d'Alvano,si
+Avellino,AV,064,10,3,AV3,Alto Calaggio e alto Ofanto,si
+Avellino,AV,064,10,4,AV4,Montagna tra Calaggio e Ofanto,si
+Avellino,AV,064,10,5,AV5,Alto Sabato,si
+Avellino,AV,064,10,6,AV6,Alto Sele e alto Calore irpino,si
+Avellino,AV,064,10,7,AV7,Colline di Avella e del Vallo di Lauro,si
+Avellino,AV,064,10,8,AV8,Colline di Avellino,si
+Avellino,AV,064,10,9,AV9,Colline dell'Irpinia centrale,si
+Avellino,AV,064,10,10,AV10,Colline dell'Ufita,si
+Salerno,SA,065,17,1,SA1,Versante meridionale dei Picentini,si
+Salerno,SA,065,17,2,SA2,Montagna tra alto Sele e Platano,si
+Salerno,SA,065,17,3,SA3,Monte Alburno,si
+Salerno,SA,065,17,4,SA4,Alto Calore,si
+Salerno,SA,065,17,5,SA5,Alto Mingardo e alto Bussento,si
+Salerno,SA,065,17,6,SA6,Colline orientali dei Picentini,si
+Salerno,SA,065,17,7,SA7,Medio Sele,si
+Salerno,SA,065,17,8,SA8,Medio Calore,si
+Salerno,SA,065,17,9,SA9,Colline del Vallo di Diano,si
+Salerno,SA,065,17,10,SA10,Colline del Cilento occidentale,si
+Salerno,SA,065,17,11,SA11,Colline del Cilento orientale,si
+Salerno,SA,065,17,12,SA12,Colline del Bussento,si
+Salerno,SA,065,17,13,SA13,Colline litoranee di Salerno,si
+Salerno,SA,065,17,14,SA14,Colline litoranee del Cilento,si
+Salerno,SA,065,17,15,SA15,Colline litoranee del Golfo di Policastro,si
+Salerno,SA,065,17,16,SA16,Agro Nocerino,si
+Salerno,SA,065,17,17,SA17,Piana del Sele,si
+L'Aquila,AQ,066,14,1,AQ1,Alto Aterno e bacino di Campotosto,si
+L'Aquila,AQ,066,14,2,AQ2,Montagna di L'Aquila,si
+L'Aquila,AQ,066,14,3,AQ3,Versante meridionale del Gran Sasso,si
+L'Aquila,AQ,066,14,4,AQ4,Altipiani di Navelli e di Prata d'Ansidonia,si
+L'Aquila,AQ,066,14,5,AQ5,Altopiano di Rocca di Mezzo,si
+L'Aquila,AQ,066,14,6,AQ6,Montagna della Conca Subequana e del medio Aterno,si
+L'Aquila,AQ,066,14,7,AQ7,Alto Turano e alto Salto,si
+L'Aquila,AQ,066,14,8,AQ8,Altopiano del Fucino,si
+L'Aquila,AQ,066,14,9,AQ9,Valle Peligna,si
+L'Aquila,AQ,066,14,10,AQ10,Valle Roveto,si
+L'Aquila,AQ,066,14,11,AQ11,Montagna della Marsica sud-orientale,si
+L'Aquila,AQ,066,14,12,AQ12,Valle del Sagittario,si
+L'Aquila,AQ,066,14,13,AQ13,Altipiani tra Sangro e Gizio,si
+L'Aquila,AQ,066,14,14,AQ14,Alto Sangro,si
+Teramo,TE,067,6,1,TE1,Monti della Laga,si
+Teramo,TE,067,6,2,TE2,Versante settentrionale del Gran Sasso,si
+Teramo,TE,067,6,3,TE3,Colline di Teramo,si
+Teramo,TE,067,6,4,TE4,Colline del Mavone e del Fino,si
+Teramo,TE,067,6,5,TE5,Colline litoranee di Giulianova,si
+Teramo,TE,067,6,6,TE6,Colline litoranee di Roseto degli Abruzzi,si
+Pescara,PE,068,6,1,PE1,Versante orientale del Gran Sasso,no
+Pescara,PE,068,6,2,PE2,Alto Pescara,no
+Pescara,PE,068,6,3,PE3,Versante nord-occidentale della Maiella,no
+Pescara,PE,068,6,4,PE4,Colline di Penne,no
+Pescara,PE,068,6,5,PE5,Colline del medio Pescara,si
+Pescara,PE,068,6,6,PE6,Colline litoranee di Pescara,si
+Chieti,CH,069,8,1,CH1,Versante orientale della Maiella,si
+Chieti,CH,069,8,2,CH2,Montagna del medio Sangro,si
+Chieti,CH,069,8,3,CH3,Montagna del Trigno e del Sinello,si
+Chieti,CH,069,8,4,CH4,Colline nord-orientali della Maiella,si
+Chieti,CH,069,8,5,CH5,Colline del Trigno e del Sinello,si
+Chieti,CH,069,8,6,CH6,Colline litoranee di Chieti,si
+Chieti,CH,069,8,7,CH7,Colline litoranee di Ortona,si
+Chieti,CH,069,8,8,CH8,Colline litoranee di Vasto,si
+Campobasso,CB,070,11,1,CB1,Alto Molise,si
+Campobasso,CB,070,11,2,CB2,Montagna tra medio Trigno e Biferno,si
+Campobasso,CB,070,11,3,CB3,Alto Volturno,si
+Campobasso,CB,070,11,4,CB4,Montagna dell'alto Trigno e del Sannio settentrionale,si
+Campobasso,CB,070,11,5,CB5,Montagna di Campobasso,si
+Campobasso,CB,070,11,6,CB6,Matese settentrionale,si
+Campobasso,CB,070,11,7,CB7,Medio Biferno,si
+Campobasso,CB,070,11,8,CB8,Colline del Molise nord-orientale,si
+Campobasso,CB,070,11,9,CB9,Colline del Volturno,si
+Campobasso,CB,070,11,10,CB10,Colline del Molise sud-orientale,si
+Campobasso,CB,070,11,11,CB11,Colline litoranee di Termoli,si
+Foggia,FG,071,11,1,FG1,Montagna del Cervaro,si
+Foggia,FG,071,11,2,FG2,Colline di San Giovanni Rotondo,si
+Foggia,FG,071,11,3,FG3,Colline della Daunia,si
+Foggia,FG,071,11,4,FG4,Colline del Carapelle,si
+Foggia,FG,071,11,5,FG5,Colline litoranee del Gargano,si
+Foggia,FG,071,11,6,FG6,Basso Fortore,si
+Foggia,FG,071,11,7,FG7,Pianura del Lago di Lesina,si
+Foggia,FG,071,11,8,FG8,Tavoliere di Foggia,si
+Foggia,FG,071,11,9,FG9,Pianura delle Saline,si
+Foggia,FG,071,11,10,FG10,Pianura della Capitanata meridionale,si
+Foggia,FG,071,11,11,FG11,Isole Tremiti,si
+Bari,BA,072,9,1,BA1,Murge di Andria,si
+Bari,BA,072,9,2,BA2,Murge ofantine,si
+Bari,BA,072,9,3,BA3,Murge di Bitonto,si
+Bari,BA,072,9,4,BA4,Murge di Altamura,si
+Bari,BA,072,9,5,BA5,Murge di Gioia del Colle,si
+Bari,BA,072,9,6,BA6,Murge di Castellana,si
+Bari,BA,072,9,7,BA7,Pianura di Barletta,si
+Bari,BA,072,9,8,BA8,Pianura di Bari,si
+Bari,BA,072,9,9,BA9,Pianura di Monopoli,si
+Taranto,TA,073,5,1,TA1,Colline litoranee di Castellaneta,no
+Taranto,TA,073,5,2,TA2,Colline litoranee di Martina Franca,no
+Taranto,TA,073,5,3,TA3,Pianura di Massafra,no
+Taranto,TA,073,5,4,TA4,Pianura di Taranto,no
+Taranto,TA,073,5,5,TA5,Pianura di Manduria,si
+Brindisi,BR,074,3,1,BR1,Colline litoranee di Ostuni,si
+Brindisi,BR,074,3,2,BR2,Pianura di Latiano,si
+Brindisi,BR,074,3,3,BR3,Pianura di Brindisi,si
+Lecce,LE,075,7,1,LE1,Pianura di Copertino,si
+Lecce,LE,075,7,2,LE2,Pianura di Lecce,si
+Lecce,LE,075,7,3,LE3,Pianura di Nardò,si
+Lecce,LE,075,7,4,LE4,Pianura Salentina centrale,si
+Lecce,LE,075,7,5,LE5,Pianura di Otranto,si
+Lecce,LE,075,7,6,LE6,Pianura di Gallipoli,si
+Lecce,LE,075,7,7,LE7,Pianura di Leuca,si
+Potenza,PZ,076,13,1,PZ1,Montagna di Avigliano e Muro Lucano,si
+Potenza,PZ,076,13,2,PZ2,Montagna di Potenza,si
+Potenza,PZ,076,13,3,PZ3,Montagna del Melandro,si
+Potenza,PZ,076,13,4,PZ4,Alto Basento,si
+Potenza,PZ,076,13,5,PZ5,Alto Agri,si
+Potenza,PZ,076,13,6,PZ6,Montagna del medio Agri,si
+Potenza,PZ,076,13,7,PZ7,Alto Sinni,si
+Potenza,PZ,076,13,8,PZ8,Versante settentrionale del Pollino,si
+Potenza,PZ,076,13,9,PZ9,Montagna litoranea di Maratea,si
+Potenza,PZ,076,13,10,PZ10,Colline del Vulture,si
+Potenza,PZ,076,13,11,PZ11,Colline di Venosa,si
+Potenza,PZ,076,13,12,PZ12,Colline dell'alto Bradano,si
+Potenza,PZ,076,13,13,PZ13,Colline del medio Sinni,si
+Matera,MT,077,8,1,MT1,Montagna tra Basento e Sauro,si
+Matera,MT,077,8,2,MT2,Colline di Irsina,si
+Matera,MT,077,8,3,MT3,Medio Basento,si
+Matera,MT,077,8,4,MT4,Colline di Matera,si
+Matera,MT,077,8,5,MT5,Colline del Sauro e del Salandrella,no
+Matera,MT,077,8,6,MT6,Colline tra Bradano e Salandrella,no
+Matera,MT,077,8,7,MT7,Colline del basso Sinni,no
+Matera,MT,077,8,8,MT8,Pianura di Metaponto,no
+Cosenza,CS,078,19,1,CS1,Versante meridionale del Pollino,si
+Cosenza,CS,078,19,2,CS2,Versante nord-orientale della Catena Costiera,si
+Cosenza,CS,078,19,3,CS3,Sila Greca,si
+Cosenza,CS,078,19,4,CS4,Sila Grande,si
+Cosenza,CS,078,19,5,CS5,Versante sud-orientale della Catena Costiera,si
+Cosenza,CS,078,19,6,CS6,Sila Piccola cosentina,si
+Cosenza,CS,078,19,7,CS7,Montagna litoranea del Lao,si
+Cosenza,CS,078,19,8,CS8,Montagna litoranea del Sangineto,si
+Cosenza,CS,078,19,9,CS9,Montagna litoranea di Paola,si
+Cosenza,CS,078,19,10,CS10,Colline di Oriolo,si
+Cosenza,CS,078,19,11,CS11,Colline di Castrovillari,si
+Cosenza,CS,078,19,12,CS12,Medio Crati occidentale,si
+Cosenza,CS,078,19,13,CS13,Medio Crati orientale,si
+Cosenza,CS,078,19,14,CS14,Colline di Cosenza,si
+Cosenza,CS,078,19,15,CS15,Colline litoranee di Amendolara,si
+Cosenza,CS,078,19,16,CS16,Colline litoranee di Rossano,si
+Cosenza,CS,078,19,17,CS17,Colline litoranee di Cariati,si
+Cosenza,CS,078,19,18,CS18,Colline litoranee di Amantea,si
+Cosenza,CS,078,19,19,CS19,Piana di Sibari,si
+Catanzaro,CZ,079,19,1,CZ1,Montagna di Savelli,si
+Catanzaro,CZ,079,19,2,CZ2,Montagna del Reventino,si
+Catanzaro,CZ,079,19,3,CZ3,Sila Piccola settentrionale,si
+Catanzaro,CZ,079,19,4,CZ4,Sila Piccola meridionale,si
+Catanzaro,CZ,079,19,5,CZ5,Montagna di Serra San Bruno,si
+Catanzaro,CZ,079,19,6,CZ6,Colline del Lipuda e del Vitravo,si
+Catanzaro,CZ,079,19,7,CZ7,Medio Neto,si
+Catanzaro,CZ,079,19,8,CZ8,Colline dell'Amato,si
+Catanzaro,CZ,079,19,9,CZ9,Colline dell'Ancinale,si
+Catanzaro,CZ,079,19,10,CZ10,Colline occidentali del Mesima,si
+Catanzaro,CZ,079,19,11,CZ11,Colline orientali del Mesima e dell'Angitola,si
+Catanzaro,CZ,079,19,12,CZ12,Colline litoranee di Cirò,si
+Catanzaro,CZ,079,19,13,CZ13,Colline litoranee di Capo Suvero,si
+Catanzaro,CZ,079,19,14,CZ14,Colline litoranee di Catanzaro,si
+Catanzaro,CZ,079,19,15,CZ15,Colline litoranee di Pizzo,si
+Catanzaro,CZ,079,19,16,CZ16,Colline litoranee del Poro,si
+Catanzaro,CZ,079,19,17,CZ17,Colline litoranee di Soverato,si
+Catanzaro,CZ,079,19,18,CZ18,Piana del Marchesato,si
+Catanzaro,CZ,079,19,19,CZ19,Piana di Sant'Eufemia,si
+Reggio di Calabria,RC,080,11,1,RC1,Monte Arenella,si
+Reggio di Calabria,RC,080,11,2,RC2,Montagna litoranea occidentale delle Serre,si
+Reggio di Calabria,RC,080,11,3,RC3,Montagna litoranea orientale delle Serre,si
+Reggio di Calabria,RC,080,11,4,RC4,Montagna litoranea settentrionale dell'Aspromonte,si
+Reggio di Calabria,RC,080,11,5,RC5,Montagna litoranea meridionale dell'Aspromonte,si
+Reggio di Calabria,RC,080,11,6,RC6,Colline litoranee del Mesima e Marepotamo,si
+Reggio di Calabria,RC,080,11,7,RC7,Colline litoranee tra Assi e Torbito,si
+Reggio di Calabria,RC,080,11,8,RC8,Colline litoranee di Reggio di Calabria,si
+Reggio di Calabria,RC,080,11,9,RC9,Colline litoranee del Novito e del La Verde,si
+Reggio di Calabria,RC,080,11,10,RC10,Colline litoranee di Capo Spartivento,si
+Reggio di Calabria,RC,080,11,11,RC11,Piana di Rosarno,si
+Trapani,TP,081,6,1,TP1,Colline del Belice e del Fiumefreddo,si
+Trapani,TP,081,6,2,TP2,Colline litoranee di Erice,si
+Trapani,TP,081,6,3,TP3,Isola di Pantelleria,si
+Trapani,TP,081,6,4,TP4,Pianura di Trapani,si
+Trapani,TP,081,6,5,TP5,Pianura di Mazara del Vallo,si
+Trapani,TP,081,6,6,TP6,Isole Egadi,si
+Palermo,PA,082,14,1,PA1,Montagna di Corleone,si
+Palermo,PA,082,14,2,PA2,Madonie occidentali,si
+Palermo,PA,082,14,3,PA3,Madonie orientali,si
+Palermo,PA,082,14,4,PA4,Montagna litoranea delle Madonie,si
+Palermo,PA,082,14,5,PA5,Colline di Monreale,si
+Palermo,PA,082,14,6,PA6,Colline dell'Eleutero,si
+Palermo,PA,082,14,7,PA7,Colline del San Leonardo,si
+Palermo,PA,082,14,8,PA8,Colline del Belice Sinistro,si
+Palermo,PA,082,14,9,PA9,Colline di Alimena,si
+Palermo,PA,082,14,10,PA10,Colline litoranee di Carini,si
+Palermo,PA,082,14,11,PA11,Colline litoranee di Termini Imerese,si
+Palermo,PA,082,14,12,PA12,Pianura di Partinico,si
+Palermo,PA,082,14,13,PA13,Conca d'Oro,si
+Palermo,PA,082,14,14,PA14,Isola di Ustica,si
+Messina,ME,083,11,1,ME1,Nebrodi nord-occidentali,si
+Messina,ME,083,11,2,ME2,Nebrodi nord-orientali,si
+Messina,ME,083,11,3,ME3,Alto Fantina e alto Mela,si
+Messina,ME,083,11,4,ME4,Montagna litoranea dei Nebrodi,si
+Messina,ME,083,11,5,ME5,Montagna litoranea di Messina,si
+Messina,ME,083,11,6,ME6,Montagna litoranea dei Peloritani,si
+Messina,ME,083,11,7,ME7,Colline litoranee del Tusa e del Santo Stefano,si
+Messina,ME,083,11,8,ME8,Colline litoranee di Patti,si
+Messina,ME,083,11,9,ME9,Colline litoranee di Milazzo,si
+Messina,ME,083,11,10,ME10,Colline litoranee di Taormina,si
+Messina,ME,083,11,11,ME11,Isole Lipari,si
+Agrigento,AG,084,8,1,AG1,Versante meridionale dei Sicani,si
+Agrigento,AG,084,8,2,AG2,Colline del Carbo,si
+Agrigento,AG,084,8,3,AG3,Colline del Platani,si
+Agrigento,AG,084,8,4,AG4,Colline del Salso e del Naro,si
+Agrigento,AG,084,8,5,AG5,Colline litoranee di Agrigento,si
+Agrigento,AG,084,8,6,AG6,Colline litoranee di Licata,si
+Agrigento,AG,084,8,7,AG7,Pianura tra Belice e Platani,si
+Agrigento,AG,084,8,8,AG8,Isole di Lampedusa e Linosa,si
+Caltanissetta,CL,085,5,1,CL1,Colline dell'alto Platani,si
+Caltanissetta,CL,085,5,2,CL2,Colline di Caltanissetta,si
+Caltanissetta,CL,085,5,3,CL3,Colline del Disueri,si
+Caltanissetta,CL,085,5,4,CL4,Colline litoranee di Butera,si
+Caltanissetta,CL,085,5,5,CL5,Pianura di Gela,si
+Enna,EN,086,4,1,EN1,Nebrodi meridionali,si
+Enna,EN,086,4,2,EN2,Colline di Enna,si
+Enna,EN,086,4,3,EN3,Colline del Salso,si
+Enna,EN,086,4,4,EN4,Colline di Piazza Armerina,si
+Catania,CT,087,8,1,CT1,Versante occidentale dell'Etna,si
+Catania,CT,087,8,2,CT2,Versante litoraneo dell'Etna,si
+Catania,CT,087,8,3,CT3,Colline del Gornalunga,si
+Catania,CT,087,8,4,CT4,Colline di Caltagirone,si
+Catania,CT,087,8,5,CT5,Colline nord-occidentali degli Iblei,si
+Catania,CT,087,8,6,CT6,Colline litoranee di Paternò,si
+Catania,CT,087,8,7,CT7,Colline litoranee di Acireale,si
+Catania,CT,087,8,8,CT8,Piana di Catania,si
+Ragusa,RG,088,4,1,RG1,Colline sud-occidentali degli Iblei,si
+Ragusa,RG,088,4,2,RG2,Colline litoranee di Ragusa,si
+Ragusa,RG,088,4,3,RG3,Colline litoranee di Modica,si
+Ragusa,RG,088,4,4,RG4,Pianura di Vittoria,si
+Siracusa,SR,089,5,1,SR1,Colline orientali degli Iblei,si
+Siracusa,SR,089,5,2,SR2,Colline litoranee di Carlentini,si
+Siracusa,SR,089,5,3,SR3,Colline litoranee di Noto,si
+Siracusa,SR,089,5,4,SR4,Piana di Lentini,si
+Siracusa,SR,089,5,5,SR5,Piana di Siracusa,si
+Sassari,SS,090,13,1,SS1,Montagna del Goceano e di Alà,si
+Sassari,SS,090,13,2,SS2,Colline dell'Anglona,si
+Sassari,SS,090,13,3,SS3,Colline dell'alto Coghinas,si
+Sassari,SS,090,13,4,SS4,Colline del Logudoro occidentale,si
+Sassari,SS,090,13,5,SS5,Colline del Logudoro orientale,si
+Sassari,SS,090,13,6,SS6,Colline del Mellogu,si
+Sassari,SS,090,13,7,SS7,Colline dell'alto Tirso,si
+Sassari,SS,090,13,8,SS8,Arcipelago della Maddalena,si
+Sassari,SS,090,13,9,SS9,Colline litoranee della Gallura occidentale,si
+Sassari,SS,090,13,10,SS10,Colline litoranee della Gallura orientale,si
+Sassari,SS,090,13,11,SS11,Colline litoranee di Castelsardo,si
+Sassari,SS,090,13,12,SS12,Colline litoranee dell'alto Temo,si
+Sassari,SS,090,13,13,SS13,Pianura di Sassari,si
+Nuoro,NU,091,14,1,NU1,Montagna di Bitti,si
+Nuoro,NU,091,14,2,NU2,Gennargentu occidentale,si
+Nuoro,NU,091,14,3,NU3,Gennargentu orientale,si
+Nuoro,NU,091,14,4,NU4,Montagna della Barbagia Seulo,si
+Nuoro,NU,091,14,5,NU5,Colline di Campeda e del Marghine,si
+Nuoro,NU,091,14,6,NU6,Colline di Nuoro,si
+Nuoro,NU,091,14,7,NU7,Colline del Mandrolisai e Barbagie occidentali,si
+Nuoro,NU,091,14,8,NU8,Colline del Sarcidano,si
+Nuoro,NU,091,14,9,NU9,Colline del Flumendosa e Flumineddu,si
+Nuoro,NU,091,14,10,NU10,Colline litoranee di Bosa,si
+Nuoro,NU,091,14,11,NU11,Colline litoranee di Posada,si
+Nuoro,NU,091,14,12,NU12,Colline litoranee di Orosei,si
+Nuoro,NU,091,14,13,NU13,Colline litoranee di Dorgali,si
+Nuoro,NU,091,14,14,NU14,Colline litoranee dell'Ogliastra e del Salto di Quirra,si
+Cagliari,CA,092,17,1,CA1,Colline del Lago Omodeo e del Monte Ferro,si
+Cagliari,CA,092,17,2,CA2,Colline di Fordongianus,si
+Cagliari,CA,092,17,3,CA3,Colline dell'Arborea,si
+Cagliari,CA,092,17,4,CA4,Colline del Trexenta,si
+Cagliari,CA,092,17,5,CA5,Colline dell'Iglesiente settentrionale,si
+Cagliari,CA,092,17,6,CA6,Colline del Sarrabus,si
+Cagliari,CA,092,17,7,CA7,Colline dell'Iglesiente meridionale,si
+Cagliari,CA,092,17,8,CA8,Colline litoranee di Iglesias,si
+Cagliari,CA,092,17,9,CA9,Colline litoranee di Capo Ferrato,si
+Cagliari,CA,092,17,10,CA10,Colline litoranee del Sulcis,si
+Cagliari,CA,092,17,11,CA11,Colline litoranee di Capo Carbonara,si
+Cagliari,CA,092,17,12,CA12,Colline litoranee di Capo Teulada,si
+Cagliari,CA,092,17,13,CA13,Tirso inferiore,si
+Cagliari,CA,092,17,14,CA14,Campidano di Oristano,si
+Cagliari,CA,092,17,15,CA15,Campidano di San Gavino,si
+Cagliari,CA,092,17,16,CA16,Campidano di Serrenti,si
+Cagliari,CA,092,17,17,CA17,Campidano di Cagliari,si

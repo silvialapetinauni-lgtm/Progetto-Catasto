@@ -226,6 +226,7 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
 ```
 .
 ├── dataset completo.dta     # Merged national dataset (all provinces), built by 04_append_dta.py
+├── regioni_agrarie/         # Names of the 770 Regioni Agrarie per province (md, txt, pdf, csv), from the fascicoli's "Avvertenze"
 ├── config/                  # Global configuration files
 │   ├── books.csv            # Provincial fascicle registry & page indices
 │   ├── classes.csv          # 35 farm size class definitions & variable suffixes
