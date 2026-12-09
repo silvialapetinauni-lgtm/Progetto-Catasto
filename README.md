@@ -101,15 +101,19 @@ Procedura completa in [`docs/procedura.md`](docs/procedura.md).
 │   ├── pdf_incompleti.md     # i 6 PDF incompleti; Frosinone, Novara e Rovigo
 │   └── pilota_torino.md      # report del pilota (Torino, settembre 2026)
 ├── output/                   # dataset finali e report (vedi "I dati")
-├── pdf_province/             # PDF dei fascicoli (<prov>.pdf); pagine_singole/: copie divise delle scansioni a doppia pagina
+├── pdf_province/             # fonti.csv: link ISTAT e impronte dei PDF (i PDF si scaricano con scripts/scarica_pdf.py)
 ├── scripts/                  # pipeline (vedi sotto)
 ├── work/<prov>/              # trascrizioni: blocks.csv, pass1.csv, pass2.csv, resolutions.csv
 └── archivio/                 # file storici non più usati (virtualenv del computer del pilota)
 ```
 
 Le immagini di lavoro (pagine a 400 DPI, ritagli dei blocchi, ingrandimenti) si rigenerano dagli script e non sono
-nella repository. Fa eccezione `work/torino/pages/`: il PDF di Torino non è disponibile e quelle pagine ne sono la
-sorgente.
+nella repository. Fa eccezione `work/torino/pages/`: il pilota di Torino è stato fatto su una copia del PDF non
+conservata e quelle pagine ne sono la sorgente.
+
+Anche i PDF dei fascicoli non sono nella repository: [`pdf_province/fonti.csv`](pdf_province/fonti.csv) ha per ogni
+provincia il link al PDF sul sito ISTAT e la sua impronta SHA-256, e `scripts/scarica_pdf.py` li scarica
+(dettagli in [`pdf_province/README.md`](pdf_province/README.md)).
 
 ## Riprodurre o aggiungere una provincia
 Requisiti: Python 3.10+ e
@@ -121,7 +125,7 @@ pip install pandas numpy pillow openpyxl pymupdf
 Facoltativi: `poppler-utils` (`pdftoppm`, `pdftotext`) e `tesseract-ocr` con la lingua italiana, per le pagine senza
 strato di testo; Stata 17+ solo per `scripts/03_build.do` (lo script Python fa lo stesso).
 
-Per ricostruire i dataset dalle trascrizioni già presenti:
+Per ricostruire i dataset dalle trascrizioni già presenti (non servono i PDF):
 
 ```bash
 python3 scripts/02_validate.py Torino
@@ -135,7 +139,13 @@ python3 scripts/03_build_python.py Torino
 python3 scripts/04_append_dta.py
 ```
 
-Per una provincia nuova (riga in `config/books.csv`, PDF in `pdf_province/`):
+Per rifare la lettura dai PDF (o per una provincia nuova: riga in `config/books.csv` e in
+`pdf_province/fonti.csv`) servono prima i PDF:
+
+```bash
+python3 scripts/scarica_pdf.py
+```
+
 
 | passo | comando | risultato |
 |---|---|---|
@@ -148,9 +158,10 @@ Per una provincia nuova (riga in `config/books.csv`, PDF in `pdf_province/`):
 | 7 | `python3 scripts/03_build_python.py <Prov>` e `04_append_dta.py` | `.dta` e `.xlsx` |
 | 8 | `python3 scripts/audit_targeted.py <Prov>`, poi `02_validate.py <Prov> --score` | audit manuale ed esito |
 
-Script di supporto: `split_spreads.py` (scansioni a doppia pagina), `pagesource.py` (testo o OCR delle pagine),
+Script di supporto: `scarica_pdf.py` (PDF dal sito ISTAT), `split_spreads.py` (scansioni a doppia pagina), `pagesource.py` (testo o OCR delle pagine),
 `passfile.py` (formato di `pass1.csv`/`pass2.csv`), `01_render_crop.py` e `zoom.py` (pilota di Torino).
 
 ## Fonte
 ISTAT, *1° Censimento generale dell'agricoltura, 15 aprile 1961*, Volume II, *Dati provinciali su alcune principali
-caratteristiche strutturali delle aziende*, fascicoli provinciali, Roma 1961–1962.
+caratteristiche strutturali delle aziende*, fascicoli provinciali, Roma 1961–1962. Biblioteca digitale ISTAT:
+<https://ebiblio.istat.it/SebinaOpac/resource/2-dati-provinciali-su-alcune-principali-caratteristiche-strutturali-delle-aziende/IST00007012?tabDoc=tabcontiene>.
