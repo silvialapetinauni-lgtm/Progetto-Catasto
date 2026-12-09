@@ -14,7 +14,7 @@ imputato). Il loro totale, ricavato come Tav. 1 − RA presenti, è in
 | Taranto | 5 | 1–4 | 40–41 |
 | Matera | 1–4 | 5–8 | 44–45 |
 
-In tutto mancano 24 regioni agrarie su 770: `tav10_merged.dta` ha 746 righe.
+In tutto mancano 24 regioni agrarie su 770: `dataset completo.dta` ha 746 righe.
 
 Fino al 2026-12-09 anche Frosinone era incompleto (RA 9-10): il PDF oggi sul sito ISTAT ha le pagine mancanti e le
 due regioni agrarie sono state digitalizzate (sezione su Frosinone più sotto).
@@ -79,7 +79,7 @@ sono il controllo casuale. L'esito è in `output/audit_results/audit_result_aost
 - `config/books.csv`: colonne `missing_ra` = `1;2;3;4` e `note`.
 - `output/validation/validation_aosta.md`: avviso in testa al report.
 - `output/xlsx/tav10_aosta.xlsx`: foglio `AVVISO`.
-- `output/dta/tav10_aosta.dta` e `tav10_merged.dta` contengono solo `AO5`, `AO6` e `AO7`. Le RA 1–4 **non** compaiono:
+- `output/dta/tav10_aosta.dta` e `dataset completo.dta` contengono solo `AO5`, `AO6` e `AO7`. Le RA 1–4 **non** compaiono:
   non ci sono righe vuote né valori imputati.
 
 ### Per completare
@@ -132,7 +132,7 @@ direttamente alla pagina stampata 46 (pagina 45 del PDF, "Segue Tav. 10", RA 9 e
 - `config/books.csv`: colonne `missing_ra` = `5;6;7;8` e `note`.
 - `output/validation/validation_vicenza.md`: avviso in testa al report.
 - `output/xlsx/tav10_vicenza.xlsx`: foglio `AVVISO`.
-- `output/dta/tav10_vicenza.dta` e `tav10_merged.dta` contengono solo `VI1`–`VI4` e `VI9`. Le RA 5–8 **non**
+- `output/dta/tav10_vicenza.dta` e `dataset completo.dta` contengono solo `VI1`–`VI4` e `VI9`. Le RA 5–8 **non**
   compaiono: non ci sono righe vuote né valori imputati.
 
 ### Audit manuale
@@ -184,7 +184,7 @@ p. 34 stampata inizia la Tav. 11.
 - `config/books.csv`: colonne `missing_ra` = `1;2;3;4` e `note`.
 - `output/validation/validation_belluno.md`: avviso in testa al report.
 - `output/xlsx/tav10_belluno.xlsx`: foglio `AVVISO`.
-- `output/dta/tav10_belluno.dta` e `tav10_merged.dta` contengono solo `BL5` e `BL6`. Le RA 1–4 **non** compaiono:
+- `output/dta/tav10_belluno.dta` e `dataset completo.dta` contengono solo `BL5` e `BL6`. Le RA 1–4 **non** compaiono:
   non ci sono righe vuote né valori imputati.
 
 ### Audit manuale
@@ -214,7 +214,7 @@ numero.
   del blocco.
 - Il residuo calcolato prima (Tav. 1 − RA 1-8, 60.346,38 ha) coincide classe per classe con RA 9 + RA 10.
 - `missing_ra` e `note` in `books.csv` sono vuoti, il file del residuo e il foglio `AVVISO` sono stati tolti,
-  `tav10_merged.dta` contiene `FR1`-`FR10`. 0 flag.
+  `dataset completo.dta` contiene `FR1`-`FR10`. 0 flag.
 
 Il resto della sezione descrive la situazione precedente.
 
@@ -270,7 +270,7 @@ Procedura:
 - `config/books.csv`: colonne `missing_ra` = `9;10` e `note`.
 - `output/validation/validation_frosinone.md`: avviso in testa al report.
 - `output/xlsx/tav10_frosinone.xlsx`: foglio `AVVISO`.
-- `output/dta/tav10_frosinone.dta` e `tav10_merged.dta` contengono solo `FR1`-`FR8`.
+- `output/dta/tav10_frosinone.dta` e `dataset completo.dta` contengono solo `FR1`-`FR8`.
 
 ### Per completare
 Fatto il 2026-12-09 con il nuovo PDF ISTAT (vedi l'aggiornamento in testa alla sezione).
@@ -314,7 +314,7 @@ Procedura:
 - `config/books.csv`: colonne `missing_ra` = `1;2;3;4` e `note`.
 - `output/validation/validation_pescara.md`: avviso in testa al report.
 - `output/xlsx/tav10_pescara.xlsx`: foglio `AVVISO`.
-- `output/dta/tav10_pescara.dta` e `tav10_merged.dta` contengono solo `PE5` e `PE6`.
+- `output/dta/tav10_pescara.dta` e `dataset completo.dta` contengono solo `PE5` e `PE6`.
 
 ### Per completare
 Serve una copia del fascicolo con le pagine stampate 40-41. Quando c'è:
@@ -359,7 +359,7 @@ Procedura:
 - `config/books.csv`: colonne `missing_ra` = `1;2;3;4` e `note`.
 - `output/validation/validation_taranto.md`: avviso in testa al report.
 - `output/xlsx/tav10_taranto.xlsx`: foglio `AVVISO`.
-- `output/dta/tav10_taranto.dta` e `tav10_merged.dta` contengono solo `TA5`.
+- `output/dta/tav10_taranto.dta` e `dataset completo.dta` contengono solo `TA5`.
 
 ### Per completare
 Serve una copia del fascicolo con le pagine stampate 40-41. Quando c'è:
@@ -407,7 +407,7 @@ Procedura:
 - `config/books.csv`: colonne `missing_ra` = `5;6;7;8` e `note`.
 - `output/validation/validation_matera.md`: avviso in testa al report.
 - `output/xlsx/tav10_matera.xlsx`: foglio `AVVISO`.
-- `output/dta/tav10_matera.dta` e `tav10_merged.dta` contengono solo `MT1`-`MT4`.
+- `output/dta/tav10_matera.dta` e `dataset completo.dta` contengono solo `MT1`-`MT4`.
 
 ### Per completare
 Serve una copia del fascicolo con le pagine stampate 44-45. Quando c'è:
