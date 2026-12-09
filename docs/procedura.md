@@ -74,7 +74,7 @@ provincia senza cambiare alcun valore (le validazioni rigenerate sono identiche 
 
 ### Scansioni a doppia pagina (Trapani, Messina, Caltanissetta, Enna, Ragusa, Siracusa)
 Ogni pagina del PDF contiene due pagine stampate affiancate. `split_spreads.py` divide ogni pagina in due (pagina p →
-pagine 2p−1 e 2p) mantenendo lo strato di testo; le copie divise sono in `pdf_province/pagine_singole/` e
+pagine 2p−1 e 2p) mantenendo lo strato di testo; le copie divise (rigenerate da `scripts/scarica_pdf.py`) sono in `pdf_province/pagine_singole/` e
 `books.csv` punta a quelle (i numeri di pagina si riferiscono alla copia divisa):
 
     python3 scripts/split_spreads.py pdf_province/trapani.pdf pdf_province/pagine_singole/trapani_pagine.pdf

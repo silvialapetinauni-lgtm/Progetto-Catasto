@@ -52,13 +52,20 @@ pip install pandas numpy pillow openpyxl pymupdf
 - `config/classes.csv`: Standard definition of all 35 farm size classes (1 to 34 size classes + class 35 TOTALE), lower/upper hectare bounds, variable suffixes, and Excel headers.
   Column `errata_page`: PDF page of the errata-corrige slip, where the fascicle has one (46 do).
 - `config/errata.csv`: ISTAT errata-corrige corrections that touch Tav. 10 or Tav. 1 (all other corrections concern tables outside the project). See `docs/procedura.md`, section "Errata-corrige".
-- Source PDFs: Located in `pdf_province/<prov>.pdf`; split copies of double-page scans in `pdf_province/pagine_singole/<prov>_pagine.pdf` (do not keep copies in the repository root).
+- Source PDFs: not in the repository. `pdf_province/fonti.csv` gives for each province the ISTAT link, the local file `pdf_province/<prov>.pdf`, its SHA-256 and, for double-page scans, the split copy `pdf_province/pagine_singole/<prov>_pagine.pdf` read by the scripts. Download them with `python3 scripts/scarica_pdf.py [<Prov> ...]` (checks the SHA-256, rebuilds the split copies). They are ignored by git: never commit PDFs. A new province needs a row in `fonti.csv` too.
 
 ---
 
 ## 3. Step-by-Step Execution Workflow
 
 To process a new or existing province end-to-end, execute the following commands in sequence:
+
+### Step 0: Download the PDFs
+The PDFs are not in the repository. Download them (all, or only the provinces needed) before any step that reads them:
+```bash
+python3 scripts/scarica_pdf.py [<Provincia> ...]
+```
+Steps 4, 7 and 8 work from the transcriptions alone and do not need the PDFs.
 
 ### Step 1: Configure Book Metadata (`config/books.csv`)
 Ensure `config/books.csv` contains an entry for the province:
@@ -68,6 +75,7 @@ Vercelli,VC,002,2,pdf_province/vercelli.pdf,31,35,10,10,2,,,
 Bergamo,BG,016,16,pdf_province/bergamo.pdf,43,47,12,10,,tesseract:44;46;47,,
 Enna,EN,086,86,pdf_province/pagine_singole/enna_pagine.pdf,43,44,14,4,2,tesseract:43@6;44;14@6,,"PDF a doppia pagina: ..."
 ```
+Add the province to `pdf_province/fonti.csv` too (ISTAT link, local file, SHA-256 of the downloaded file).
 For a PDF scanned as two-page spreads (two printed pages on one landscape PDF page), first split it with
 `python3 scripts/split_spreads.py pdf_province/<prov>.pdf pdf_province/pagine_singole/<prov>_pagine.pdf [--rotate <pages>]` and point
 `pdf` at the split copy.
@@ -237,13 +245,14 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
 │   ├── flags/               # flags_<prov>.csv: validation flag logs
 │   ├── audit/               # audit_<prov>.xlsx: human audit workbooks
 │   └── audit_results/       # audit_result_<prov>.md: audit scoring reports
-├── pdf_province/            # Source PDF fascicles for provinces (<prov>.pdf)
-│   └── pagine_singole/      # Split copies of double-page scans (<prov>_pagine.pdf)
+├── pdf_province/            # fonti.csv (ISTAT links + SHA-256) and README; PDFs downloaded by scarica_pdf.py, ignored by git
+│   └── pagine_singole/      # Split copies of double-page scans (<prov>_pagine.pdf), rebuilt by scarica_pdf.py
 ├── scripts/                 # Core Python and Stata pipeline scripts
 │   ├── 01_render_crop.py    # PDF rendering & cropping (Torino pilot; helper module for the others)
 │   ├── 01b_locate_senza_totale.py # Block location between "Senza terreno agrario" and "TOTALE"
 │   ├── 01c_pass1_ocr.py     # Pass 1 from the PDF text layer / Tesseract
 │   ├── pagesource.py        # Page words and images (text layer or Tesseract, per books.csv "ocr")
+│   ├── scarica_pdf.py       # Download the PDFs listed in pdf_province/fonti.csv and check their SHA-256
 │   ├── split_spreads.py     # Split double-page scans into single pages (--rotate for turned spreads)
 │   ├── passfile.py          # Read/write work/<prov>/pass1.csv and pass2.csv
 │   ├── fill_pass2.py        # Write one Pass 2 block from a visual reading

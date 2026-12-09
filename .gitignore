@@ -6,3 +6,7 @@ work/*/zoom/
 work/*/ocr/
 # Torino has no PDF in the repository: its 400 DPI page renders are the source and stay tracked
 !work/torino/pages/
+# Source PDFs: downloaded from the ISTAT digital library by scripts/scarica_pdf.py (links in pdf_province/fonti.csv)
+pdf_province/*.pdf
+pdf_province/pagine_singole/
+*.part

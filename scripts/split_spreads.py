@@ -3,7 +3,8 @@ pages, keeping the text layer. PDF page p becomes pages 2p-1 (left half) and 2p 
 
 Trapani: pdf_province/trapani.pdf has 23 landscape pages; the split copy pdf_province/pagine_singole/trapani_pagine.pdf has 46.
 Messina: pdf_province/messina.pdf has 26 landscape pages; the split copy pdf_province/pagine_singole/messina_pagine.pdf has 52.
-Caltanissetta, Enna, Ragusa, Siracusa: 23 landscape pages each, split copies work/<prov>/<prov>_pagine.pdf with 46.
+Caltanissetta, Enna, Ragusa, Siracusa: 23 landscape pages each, split copies pdf_province/pagine_singole/<prov>_pagine.pdf
+with 46. scripts/scarica_pdf.py rebuilds all six from pdf_province/fonti.csv (columns copia_divisa, ruota).
 
 --rotate p1,p2,...: those PDF pages are spreads scanned turned by 90 degrees (a portrait PDF page whose two
 printed pages read bottom-to-top); they are turned clockwise into a landscape spread before the split.
