@@ -24,7 +24,10 @@ scaricano dalla biblioteca digitale ISTAT
 e sono completi: sono stati digitalizzati con la procedura standard (note in [`province.md`](province.md)).
 
 Gli altri 7 PDF incompleti sono stati confrontati con quelli oggi sul sito ISTAT: 6 sono identici byte per byte
-(quindi ancora incompleti), quello di Frosinone è una versione diversa con 2 pagine in più, non ancora esaminata.
+(quindi ancora incompleti). Quello di Frosinone (`IST0006456CensAgr1961_60FR.pdf`, 49 pagine) è una versione nuova:
+le pagine 1-44 sono le stesse scansioni del nostro PDF, e in più ci sono le due pagine che mancavano, le pagine
+stampate 44 (pagina 45 del PDF: Tav. 10, regioni agrarie 9 e 10) e 45 (pagina 46: inizio della Tav. 11). Le RA 9-10 di
+Frosinone si possono quindi ancora digitalizzare (non ancora fatto).
 
 ## Valle d'Aosta (Aosta, fascicolo 7): PDF INCOMPLETO
 
