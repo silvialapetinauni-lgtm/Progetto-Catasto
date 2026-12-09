@@ -178,6 +178,3 @@ I dati e i contenuti pubblicati dall'ISTAT sono generalmente distribuiti con lic
 [Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.it),
 salvo diversa indicazione. Per maggiori informazioni sulle condizioni di riutilizzo, si rimanda alle
 [Note legali dell'ISTAT](https://www.istat.it/note-legali/).
-
-Chi riutilizza questi dati è invitato a citare sia la fonte originale sia questa elaborazione, ad esempio:
-*Elaborazione su dati ISTAT, 1° Censimento generale dell'agricoltura 1961, Vol. II, fascicoli provinciali, Tav. 10.*
