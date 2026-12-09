@@ -165,3 +165,19 @@ Script di supporto: `scarica_pdf.py` (PDF dal sito ISTAT), `split_spreads.py` (s
 ISTAT, *1° Censimento generale dell'agricoltura, 15 aprile 1961*, Volume II, *Dati provinciali su alcune principali
 caratteristiche strutturali delle aziende*, fascicoli provinciali, Roma 1961–1962. Biblioteca digitale ISTAT:
 <https://ebiblio.istat.it/SebinaOpac/resource/2-dati-provinciali-su-alcune-principali-caratteristiche-strutturali-delle-aziende/IST00007012?tabDoc=tabcontiene>.
+
+## Nota sui dati e sulla loro provenienza
+I dataset contenuti in questa repository sono stati trascritti, digitalizzati, riorganizzati e sottoposti a verifica
+manuale dall'autrice, a partire dalle tavole statistiche originali pubblicate dall'ISTAT (vedi [Fonte](#fonte)). Si
+tratta pertanto di versioni derivate ed elaborate delle fonti statistiche originali, e non di dataset ufficiali
+rilasciati dall'ISTAT, che non ha verificato né approvato questo lavoro. Le modifiche rispetto alla fonte (selezione
+della Tav. 10 e della Tav. 1, colonna TOTALE, trattino registrato come 0, riorganizzazione in una riga per regione
+agraria) sono descritte in questo README e in [`docs/procedura.md`](docs/procedura.md).
+
+I dati e i contenuti pubblicati dall'ISTAT sono generalmente distribuiti con licenza
+[Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.it),
+salvo diversa indicazione. Per maggiori informazioni sulle condizioni di riutilizzo, si rimanda alle
+[Note legali dell'ISTAT](https://www.istat.it/note-legali/).
+
+Chi riutilizza questi dati è invitato a citare sia la fonte originale sia questa elaborazione, ad esempio:
+*Elaborazione su dati ISTAT, 1° Censimento generale dell'agricoltura 1961, Vol. II, fascicoli provinciali, Tav. 10.*
