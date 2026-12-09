@@ -21,7 +21,7 @@ dovute al refuso nel TOTALE stampato della Tav. 1 di Frosinone).
 ## I dati
 | file | contenuto |
 |---|---|
-| `output/dta/tav10_merged.dta` | **dataset nazionale**: 746 righe (una per regione agraria), 76 variabili, Stata 118 |
+| `dataset completo.dta` (nella cartella principale) | **dataset nazionale**: 746 righe (una per regione agraria), 76 variabili, Stata 118 |
 | `output/dta/tav10_<prov>.dta` | lo stesso, una provincia per file |
 | `output/xlsx/tav10_<prov>.xlsx` | lo stesso in Excel; foglio `AVVISO` per le province con PDF incompleto |
 | `output/long/tav10_<prov>_long.csv` | formato long, cella per cella: valore stampato, lettura OCR, lettura visiva, esito |
@@ -41,12 +41,12 @@ Nella stampa il trattino (—) indica zero ed è registrato come 0. I valori son
 forme di conduzione).
 
 ```stata
-use "output/dta/tav10_merged.dta", clear
+use "dataset completo.dta", clear
 ```
 
 ```python
 import pandas as pd
-df = pd.read_stata("output/dta/tav10_merged.dta")
+df = pd.read_stata("dataset completo.dta")
 ```
 
 ## Copertura e limiti

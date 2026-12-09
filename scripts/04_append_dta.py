@@ -1,4 +1,5 @@
-"""Append all provincial .dta datasets in output/dta/ into a single dataset tav10_merged.dta.
+"""Append all provincial .dta datasets in output/dta/ into a single dataset, saved in the
+repository root as "dataset completo.dta".
 
 Usage:
   python3 scripts/04_append_dta.py
@@ -13,7 +14,7 @@ def merge_dta():
     if not dta_dir.exists():
         raise FileNotFoundError(f"{dta_dir} does not exist.")
 
-    dta_files = sorted([f for f in dta_dir.glob("*.dta") if f.name != "tav10_merged.dta"])
+    dta_files = sorted([f for f in dta_dir.glob("*.dta") if f.name.startswith("tav10_")])
     if not dta_files:
         raise FileNotFoundError(f"No provincial .dta files found in {dta_dir}")
 
@@ -29,7 +30,7 @@ def merge_dta():
     if "cod_prov" in merged.columns:
         merged["cod_prov"] = merged["cod_prov"].astype(str).str.zfill(3)
 
-    out_path = dta_dir / "tav10_merged.dta"
+    out_path = ROOT / "dataset completo.dta"
     merged.to_stata(out_path, write_index=False, version=118)
 
     print(f"\nSuccessfully created merged dataset:\n  - {out_path}")

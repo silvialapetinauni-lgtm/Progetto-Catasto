@@ -20,7 +20,7 @@ For each processed province (identified by its name and 3-digit ISTAT code):
 3. **Final Provincial Excel Workbooks:** `output/xlsx/tav10_<prov>.xlsx` containing formatted tables with variable labels.
 4. **Validation Reports & Flags:** `output/validation/validation_<prov>.md` and `output/flags/flags_<prov>.csv` logging all arithmetic, plausibility, and pass-disagreement checks.
 5. **Human Audit Sheets:** `output/audit/audit_<prov>.xlsx` (targeted sample of 20–40 cells from `scripts/audit_targeted.py`) and `output/audit_results/audit_result_<prov>.md` (results by selection reason, from `02_validate.py --score`).
-6. **Merged Dataset:** `output/dta/tav10_merged.dta` combining all provincial Stata datasets into a single national file.
+6. **Merged Dataset:** `dataset completo.dta` (repository root) combining all provincial Stata datasets into a single national file.
 
 ---
 
@@ -168,7 +168,7 @@ Combine all provincial `.dta` files into the aggregate national file:
 python3 scripts/04_append_dta.py
 ```
 *Output generated:*
-- `output/dta/tav10_merged.dta`
+- `dataset completo.dta`
 
 ---
 
@@ -225,6 +225,7 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
 ### 5.1 Repository Directory Tree
 ```
 .
+├── dataset completo.dta     # Merged national dataset (all provinces), built by 04_append_dta.py
 ├── config/                  # Global configuration files
 │   ├── books.csv            # Provincial fascicle registry & page indices
 │   ├── classes.csv          # 35 farm size class definitions & variable suffixes
@@ -236,9 +237,7 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
 │   ├── pdf_incompleti.md    # The 6 incomplete PDFs; Frosinone, Novara and Rovigo (completed last)
 │   └── pilota_torino.md     # Torino pilot report (September 2026)
 ├── output/                  # Final validated datasets and reports, one subfolder per file type
-│   ├── dta/                 # Provincial and merged Stata .dta files
-│   │   ├── tav10_<prov>.dta
-│   │   └── tav10_merged.dta # Aggregated national dataset
+│   ├── dta/                 # Provincial Stata .dta files (tav10_<prov>.dta)
 │   ├── xlsx/                # tav10_<prov>.xlsx: Excel formatted final outputs
 │   ├── long/                # tav10_<prov>_long.csv, tav1_<prov>_long.csv: validated long datasets
 │   ├── validation/          # validation_<prov>.md: validation report summaries
