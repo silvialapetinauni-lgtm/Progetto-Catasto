@@ -100,7 +100,9 @@ blocco). Le celle sono state confrontate a mano con il PDF, nella colonna TOTALE
 | Sassari | 26 | 20 | 0 | 0 | 6 | 0 |
 | Nuoro | 28 | 0 | 11 | 10 | 7 | 0 |
 | Cagliari | 34 | 0 | 26 | 0 | 8 | 0 |
-| **totale** | **1.992** | 467 | 744 | 292 | 489 | **0** |
+| Novara | 26 | 0 | 10 | 10 | 6 | 0 |
+| Rovigo | 20 | 0 | 4 | 11 | 5 | 0 |
+| **totale** | **2.038** | 467 | 758 | 313 | 500 | **0** |
 
 Savona, Genova, La Spezia e Varese sono state controllate il 2026-10-04. Como e Sondrio il 2026-10-07. Milano, Bergamo, Brescia,
 Pavia, Cremona, Mantova, Bolzano e Trento il 2026-11-13: tutte le 180 celle corrette, senza annotazioni. Verona,
@@ -149,8 +151,8 @@ Catanzaro, Reggio di Calabria, Trapani, Palermo, Messina, Agrigento, Caltanisset
 Nuoro e Cagliari: tutte le 148 celle corrette, senza annotazioni. Con queste l'audit manuale copre tutte le 90 province
 fatte fino ad allora.
 
-Novara e Rovigo, aggiunte il 2026-12-09, hanno i fogli pronti (`output/audit/audit_novara.xlsx`, 26 celle;
-`output/audit/audit_rovigo.xlsx`, 20 celle) ma l'audit manuale non è ancora stato fatto.
+Novara e Rovigo, aggiunte il 2026-12-09, sono state controllate lo stesso giorno: tutte le 46 celle corrette, senza
+annotazioni. Con queste l'audit manuale copre tutte le 92 province.
 
 I fogli compilati sono in `output/audit/audit_<prov>.xlsx` e gli esiti in `output/audit_results/audit_result_<prov>.md`.
 
@@ -159,7 +161,7 @@ controllo umano. È stato sostituito.
 
 ## Residuo
 Una cella sbagliata sopravvive ai controlli solo se altri errori la compensano esattamente sia nella somma del
-blocco sia nella somma della Tav. 1. L'audit manuale ha trovato 0 errori su 1.992 celle, 1.503 delle quali scelte
+blocco sia nella somma della Tav. 1. L'audit manuale ha trovato 0 errori su 2.038 celle, 1.538 delle quali scelte
 proprio tra quelle in cui l'OCR aveva sbagliato o non leggeva, o ricostruite dalla somma di riga.
 
 Il campione è mirato, quindi non dà un intervallo statistico per l'intera tabella. Indica però che anche le

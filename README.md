@@ -9,18 +9,19 @@ digitalizzata come controllo.
 | | |
 |---|---|
 | province digitalizzate | **92** su 92 |
-| regioni agrarie nel dataset | **744** su 770 (26 mancano perché il PDF non ha quelle pagine) |
+| regioni agrarie nel dataset | **746** su 770 (24 mancano perché il PDF non ha quelle pagine) |
 | celle lette due volte (Tav. 10 + Tav. 1) | 35 classi × aziende/superficie per ogni blocco |
 | flag di validazione aperti | **0** in tutte le province |
-| audit manuale sul PDF | 1.992 celle in 90 province, **0 errori** (Novara e Rovigo: fogli pronti, audit da fare) |
-| totale nel dataset | 4.170.485 aziende, 25.678.755,21 ha (Tav. 1 delle 92 province: 4.291.004 aziende, 26.571.897,73 ha) |
+| audit manuale sul PDF | 2.038 celle in 92 province, **0 errori** |
+| totale nel dataset | 4.185.368 aziende, 25.739.101,59 ha (Tav. 1 delle 92 province: 4.291.004 aziende, 26.571.897,73 ha) |
 
-La differenza tra dataset e Tav. 1 corrisponde alle 26 regioni agrarie dei PDF incompleti.
+La differenza tra dataset e Tav. 1 corrisponde alle 24 regioni agrarie dei PDF incompleti (per le aziende, meno 3.000
+dovute al refuso nel TOTALE stampato della Tav. 1 di Frosinone).
 
 ## I dati
 | file | contenuto |
 |---|---|
-| `output/dta/tav10_merged.dta` | **dataset nazionale**: 744 righe (una per regione agraria), 76 variabili, Stata 118 |
+| `output/dta/tav10_merged.dta` | **dataset nazionale**: 746 righe (una per regione agraria), 76 variabili, Stata 118 |
 | `output/dta/tav10_<prov>.dta` | lo stesso, una provincia per file |
 | `output/xlsx/tav10_<prov>.xlsx` | lo stesso in Excel; foglio `AVVISO` per le province con PDF incompleto |
 | `output/long/tav10_<prov>_long.csv` | formato long, cella per cella: valore stampato, lettura OCR, lettura visiva, esito |
@@ -50,8 +51,8 @@ df = pd.read_stata("output/dta/tav10_merged.dta")
 
 ## Copertura e limiti
 - **Novara (fascicolo 3) e Rovigo (fascicolo 29)** sono state aggiunte per ultime (dicembre 2026), dai PDF scaricati
-  dalla biblioteca digitale ISTAT; l'audit manuale di queste due è ancora da fare.
-- **7 PDF incompleti**: mancano pagine della Tav. 10. Le regioni agrarie presenti sono complete e controllate;
+  dalla biblioteca digitale ISTAT.
+- **6 PDF incompleti**: mancano pagine della Tav. 10. Le regioni agrarie presenti sono complete e controllate;
   quelle mancanti non compaiono (nessuna riga vuota, nessun valore imputato).
 
   | provincia | RA presenti | RA mancanti |
@@ -59,7 +60,6 @@ df = pd.read_stata("output/dta/tav10_merged.dta")
   | Aosta | 5–7 | 1–4 |
   | Vicenza | 1–4, 9 | 5–8 |
   | Belluno | 5–6 | 1–4 |
-  | Frosinone | 1–8 | 9–10 |
   | Pescara | 5–6 | 1–4 |
   | Taranto | 5 | 1–4 |
   | Matera | 1–4 | 5–8 |
@@ -81,7 +81,7 @@ del PDF o con OCR (Pass 1), una volta a vista (Pass 2). Ogni cella è poi contro
 
 Una cella in cui le due letture differiscono è accettata solo se chiude entrambe le somme; altrimenti è riletta su un
 ingrandimento della scansione. Infine un audit manuale mirato (20–40 celle per provincia, scelte soprattutto dove
-l'OCR aveva sbagliato) ha confrontato i valori con il PDF: 0 errori su 1.992 celle.
+l'OCR aveva sbagliato) ha confrontato i valori con il PDF: 0 errori su 2.038 celle.
 
 Procedura completa in [`docs/procedura.md`](docs/procedura.md).
 
@@ -98,7 +98,7 @@ Procedura completa in [`docs/procedura.md`](docs/procedura.md).
 │   ├── procedura.md          # metodo, controlli, file di lavoro, casi particolari, errata-corrige
 │   ├── province.md           # tabella dei risultati e note per provincia
 │   ├── audit_manuale.md      # audit manuale: metodo ed esiti
-│   ├── pdf_incompleti.md     # i 7 PDF incompleti; Novara e Rovigo
+│   ├── pdf_incompleti.md     # i 6 PDF incompleti; Frosinone, Novara e Rovigo
 │   └── pilota_torino.md      # report del pilota (Torino, settembre 2026)
 ├── output/                   # dataset finali e report (vedi "I dati")
 ├── pdf_province/             # PDF dei fascicoli (<prov>.pdf); pagine_singole/: copie divise delle scansioni a doppia pagina

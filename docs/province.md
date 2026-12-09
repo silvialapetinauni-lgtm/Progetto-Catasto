@@ -67,7 +67,7 @@ ultime: prima i loro PDF non si riuscivano a scaricare.
 | Rieti | 6 | 490 | 108 | 0 | 30.215 | 251.339,68 | (nuova) |
 | Roma | 16 | 1.190 | 212 | 0 | 77.877 | 459.133,57 | (nuova) |
 | Latina | 7 | 560 | 150 | 0 | 34.614 | 199.478,68 | (nuova) |
-| Frosinone (solo RA 1–8: PDF incompleto) | 8 | 630 | 157 | 0 (+1 incoerenza della stampa documentata) | 54.913 | 227.822,83 | (nuova) |
+| Frosinone (RA 9–10 aggiunte il 2026-12-09) | 10 | 770 | 227 | 0 (+1 incoerenza della stampa documentata) | 69.796 | 288.169,21 | (nuova) |
 | Caserta | 8 | 630 | 137 | 0 | 62.974 | 234.167,35 | (nuova) |
 | Benevento | 5 | 420 | 76 | 0 | 48.126 | 187.356,39 | (nuova) |
 | Napoli | 7 | 560 | 123 | 0 | 68.621 | 92.708,35 | (nuova) |
@@ -458,8 +458,8 @@ pp. 43-46, Tav. 1 a p. 12.
   RA 2-5 C, RA 6-7 P).
 
 Frosinone, Caserta e Benevento (2026-11-11):
-- Frosinone: Tav. 10 alle pp. 41-44 del PDF, Tav. 1 a p. 12. Il PDF non contiene le pagine stampate 44-45 (RA 9-10):
-  vedi [`pdf_incompleti.md`](pdf_incompleti.md). Nella Tav. 1 il TOTALE aziende è stampato `66.796`, ma le classi, le
+- Frosinone: Tav. 10 alle pp. 41-44 del PDF, Tav. 1 a p. 12. Il PDF non conteneva le pagine stampate 44-45 (RA 9-10);
+  aggiunte il 2026-12-09 dal nuovo PDF ISTAT (p. 45), vedi [`pdf_incompleti.md`](pdf_incompleti.md). Nella Tav. 1 il TOTALE aziende è stampato `66.796`, ma le classi, le
   colonne di conduzione e la Tav. 2 danno 69.796: errore di stampa, in `work/frosinone/source_discrepancies.csv`.
 - Caserta: 8 regioni agrarie alle pp. 43-46, Tav. 1 a p. 12.
   - RA 3 (p. 44): le etichette delle classi sono stampate sbagliate (`0,01 - 0,20`, `17,51 - 12,50`, `25,01 - 25,00`,
@@ -654,7 +654,7 @@ Sassari, Nuoro e Cagliari (2026-11-14):
 - Zone altimetriche come nei titoli dei blocchi: Sassari RA 1 M, RA 2-12 C, RA 13 P; Nuoro RA 1-4 M, RA 5-14 C;
   Cagliari RA 1-12 C, RA 13-17 P.
 
-Novara e Rovigo (2026-12-09):
+Novara e Rovigo, Frosinone RA 9-10 (2026-12-09):
 - Prima non si riuscivano a scaricare. I PDF sono quelli oggi nella biblioteca digitale ISTAT
   (`IST0006395CensAgr1961_03NO.pdf`, `IST0006421CensAgr1961_29RO.pdf`), completi. Nessuno dei due ha un foglio di
   errata-corrige.
@@ -669,3 +669,8 @@ Novara e Rovigo (2026-12-09):
   perde molte righe, quindi OCR Tesseract per tutto il fascicolo (`ocr` = `tesseract`).
 - Tutte le celle discordanti (129 Novara, 56 Rovigo) sono decise da entrambe le somme (blocco e Tav. 1); 0 flag.
 - Zone altimetriche come nei titoli dei blocchi: Novara RA 1-10 M, RA 11 C, RA 12-13 P; Rovigo RA 1-3 P.
+- Frosinone RA 9-10: nuovo PDF ISTAT (49 pagine, pp. 1-44 identiche al precedente), Tav. 10 ora alle pp. 41-45. RA 9 e
+  RA 10 (entrambe C) a p. 45. 71 celle discordanti decise da entrambe le somme; il TOTALE aziende della RA 10 (OCR `—`)
+  è letto a vista e chiude la somma del blocco. Le 10 RA sommano alla Tav. 1 in tutte le righe tranne il TOTALE
+  aziende, dove la stampa ha il refuso già noto (66.796 per 69.796), registrato anche per il controllo Σ RA in
+  `work/frosinone/source_discrepancies.csv`. Dettagli in [`pdf_incompleti.md`](pdf_incompleti.md).

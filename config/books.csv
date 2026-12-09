@@ -58,7 +58,7 @@ Viterbo,VT,056,56,pdf_province/viterbo.pdf,43,45,14,6,1,,,
 Rieti,RI,057,57,pdf_province/rieti.pdf,41,43,12,6,,tesseract:43,,
 Roma,RM,058,58,pdf_province/roma.pdf,44,51,13,16,1,tesseract:47,,
 Latina,LT,059,59,pdf_province/latina.pdf,43,46,12,7,1,,,
-Frosinone,FR,060,60,pdf_province/frosinone.pdf,41,44,12,10,,tesseract:42,9;10,"PDF INCOMPLETO: mancano le pagine stampate 44-45 (Tav. 10, regioni agrarie 9-10)"
+Frosinone,FR,060,60,pdf_province/frosinone.pdf,41,45,12,10,,tesseract:42,,
 Caserta,CE,061,61,pdf_province/caserta.pdf,43,46,12,8,1,,,
 Benevento,BN,062,62,pdf_province/benevento.pdf,57,59,12,5,,tesseract:57,,
 Napoli,NA,063,63,pdf_province/napoli.pdf,41,44,12,7,,,,

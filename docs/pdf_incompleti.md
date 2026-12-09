@@ -1,6 +1,6 @@
 # PDF incompleti e province mancanti
 
-In 7 fascicoli il PDF non contiene tutte le pagine della Tav. 10. Le regioni agrarie presenti sono digitalizzate e
+In 6 fascicoli il PDF non contiene tutte le pagine della Tav. 10. Le regioni agrarie presenti sono digitalizzate e
 controllate come le altre; quelle mancanti **non** compaiono nei dataset (nessuna riga vuota, nessun valore
 imputato). Il loro totale, ricavato come Tav. 1 − RA presenti, è in
 `output/long/tav10_<prov>_residuo_ra_mancanti.csv`, ma è un dato derivato e non sostituisce i dati per singola RA.
@@ -10,12 +10,14 @@ imputato). Il loro totale, ricavato come Tav. 1 − RA presenti, è in
 | Aosta | 5–7 | 1–4 | 32–33 |
 | Vicenza | 1–4, 9 | 5–8 | 44–45 |
 | Belluno | 5–6 | 1–4 | 32–33 |
-| Frosinone | 1–8 | 9–10 | 44–45 |
 | Pescara | 5–6 | 1–4 | 40–41 |
 | Taranto | 5 | 1–4 | 40–41 |
 | Matera | 1–4 | 5–8 | 44–45 |
 
-In tutto mancano 26 regioni agrarie su 770: `tav10_merged.dta` ha 744 righe.
+In tutto mancano 24 regioni agrarie su 770: `tav10_merged.dta` ha 746 righe.
+
+Fino al 2026-12-09 anche Frosinone era incompleto (RA 9-10): il PDF oggi sul sito ISTAT ha le pagine mancanti e le
+due regioni agrarie sono state digitalizzate (sezione su Frosinone più sotto).
 
 ## Novara e Rovigo (risolto)
 I fascicoli 3 (Novara) e 29 (Rovigo) erano rimasti fuori perché non si riuscivano a scaricare. A dicembre 2026 si
@@ -23,11 +25,8 @@ scaricano dalla biblioteca digitale ISTAT
 ([cartella del Vol. II](https://ebiblio.istat.it/digibib/Censimenti%20agricoltura/censagr1961/IST0006383CensAgr1961Vol2/))
 e sono completi: sono stati digitalizzati con la procedura standard (note in [`province.md`](province.md)).
 
-Gli altri 7 PDF incompleti sono stati confrontati con quelli oggi sul sito ISTAT: 6 sono identici byte per byte
-(quindi ancora incompleti). Quello di Frosinone (`IST0006456CensAgr1961_60FR.pdf`, 49 pagine) è una versione nuova:
-le pagine 1-44 sono le stesse scansioni del nostro PDF, e in più ci sono le due pagine che mancavano, le pagine
-stampate 44 (pagina 45 del PDF: Tav. 10, regioni agrarie 9 e 10) e 45 (pagina 46: inizio della Tav. 11). Le RA 9-10 di
-Frosinone si possono quindi ancora digitalizzare (non ancora fatto).
+Gli allora 7 PDF incompleti sono stati confrontati con quelli oggi sul sito ISTAT: 6 sono identici byte per byte
+(quindi ancora incompleti); quello di Frosinone è una versione nuova con le pagine mancanti (vedi sotto).
 
 ## Valle d'Aosta (Aosta, fascicolo 7): PDF INCOMPLETO
 
@@ -199,9 +198,27 @@ Serve una copia del fascicolo con le pagine stampate 32–33. Quando c'è:
 2. svuotare `missing_ra` in `books.csv` e aggiornare `tav10_first_page`/`tav10_last_page`;
 3. rieseguire la procedura dalle pagine nuove.
 
-## Frosinone (fascicolo 60): PDF INCOMPLETO
+## Frosinone (fascicolo 60): completato il 2026-12-09
 
-**File:** `pdf_province/frosinone.pdf` (47 pagine)
+**Aggiornamento 2026-12-09.** Il PDF oggi sul sito ISTAT (`IST0006456CensAgr1961_60FR.pdf`, 49 pagine) ha le pagine
+1-44 identiche al PDF usato prima (stesse immagini), più le due pagine che mancavano: pagina 45 del PDF = pagina
+stampata 44 (Tav. 10, RA 9 e RA 10) e pagina 46 = pagina stampata 45 (inizio della Tav. 11). Il PDF in
+`pdf_province/frosinone.pdf` è stato sostituito con questa versione; le pagine delle RA 1-8 e della Tav. 1 non cambiano
+numero.
+- RA 9 (C, p. 45): 10.019 aziende, 37.991,73 ha; RA 10 (C, p. 45): 4.864 aziende, 22.354,65 ha. Lette con la
+  procedura standard (Pass 1 dallo strato di testo, Pass 2 a vista); le somme dei due blocchi chiudono.
+- Ora la somma delle 10 RA coincide con la Tav. 1 in tutte le 35 righe, sia per le aziende sia per la superficie,
+  tranne il TOTALE aziende stampato `66.796` (errore di stampa già noto: le RA danno 69.796, come le classi). Questo
+  conferma anche le celle delle RA 1-8 decise prima senza il controllo sulla Tav. 1. Le 71 celle discordanti delle
+  RA 9-10 sono decise da entrambe le somme; il TOTALE aziende della RA 10 (OCR `—`) è letto a vista e chiude la somma
+  del blocco.
+- Il residuo calcolato prima (Tav. 1 − RA 1-8, 60.346,38 ha) coincide classe per classe con RA 9 + RA 10.
+- `missing_ra` e `note` in `books.csv` sono vuoti, il file del residuo e il foglio `AVVISO` sono stati tolti,
+  `tav10_merged.dta` contiene `FR1`-`FR10`. 0 flag.
+
+Il resto della sezione descrive la situazione precedente.
+
+**File (prima):** `pdf_province/frosinone.pdf` (47 pagine)
 
 **Pagine mancanti:** l'indice del fascicolo mette la Tav. 10 alle pagine stampate 40-44 e la Tav. 11 a p. 45. Il PDF
 contiene le pagine stampate 40-43 (pagine 41-44 del PDF, RA 1-8, due per pagina) e passa poi direttamente alla
@@ -249,17 +266,14 @@ Procedura:
   (11.883) partono dal TOTALE stampato 66.796; con il valore corretto 69.796 sarebbero 14.883, pari alla somma delle
   34 classi del residuo. **È un totale derivato e non sostituisce i dati per singola RA.**
 
-### Dove compare il segnale
+### Dove compariva il segnale (prima del 2026-12-09)
 - `config/books.csv`: colonne `missing_ra` = `9;10` e `note`.
 - `output/validation/validation_frosinone.md`: avviso in testa al report.
 - `output/xlsx/tav10_frosinone.xlsx`: foglio `AVVISO`.
 - `output/dta/tav10_frosinone.dta` e `tav10_merged.dta` contengono solo `FR1`-`FR8`.
 
 ### Per completare
-Serve una copia del fascicolo con le pagine della Tav. 10 per le RA 9-10. Quando c'è:
-1. sostituire il PDF;
-2. svuotare `missing_ra` in `books.csv` e aggiornare `tav10_last_page`;
-3. rieseguire la procedura dalle pagine nuove.
+Fatto il 2026-12-09 con il nuovo PDF ISTAT (vedi l'aggiornamento in testa alla sezione).
 
 ## Pescara (fascicolo 68): PDF INCOMPLETO
 
