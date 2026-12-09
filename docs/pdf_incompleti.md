@@ -15,12 +15,16 @@ imputato). Il loro totale, ricavato come Tav. 1 − RA presenti, è in
 | Taranto | 5 | 1–4 | 40–41 |
 | Matera | 1–4 | 5–8 | 44–45 |
 
-In tutto mancano 26 regioni agrarie su 754: `tav10_merged.dta` ha 728 righe.
+In tutto mancano 26 regioni agrarie su 770: `tav10_merged.dta` ha 744 righe.
 
-## Province mancanti: Novara e Rovigo
-I fascicoli 3 (Novara) e 29 (Rovigo) non sono in `pdf_province/` e non hanno una riga in `config/books.csv`: le due
-province non sono digitalizzate. Per aggiungerle servono i PDF; poi si segue la procedura in
-[`procedura.md`](procedura.md) e si aggiunge la riga a `books.csv`.
+## Novara e Rovigo (risolto)
+I fascicoli 3 (Novara) e 29 (Rovigo) erano rimasti fuori perché non si riuscivano a scaricare. A dicembre 2026 si
+scaricano dalla biblioteca digitale ISTAT
+([cartella del Vol. II](https://ebiblio.istat.it/digibib/Censimenti%20agricoltura/censagr1961/IST0006383CensAgr1961Vol2/))
+e sono completi: sono stati digitalizzati con la procedura standard (note in [`province.md`](province.md)).
+
+Gli altri 7 PDF incompleti sono stati confrontati con quelli oggi sul sito ISTAT: 6 sono identici byte per byte
+(quindi ancora incompleti), quello di Frosinone è una versione diversa con 2 pagine in più, non ancora esaminata.
 
 ## Valle d'Aosta (Aosta, fascicolo 7): PDF INCOMPLETO
 

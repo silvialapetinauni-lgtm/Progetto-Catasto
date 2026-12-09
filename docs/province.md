@@ -4,8 +4,8 @@ Province in ordine di lavorazione. Per ognuna: numero di regioni agrarie (RA), c
 OCR e lettura visiva differivano ("risolte"), flag di validazione residui, totali della provincia. La procedura è in
 [`procedura.md`](procedura.md).
 
-Novara (fascicolo 3) e Rovigo (fascicolo 29) non sono nel progetto: i loro fascicoli non sono in `pdf_province/` e
-non hanno una riga in `config/books.csv`. Le province del 1961 sono 92, quelle digitalizzate 90.
+Le province del 1961 sono 92, tutte digitalizzate. Novara (fascicolo 3) e Rovigo (fascicolo 29) sono state fatte per
+ultime: prima i loro PDF non si riuscivano a scaricare.
 
 ## Risultati
 | provincia | RA | celle | risolte | flag | aziende | superficie (ha) | celle cambiate rispetto al .dta precedente |
@@ -100,6 +100,8 @@ non hanno una riga in `config/books.csv`. Le province del 1961 sono 92, quelle d
 | Sassari | 13 | 980 | 254 | 0 | 32.137 | 704.533,78 | (nuova) |
 | Nuoro | 14 | 1.050 | 157 | 0 | 34.872 | 689.552,44 | (nuova) |
 | Cagliari | 17 | 1.260 | 169 | 0 | 62.199 | 830.172,22 | (nuova) |
+| Novara | 13 | 980 | 129 | 0 | 46.271 | 307.062,55 | (nuova) |
+| Rovigo | 3 | 280 | 56 | 0 | 22.094 | 140.194,58 | (nuova) |
 
 Per ogni provincia la somma delle regioni coincide con la Tav. 1 in tutte le 35 righe, sia per le aziende sia
 per la superficie.
@@ -651,3 +653,19 @@ Sassari, Nuoro e Cagliari (2026-11-14):
   Tav. 1); 0 flag.
 - Zone altimetriche come nei titoli dei blocchi: Sassari RA 1 M, RA 2-12 C, RA 13 P; Nuoro RA 1-4 M, RA 5-14 C;
   Cagliari RA 1-12 C, RA 13-17 P.
+
+Novara e Rovigo (2026-12-09):
+- Prima non si riuscivano a scaricare. I PDF sono quelli oggi nella biblioteca digitale ISTAT
+  (`IST0006395CensAgr1961_03NO.pdf`, `IST0006421CensAgr1961_29RO.pdf`), completi. Nessuno dei due ha un foglio di
+  errata-corrige.
+- Novara: 13 regioni agrarie alle pp. 44-50 (la RA 13 è da sola a p. 50, sopra l'inizio della Tav. 11), Tav. 1 a
+  p. 13. Strato di testo buono.
+  - pp. 48 (RA 10) e 50 (RA 13): il bordo della scansione taglia l'ultima cifra decimale della superficie Totale.
+    Le 46 celle sono ricostruite come somma delle colonne di conduzione, lette sulla riga intera.
+  - Le superfici ricostruite coincidono con le cifre visibili, e le colonne lette sommano ai totali stampati
+    (RA 10: 13.652,17 + 833,38 + 10,54 = 14.496,09; RA 13: 29.776,39 + 16.528,74 = 46.305,13).
+  - I valori chiudono sia i blocchi sia la Tav. 1. Il motivo è scritto in `work/novara/resolutions.csv`.
+- Rovigo: 3 regioni agrarie alle pp. 33-34 (la RA 1 occupa da sola la p. 33), Tav. 1 a p. 12. Lo strato di testo
+  perde molte righe, quindi OCR Tesseract per tutto il fascicolo (`ocr` = `tesseract`).
+- Tutte le celle discordanti (129 Novara, 56 Rovigo) sono decise da entrambe le somme (blocco e Tav. 1); 0 flag.
+- Zone altimetriche come nei titoli dei blocchi: Novara RA 1-10 M, RA 11 C, RA 12-13 P; Rovigo RA 1-3 P.

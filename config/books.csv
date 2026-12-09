@@ -1,6 +1,7 @@
 provincia,sigla,cod_prov,fascicolo,pdf,tav10_first_page,tav10_last_page,tav1_page,n_ra,errata_page,ocr,missing_ra,note
 Torino,TO,001,1,torino.pdf,43,51,14,17,2,,,
 Vercelli,VC,002,2,pdf_province/vercelli.pdf,31,35,10,10,2,,,
+Novara,NO,003,3,pdf_province/novara.pdf,44,50,13,13,,,,
 Cuneo,CN,004,4,pdf_province/cuneo.pdf,44,52,13,17,1,,,
 Asti,AT,005,5,pdf_province/asti.pdf,41,43,12,5,,,,
 Alessandria,AL,006,6,pdf_province/alessandria.pdf,43,48,12,12,,,,
@@ -26,6 +27,7 @@ Belluno,BL,025,25,pdf_province/belluno.pdf,33,33,12,6,1,tesseract:33,1;2;3;4,"PD
 Treviso,TV,026,26,pdf_province/treviso.pdf,41,44,12,7,1,tesseract:43;44;12,,
 Venezia,VE,027,27,pdf_province/venezia.pdf,33,35,12,6,,tesseract:35,,
 Padova,PD,028,28,pdf_province/padova.pdf,41,44,12,7,,tesseract:43;44;12,,
+Rovigo,RO,029,29,pdf_province/rovigo.pdf,33,34,12,3,,tesseract,,
 Udine,UD,030,30,pdf_province/udine.pdf,44,51,13,15,1,tesseract:46,,
 Gorizia,GO,031,31,pdf_province/gorizia.pdf,41,42,12,3,1,,,
 Trieste,TS,032,32,pdf_province/trieste.pdf,12,12,12,1,1,,,"Fascicolo senza Tav. 10 per regione agraria: la provincia è la sola RA 1 (C), Colline litoranee di Trieste (Avvertenze p. 7); RA 1 = Tav. 1 (p. 12), verificata con la Tav. 6A (p. 16)"

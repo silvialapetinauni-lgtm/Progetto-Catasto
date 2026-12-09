@@ -225,7 +225,7 @@ Errata entries in `config/errata.csv` document corrections printed in ISTAT erra
 │   ├── procedura.md         # Method, checks, work files, special cases, errata-corrige
 │   ├── province.md          # Results table and notes per province (in processing order)
 │   ├── audit_manuale.md     # Manual audit: method and results per province
-│   ├── pdf_incompleti.md    # The 7 incomplete PDFs and the 2 missing provinces (Novara, Rovigo)
+│   ├── pdf_incompleti.md    # The 7 incomplete PDFs; Novara and Rovigo (added last)
 │   └── pilota_torino.md     # Torino pilot report (September 2026)
 ├── output/                  # Final validated datasets and reports, one subfolder per file type
 │   ├── dta/                 # Provincial and merged Stata .dta files

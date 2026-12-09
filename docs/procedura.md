@@ -6,7 +6,7 @@ mancanti, errata-corrige). I risultati per provincia sono in [`province.md`](pro
 [`audit_manuale.md`](audit_manuale.md), i PDF incompleti in [`pdf_incompleti.md`](pdf_incompleti.md).
 
 Il lavoro è partito il 2026-10-01 con l'audit e il rifacimento di Torino, Vercelli, Cuneo, Asti e Alessandria ed è
-stato poi esteso a tutte le 90 province presenti. Ogni provincia è stata fatta con la stessa procedura e ha zero flag
+stato poi esteso a tutte le 92 province. Ogni provincia è stata fatta con la stessa procedura e ha zero flag
 di validazione.
 
 ## Procedura (identica per tutte le province)
@@ -96,7 +96,7 @@ sono state controllate le prime pagine di tutti gli 89 PDF (OCR anche sulle pagi
 ogni foglietto trovato).
 - **46 fascicoli hanno un foglietto** (45 PDF più Torino, registrato nel pilota). La pagina del PDF è nella colonna
   `errata_page` di `config/books.csv`; per le scansioni a doppia pagina si riferisce alla copia divisa. Negli altri
-  44 PDF non è stato trovato nessun foglietto.
+  44 PDF non è stato trovato nessun foglietto, e nemmeno in quelli di Novara e Rovigo (aggiunti il 2026-12-09).
 - Quasi tutte le correzioni riguardano le Tav. 2–9 e 11, fuori dal progetto.
 - Le correzioni che toccano la Tav. 10 o la Tav. 1 sono 6 e sono registrate in `config/errata.csv`: Torino (Tav. 10
   RA 16), Sondrio, Verona e Catanzaro (Tav. 10), Vercelli e Campobasso (Tav. 1). Riguardano tutte colonne di forma di

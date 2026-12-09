@@ -146,7 +146,11 @@ le 186 celle corrette, senza annotazioni.
 
 Catanzaro, Reggio di Calabria, Trapani, Palermo, Messina, Agrigento, Caltanissetta ed Enna sono state controllate il
 2026-12-08: tutte le 190 celle corrette, senza annotazioni. Lo stesso giorno Siracusa, Catania, Ragusa, Sassari,
-Nuoro e Cagliari: tutte le 148 celle corrette, senza annotazioni. Con queste l'audit manuale copre tutte le 90 province.
+Nuoro e Cagliari: tutte le 148 celle corrette, senza annotazioni. Con queste l'audit manuale copre tutte le 90 province
+fatte fino ad allora.
+
+Novara e Rovigo, aggiunte il 2026-12-09, hanno i fogli pronti (`output/audit/audit_novara.xlsx`, 26 celle;
+`output/audit/audit_rovigo.xlsx`, 20 celle) ma l'audit manuale non è ancora stato fatto.
 
 I fogli compilati sono in `output/audit/audit_<prov>.xlsx` e gli esiti in `output/audit_results/audit_result_<prov>.md`.
 
