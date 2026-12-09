@@ -22,6 +22,7 @@ dovute al refuso nel TOTALE stampato della Tav. 1 di Frosinone).
 | file | contenuto |
 |---|---|
 | `dataset completo.dta` (nella cartella principale) | **dataset nazionale**: 746 righe (una per regione agraria), 76 variabili, Stata 118 |
+| `regioni_agrarie/regioni_agrarie.{md,txt,pdf,csv}` | per ogni provincia: numero di regioni agrarie, codice (`id` del dataset) e nome stampato nel fascicolo ISTAT (770 regioni agrarie) |
 | `output/dta/tav10_<prov>.dta` | lo stesso, una provincia per file |
 | `output/xlsx/tav10_<prov>.xlsx` | lo stesso in Excel; foglio `AVVISO` per le province con PDF incompleto |
 | `output/long/tav10_<prov>_long.csv` | formato long, cella per cella: valore stampato, lettura OCR, lettura visiva, esito |
