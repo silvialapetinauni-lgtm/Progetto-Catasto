@@ -1,6 +1,6 @@
 """Zoomed crop of one row of a block (label + all columns, row ± 1), for re-reading a flagged cell.
 
-Usage:  .venv/bin/python scripts/zoom.py Torino RA02 20      -> work/torino/zoom/RA02_c20.png
+Usage:  python3 scripts/zoom.py Torino RA02 20      -> work/torino/zoom/RA02_c20.png
 """
 import csv
 import importlib.util
@@ -20,8 +20,8 @@ def main(prov, block, class_code):
     book = next(b for b in csv.DictReader(open(ROOT / "config" / "books.csv")) if b["provincia"] == prov)
     info = next(r for r in csv.DictReader(open(work / "blocks.csv")) if r["block"] == block)
     page, top, bottom = int(info["pdf_page"]), float(info["top_pt"]), float(info["bottom_pt"])
-    pw, ph, words = rc.words_on_page(ROOT.parent / book["pdf"], page)
-    img = rc.render(ROOT.parent / book["pdf"], page, work / "pages")
+    pw, ph, words = rc.words_on_page(ROOT / book["pdf"], page)
+    img = rc.render(ROOT / book["pdf"], page, work / "pages")
     sx, sy = img.width / pw, img.height / ph
     (_, _), (lx0, lx1), (tx0, tx1), _ = rc.locate(img, words, pw, ph)
 

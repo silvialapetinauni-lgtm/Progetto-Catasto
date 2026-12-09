@@ -9,7 +9,7 @@ Only mechanical normalisation is applied (O->0, l/I/i->1, lost thousands separat
 is blank while the other cell of the row is not, or that does not match the printed format, is written "?":
 the OCR left it unreadable and pass 2 / the zoomed re-read decide it.
 
-Usage:  python3 scripts/01c_pass1_ocr.py Alessandria      (overwrites work/<prov>/pass1/*.csv)
+Usage:  python3 scripts/01c_pass1_ocr.py Alessandria      (overwrites the blocks of work/<prov>/pass1.csv)
 """
 import csv
 import importlib.util
@@ -18,6 +18,8 @@ import sys
 from pathlib import Path
 
 import numpy as np
+
+import passfile
 
 ROOT = Path(__file__).resolve().parents[1]
 _spec = importlib.util.spec_from_file_location("rc", ROOT / "scripts" / "01_render_crop.py")
@@ -140,13 +142,9 @@ def main(prov):
         words = cache[page]
         cells, pitch, n, shift = read_block(words, b)
         ra_num, zona = title(words, b) if b["block"].startswith("RA") else ("", "")
-        with open(work / "pass1" / f"{b['block']}.csv", "w", newline="") as fh:
-            w = csv.writer(fh)
-            w.writerow(["class_code", "label", "az_totale", "sup_totale"])
-            w.writerow(["ra_num", "numero regione agraria", ra_num, ra_num])
-            w.writerow(["zona", "M / C / P", zona, zona])
-            for c in classes:
-                w.writerow([c["class_code"], c["label"], *cells[int(c["class_code"])]])
+        passfile.write_block(work / "pass1.csv", b["block"],
+                             passfile.block_rows(classes, ra_num, zona,
+                                                 [cells[int(c["class_code"])] for c in classes]))
         unread = sum(v == "?" for c in cells.values() for v in c)
         print(f"{b['block']}: pitch {pitch} pt from {n} label lines, column shift {shift} pt, title {ra_num} ({zona}), {unread} '?' cells")
 

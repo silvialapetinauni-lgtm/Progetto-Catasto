@@ -18,7 +18,10 @@ def build(prov):
     if not long_path.exists():
         raise FileNotFoundError(f"{long_path} not found. Run scripts/02_validate.py {prov} first.")
 
-    df_long = pd.read_csv(long_path)
+    # Text columns are read as text: with the default NA handling the sigla of Napoli ("NA") became an empty value.
+    text_cols = ["provincia", "sigla", "cod_prov", "id", "zona"]
+    df_long = pd.read_csv(long_path, dtype={c: str for c in text_cols}, keep_default_na=False,
+                          na_values={c: [""] for c in ["az", "sup"]})
     classes = pd.read_csv(classes_path)
 
     # Map class_code to suffix

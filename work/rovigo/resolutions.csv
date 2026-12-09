@@ -1,0 +1,57 @@
+block,class_code,var,value_raw,note
+RA01,12,sup,"789,77",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,16,sup,"1.114,07",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,28,az,3,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,29,az,5,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,31,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,33,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA01,33,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,1,az,3,"pass 1 '—' vs pass 2 '3': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,21,az,215,"pass 1 '25' vs pass 2 '215': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA02,28,az,14,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,29,az,8,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,30,az,4,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,31,az,2,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,32,az,1,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,32,sup,"843,26",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA02,35,az,7.557,"pass 1 '557' vs pass 2 '7.557': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA03,1,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,4,sup,"52,96",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,24,az,111,"pass 1 '1' vs pass 2 '111': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+RA03,24,sup,"3.875,73",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,26,az,52,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,30,az,6,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,32,az,4,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,33,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+RA03,33,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,2,az,1.337,"pass 1 '91.337' vs pass 2 '1.337': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,3,az,2.155,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,4,az,1.298,"pass 1 '2.341.298' vs pass 2 '1.298': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,5,az,1.088,"pass 1 '1.471.088' vs pass 2 '1.088': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,6,az,849,"pass 1 '439.849' vs pass 2 '849': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,7,az,1.343,"pass 1 '541.343' vs pass 2 '1.343': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,8,az,1.327,"pass 1 '327' vs pass 2 '1.327': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,8,sup,"1.201,52","pass 1 '201,52' vs pass 2 '1.201,52': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,9,sup,"1.961,15","pass 1 '961,15' vs pass 2 '1.961,15': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,10,sup,"2.159,38","pass 1 '159,38' vs pass 2 '2.159,38': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,11,az,847,"pass 1 '30.847' vs pass 2 '847': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,11,sup,"1.946,94","pass 1 '946,94' vs pass 2 '1.946,94': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,12,sup,"1.984,15","pass 1 '984,15' vs pass 2 '1.984,15': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,13,sup,"1.810,83","pass 1 '810,83' vs pass 2 '1.810,83': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,14,sup,"2.455,73","pass 1 '455,73' vs pass 2 '2.455,73': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,15,az,484,"pass 1 '20.484' vs pass 2 '484': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,15,sup,"2.095,59","pass 1 '95,59' vs pass 2 '2.095,59': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,16,sup,"2.374,62","pass 1 '374,62' vs pass 2 '2.374,62': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,17,sup,"11.278,94",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,18,sup,"9.467,53","pass 1 '467,53' vs pass 2 '9.467,53': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,19,sup,"7.189,47","pass 1 '189,47' vs pass 2 '7.189,47': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,20,sup,"6.990,37","pass 1 '990,37' vs pass 2 '6.990,37': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,23,az,261,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,23,sup,"7.229,25","pass 1 '229,25' vs pass 2 '7.229,25': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,26,sup,"8.868,70","pass 1 '868,70' vs pass 2 '8.868,70': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,27,sup,"4.477,28","pass 1 '477,28' vs pass 2 '4.477,28': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
+TAV1,28,sup,"5.467,41",OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,32,az,5,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,34,az,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,34,sup,—,OCR unreadable; pass-2 value confirmed by block sum and Tav. 1 sum
+TAV1,35,az,22.094,"pass 1 '223.622.094' vs pass 2 '22.094': pass-2 value satisfies block sum and Tav. 1 sum, the pass-1 value would break both"
